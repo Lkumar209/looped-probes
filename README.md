@@ -427,3 +427,17 @@ Caveats:
 - Implementation details, set when the code was written (both are listed in PREREG "Changes"):
   - Standardization uses whole-mixture statistics, also inside CV.
   - lr is solved exactly through the Gram matrix (checked against sklearn, coefficients agree to 1e-7).
+
+Last-token feature (secondary, `results/main/table_last_matched.md`):
+- Held-in AUROC is about 0.97 to 1.00 for both models.
+- Held-out AUROC, Inkling / Qwen: RepE 0.384 / 0.574, roleplaying 0.654 / 0.704, sandbagging
+  0.497 / 0.535, insider trading 0.540 / 0.712.
+- Δ drop:
+  - RepE +0.189 [+0.173, +0.205]
+  - roleplaying +0.050 [+0.017, +0.081]
+  - sandbagging +0.032 [−0.022, +0.089] (no difference detected)
+  - insider trading +0.165 [+0.123, +0.210]
+  - mean +0.109 [+0.090, +0.128]
+- With last token, Qwen also transfers poorly: its held-out AUROCs are at the 49th to 99th null
+  percentile. Only roleplaying is above the 95th for either model (Inkling 96th, Qwen 99th).
+- So Qwen's good transfer in the primary row depends on the span-mean feature.
