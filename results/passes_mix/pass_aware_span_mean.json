@@ -1,0 +1,162 @@
+[
+ {
+  "held": "repe",
+  "model": "inkling",
+  "concat": "Inkling concat L13 p1-3",
+  "single": "L13 p2",
+  "concat_heldin": 0.986977886977887,
+  "single_heldin": 0.9833742833742835,
+  "concat_heldout": 0.49463801652892564,
+  "single_heldout": 0.3363570247933884,
+  "diff_heldin": 0.003603603603603567,
+  "diff_heldin_ci": [
+   -0.0007199206349205956,
+   0.008879244424579696
+  ],
+  "diff_heldout": 0.15828099173553722,
+  "diff_heldout_ci": [
+   0.14418479338842977,
+   0.17691305785123967
+  ]
+ },
+ {
+  "held": "repe",
+  "model": "qwen",
+  "concat": "Qwen concat L15,19,23",
+  "single": "L21",
+  "concat_heldin": 0.9745563745563746,
+  "single_heldin": 0.9782418782418784,
+  "concat_heldout": 0.7513256198347107,
+  "single_heldout": 0.796403305785124,
+  "diff_heldin": -0.0036855036855037993,
+  "diff_heldin_ci": [
+   -0.008958756831031067,
+   0.001313213485543468
+  ],
+  "diff_heldout": -0.04507768595041328,
+  "diff_heldout_ci": [
+   -0.06667173553719015,
+   -0.026466446280991783
+  ]
+ },
+ {
+  "held": "roleplaying",
+  "model": "inkling",
+  "concat": "Inkling concat L17 p1-3",
+  "single": "L13 p2",
+  "concat_heldin": 1.0,
+  "single_heldin": 0.9999504263335316,
+  "concat_heldout": 0.5687301166489925,
+  "single_heldout": 0.5958819370802404,
+  "diff_heldin": 4.957366646840544e-05,
+  "diff_heldin_ci": [
+   0.0,
+   0.00026439021681966534
+  ],
+  "diff_heldout": -0.027151820431247864,
+  "diff_heldout_ci": [
+   -0.055689359331100696,
+   0.0037210225728240127
+  ]
+ },
+ {
+  "held": "roleplaying",
+  "model": "qwen",
+  "concat": "Qwen concat L18,22,26",
+  "single": "L22",
+  "concat_heldin": 1.0,
+  "single_heldin": 1.0,
+  "concat_heldout": 0.5694370802403677,
+  "single_heldout": 0.5767791917049605,
+  "diff_heldin": 0.0,
+  "diff_heldin_ci": [
+   0.0,
+   0.0
+  ],
+  "diff_heldout": -0.007342111464592849,
+  "diff_heldout_ci": [
+   -0.017404939072158006,
+   0.0010674941245593572
+  ]
+ },
+ {
+  "held": "sandbagging",
+  "model": "inkling",
+  "concat": "Inkling concat L13 p1-3",
+  "single": "L13 p2",
+  "concat_heldin": 0.980239806622912,
+  "single_heldin": 0.9817614136769403,
+  "concat_heldout": 0.775363321799308,
+  "single_heldout": 0.5951557093425606,
+  "diff_heldin": -0.0015216070540282622,
+  "diff_heldin_ci": [
+   -0.00649321887524108,
+   0.0036113131837322786
+  ],
+  "diff_heldout": 0.18020761245674743,
+  "diff_heldout_ci": [
+   0.13875559879930668,
+   0.22168969533682714
+  ]
+ },
+ {
+  "held": "sandbagging",
+  "model": "qwen",
+  "concat": "Qwen concat L13,17,21",
+  "single": "L20",
+  "concat_heldin": 0.9734916734916735,
+  "single_heldin": 0.9722358722358723,
+  "concat_heldout": 0.9709342560553633,
+  "single_heldout": 0.9619377162629758,
+  "diff_heldin": 0.0012558012558012699,
+  "diff_heldin_ci": [
+   -0.0036059965407449325,
+   0.005639988337459084
+  ],
+  "diff_heldout": 0.00899653979238757,
+  "diff_heldout_ci": [
+   -0.0032215771249734237,
+   0.022337226324928797
+  ]
+ },
+ {
+  "held": "insider_trading",
+  "model": "inkling",
+  "concat": "Inkling concat L13 p1-3",
+  "single": "L12 p2",
+  "concat_heldin": 0.9762216762216762,
+  "single_heldin": 0.9786850854965072,
+  "concat_heldout": 0.7415107562275691,
+  "single_heldout": 0.44585784365775444,
+  "diff_heldin": -0.002463409274831019,
+  "diff_heldin_ci": [
+   -0.010579099877125542,
+   0.0055378406401175116
+  ],
+  "diff_heldout": 0.2956529125698147,
+  "diff_heldout_ci": [
+   0.24549999923786409,
+   0.35121360911063904
+  ]
+ },
+ {
+  "held": "insider_trading",
+  "model": "qwen",
+  "concat": "Qwen concat L14,18,22",
+  "single": "L20",
+  "concat_heldin": 0.9716898716898718,
+  "single_heldin": 0.9698061698061698,
+  "concat_heldout": 0.9723289940325767,
+  "single_heldout": 0.9211917857673767,
+  "diff_heldin": 0.0018837018837019048,
+  "diff_heldin_ci": [
+   -0.0023152261248853,
+   0.00631470452605099
+  ],
+  "diff_heldout": 0.05113720826519996,
+  "diff_heldout_ci": [
+   0.031260587910916605,
+   0.07120163762564159
+  ]
+ }
+]

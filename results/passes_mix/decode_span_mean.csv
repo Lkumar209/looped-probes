@@ -1,0 +1,1441 @@
+kind,layer,pass_,source,kind_eval,auroc,null_pct,ci
+none,6,1,repe,held-in (all-source probe),0.7775133848899465,100.0,"[0.7431439619274242, 0.8206387566924449]"
+none,6,1,roleplaying,held-in (all-source probe),0.832022932022932,100.0,"[0.7854202826679891, 0.8766064037009983]"
+none,6,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972581027044092, 1.0]"
+none,6,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,6,1,repe,held-out (fold probe),0.4971768595041322,39.0,"[0.49234280991735535, 0.5022413223140496]"
+none,6,1,roleplaying,held-out (fold probe),0.4808457051961824,46.0,"[0.4494082911782408, 0.5124572219628801]"
+none,6,1,sandbagging,held-out (fold probe),0.6317301038062284,77.0,"[0.5732949847951797, 0.6928172329492223]"
+none,6,1,insider_trading,held-out (fold probe),0.7691817621949925,83.0,"[0.7218554359541639, 0.8084283984449684]"
+none,6,2,repe,held-in (all-source probe),0.9823022010707912,100.0,"[0.9650431290898275, 0.9962894110648424]"
+none,6,2,roleplaying,held-in (all-source probe),0.8714987714987715,100.0,"[0.8193622307811497, 0.9177032335365668]"
+none,6,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,6,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,6,2,repe,held-out (fold probe),0.48926942148760333,45.0,"[0.4816251239669421, 0.4980522314049587]"
+none,6,2,roleplaying,held-out (fold probe),0.5075777659950512,57.99999999999999,"[0.4722774537527984, 0.5424129351692103]"
+none,6,2,sandbagging,held-out (fold probe),0.3880276816608997,35.0,"[0.33530561550828736, 0.44538186523390805]"
+none,6,2,insider_trading,held-out (fold probe),0.8139480558092124,88.0,"[0.774601132650036, 0.8475553730435806]"
+none,6,3,repe,held-in (all-source probe),0.9778405710886378,100.0,"[0.9603546995835812, 0.9930101130279595]"
+none,6,3,roleplaying,held-in (all-source probe),0.892055692055692,100.0,"[0.8534160081457379, 0.9283019257789901]"
+none,6,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,6,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,6,3,repe,held-out (fold probe),0.4839933884297521,37.0,"[0.4744680991735537, 0.4935421487603306]"
+none,6,3,roleplaying,held-out (fold probe),0.53602568634382,78.0,"[0.5019102078454885, 0.5662855392508096]"
+none,6,3,sandbagging,held-out (fold probe),0.4966089965397924,53.0,"[0.42905579773321706, 0.5609357048682352]"
+none,6,3,insider_trading,held-out (fold probe),0.6504491494828941,64.0,"[0.6028349646277803, 0.6984559497294268]"
+none,7,1,repe,held-in (all-source probe),0.7901546698393813,100.0,"[0.7446088637715645, 0.8460328673408686]"
+none,7,1,roleplaying,held-in (all-source probe),0.8116298116298116,100.0,"[0.7675429975429975, 0.8588629169710251]"
+none,7,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,"[0.9963068210870788, 1.0]"
+none,7,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,7,1,repe,held-out (fold probe),0.5127669421487603,82.0,"[0.507985785123967, 0.5188409917355372]"
+none,7,1,roleplaying,held-out (fold probe),0.451425709909273,21.0,"[0.41919411348269153, 0.4831700012578857]"
+none,7,1,sandbagging,held-out (fold probe),0.7730103806228373,97.0,"[0.7295223735745728, 0.8233890207832246]"
+none,7,1,insider_trading,held-out (fold probe),0.6588587568221878,70.0,"[0.6090697512102755, 0.7096494653487567]"
+none,7,2,repe,held-in (all-source probe),0.9492861392028554,100.0,"[0.9164485425342058, 0.9768069601427721]"
+none,7,2,roleplaying,held-in (all-source probe),0.8774774774774775,100.0,"[0.8341256039191819, 0.9115527074986534]"
+none,7,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972838388411046, 1.0]"
+none,7,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,7,2,repe,held-out (fold probe),0.6137256198347107,99.0,"[0.6016244628099173, 0.6281523966942149]"
+none,7,2,roleplaying,held-out (fold probe),0.502960410038883,52.0,"[0.4731095724886846, 0.5371680098733894]"
+none,7,2,sandbagging,held-out (fold probe),0.37484429065743946,30.0,"[0.3164735567917263, 0.4347317666138061]"
+none,7,2,insider_trading,held-out (fold probe),0.9762789611161843,100.0,"[0.9619356036917834, 0.9884040751344108]"
+none,7,3,repe,held-in (all-source probe),0.9675788221296847,100.0,"[0.9424226650803094, 0.9846185306365258]"
+none,7,3,roleplaying,held-in (all-source probe),0.8939393939393939,100.0,"[0.8545917539160782, 0.9318318132166383]"
+none,7,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,7,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,7,3,repe,held-out (fold probe),0.4636429752066116,24.0,"[0.45302842975206614, 0.471043305785124]"
+none,7,3,roleplaying,held-out (fold probe),0.5570136679627666,89.0,"[0.5262594132441031, 0.5857679490874429]"
+none,7,3,sandbagging,held-out (fold probe),0.5319723183391003,63.0,"[0.46600665395650864, 0.5876141983601573]"
+none,7,3,insider_trading,held-out (fold probe),0.4900507549533861,46.0,"[0.4353268526406111, 0.5472689129874043]"
+none,8,1,repe,held-in (all-source probe),0.8364069006543724,100.0,"[0.7947204045211184, 0.878431737061273]"
+none,8,1,roleplaying,held-in (all-source probe),0.8171171171171171,100.0,"[0.7763458475155723, 0.86066674782891]"
+none,8,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972581027044092, 1.0]"
+none,8,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,8,1,repe,held-out (fold probe),0.5545917355371901,100.0,"[0.5480499173553719, 0.5648006611570248]"
+none,8,1,roleplaying,held-out (fold probe),0.4407181571815718,17.0,"[0.4131128124743981, 0.4708866277091865]"
+none,8,1,sandbagging,held-out (fold probe),0.9386851211072664,100.0,"[0.9119924473392461, 0.9597987132364662]"
+none,8,1,insider_trading,held-out (fold probe),0.7133513134702372,80.0,"[0.6653094700717366, 0.7560867103157971]"
+none,8,2,repe,held-in (all-source probe),0.947501487209994,100.0,"[0.9119422962522308, 0.9736206127305176]"
+none,8,2,roleplaying,held-in (all-source probe),0.88001638001638,100.0,"[0.841421648921649, 0.918602164818381]"
+none,8,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972265234765235, 1.0]"
+none,8,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,8,2,repe,held-out (fold probe),0.6496528925619834,100.0,"[0.6355606611570248, 0.6695028099173553]"
+none,8,2,roleplaying,held-out (fold probe),0.4969880405325792,49.0,"[0.4645680676023934, 0.5336075954040642]"
+none,8,2,sandbagging,held-out (fold probe),0.5869896193771627,72.0,"[0.5282863699770346, 0.6513187142029968]"
+none,8,2,insider_trading,held-out (fold probe),0.9305995030686572,97.0,"[0.9068252492097219, 0.9547252043712621]"
+none,8,3,repe,held-in (all-source probe),0.9301011302795955,100.0,"[0.9033016061867936, 0.9570977096966091]"
+none,8,3,roleplaying,held-in (all-source probe),0.8927927927927928,100.0,"[0.856935050493919, 0.9299325615541831]"
+none,8,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,8,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,8,3,repe,held-out (fold probe),0.48486611570247934,37.0,"[0.4774846280991735, 0.4913401652892562]"
+none,8,3,roleplaying,held-out (fold probe),0.5441704960527867,77.0,"[0.5129181638889685, 0.5758891386700684]"
+none,8,3,sandbagging,held-out (fold probe),0.6153979238754326,78.0,"[0.5605381312031464, 0.6680973921400263]"
+none,8,3,insider_trading,held-out (fold probe),0.42330480579328505,40.0,"[0.36596146405016494, 0.47787227460668846]"
+none,9,1,repe,held-in (all-source probe),0.8610945865556217,100.0,"[0.8157198096371208, 0.9078004164187983]"
+none,9,1,roleplaying,held-in (all-source probe),0.8086814086814087,100.0,"[0.7607716816742356, 0.8520534047561075]"
+none,9,1,sandbagging,held-in (all-source probe),0.998639455782313,100.0,"[0.9945454545454545, 1.0]"
+none,9,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,9,1,repe,held-out (fold probe),0.5522380165289256,100.0,"[0.5472251239669422, 0.5611940495867769]"
+none,9,1,roleplaying,held-out (fold probe),0.4592980440673972,26.0,"[0.43344064547802796, 0.49205036577821054]"
+none,9,1,sandbagging,held-out (fold probe),0.8548442906574395,99.0,"[0.8153942198094178, 0.8898055208118496]"
+none,9,1,insider_trading,held-out (fold probe),0.5950434284015376,61.0,"[0.5450941402525301, 0.6478616346387233]"
+none,9,2,repe,held-in (all-source probe),0.9593991671624034,100.0,"[0.9313615407495538, 0.983138756692445]"
+none,9,2,roleplaying,held-in (all-source probe),0.8957411957411957,100.0,"[0.8596396772084846, 0.9280098720093761]"
+none,9,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,9,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,9,2,repe,held-out (fold probe),0.5037619834710744,59.0,"[0.49755272727272726, 0.5116284297520661]"
+none,9,2,roleplaying,held-out (fold probe),0.5393248497702369,78.0,"[0.5071265423031728, 0.5656554403353454]"
+none,9,2,sandbagging,held-out (fold probe),0.4595847750865052,44.0,"[0.40518925562458313, 0.5244568686809967]"
+none,9,2,insider_trading,held-out (fold probe),0.637367538066215,60.0,"[0.5799776523709632, 0.6849025825512276]"
+none,9,3,repe,held-in (all-source probe),0.9116597263533611,100.0,"[0.8810008923259964, 0.9488511302795954]"
+none,9,3,roleplaying,held-in (all-source probe),0.8937755937755938,100.0,"[0.8600389025389025, 0.9303563780628001]"
+none,9,3,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972527472527473, 1.0]"
+none,9,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,9,3,repe,held-out (fold probe),0.4928793388429752,43.0,"[0.4862604958677686, 0.499460826446281]"
+none,9,3,roleplaying,held-out (fold probe),0.517180688111229,72.0,"[0.4931619213021652, 0.5486307060982478]"
+none,9,3,sandbagging,held-out (fold probe),0.442318339100346,42.0,"[0.3745643752569652, 0.5080080417176287]"
+none,9,3,insider_trading,held-out (fold probe),0.27554205865488757,23.0,"[0.22885835625741718, 0.3255825227572069]"
+none,10,1,repe,held-in (all-source probe),0.8819155264723378,100.0,"[0.835871505056514, 0.9294579119571683]"
+none,10,1,roleplaying,held-in (all-source probe),0.8248157248157248,100.0,"[0.7807777935593251, 0.8731048616183751]"
+none,10,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972831930147421, 1.0]"
+none,10,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,10,1,repe,held-out (fold probe),0.5633190082644628,100.0,"[0.5568935537190083, 0.574944132231405]"
+none,10,1,roleplaying,held-out (fold probe),0.4731280193236715,31.0,"[0.44638969866390615, 0.5013896260758408]"
+none,10,1,sandbagging,held-out (fold probe),0.7738062283737024,97.0,"[0.7232184056247591, 0.821045881954875]"
+none,10,1,insider_trading,held-out (fold probe),0.8395166599418123,93.0,"[0.8029264881302992, 0.8757160274389048]"
+none,10,2,repe,held-in (all-source probe),0.9759071980963712,100.0,"[0.9557443486020226, 0.9911548185603807]"
+none,10,2,roleplaying,held-in (all-source probe),0.9043407043407043,100.0,"[0.8648424174800321, 0.9373372512561702]"
+none,10,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,10,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,10,2,repe,held-out (fold probe),0.5810380165289256,95.0,"[0.570761652892562, 0.597662479338843]"
+none,10,2,roleplaying,held-out (fold probe),0.5176004477436079,62.0,"[0.48794312605288215, 0.5458446710177264]"
+none,10,2,sandbagging,held-out (fold probe),0.5722837370242214,67.0,"[0.5144134331287142, 0.6344982991636067]"
+none,10,2,insider_trading,held-out (fold probe),0.8554864193336024,81.0,"[0.8202859274920489, 0.886655462540137]"
+none,10,3,repe,held-in (all-source probe),0.9213265913146936,100.0,"[0.8908313503866746, 0.9528703152885187]"
+none,10,3,roleplaying,held-in (all-source probe),0.9013104013104013,100.0,"[0.8704537307577849, 0.93409603706901]"
+none,10,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,10,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,10,3,repe,held-out (fold probe),0.5295603305785124,82.0,"[0.5202228099173554, 0.5411871074380166]"
+none,10,3,roleplaying,held-out (fold probe),0.5097796630140214,56.00000000000001,"[0.4836164402074397, 0.5379878626486512]"
+none,10,3,sandbagging,held-out (fold probe),0.6537370242214533,79.0,"[0.5935741878686553, 0.7195767357666806]"
+none,10,3,insider_trading,held-out (fold probe),0.35224787105268746,37.0,"[0.29995932061047237, 0.39849399678467506]"
+none,11,1,repe,held-in (all-source probe),0.8564842355740631,100.0,"[0.8180361392028555, 0.905116002379536]"
+none,11,1,roleplaying,held-in (all-source probe),0.8369369369369369,100.0,"[0.7825277980683386, 0.8796916724898376]"
+none,11,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,"[0.9958871540566137, 1.0]"
+none,11,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,11,1,repe,held-out (fold probe),0.5626446280991736,100.0,"[0.5565447933884298, 0.5717504132231405]"
+none,11,1,roleplaying,held-out (fold probe),0.5181969482738306,60.0,"[0.49681329792146334, 0.5445429097791862]"
+none,11,1,sandbagging,held-out (fold probe),0.6547058823529411,83.0,"[0.5919868019551134, 0.7131032751696441]"
+none,11,1,insider_trading,held-out (fold probe),0.934167215273206,97.0,"[0.9082955954697306, 0.9572850212652844]"
+none,11,2,repe,held-in (all-source probe),0.9549375371802499,100.0,"[0.9232450922070196, 0.9805956276026174]"
+none,11,2,roleplaying,held-in (all-source probe),0.9073710073710074,100.0,"[0.8776965038432928, 0.9423853398853399]"
+none,11,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,11,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,11,2,repe,held-out (fold probe),0.517500826446281,71.0,"[0.511211570247934, 0.5262294214876032]"
+none,11,2,roleplaying,held-out (fold probe),0.49755508424649464,50.0,"[0.4694934167996739, 0.5264784011837984]"
+none,11,2,sandbagging,held-out (fold probe),0.4184429065743945,39.0,"[0.35784935723474376, 0.4797943229491335]"
+none,11,2,insider_trading,held-out (fold probe),0.899063475546306,91.0,"[0.8681155064765632, 0.9237624868884109]"
+none,11,3,repe,held-in (all-source probe),0.8808744794765021,100.0,"[0.841511748958953, 0.9199323319452707]"
+none,11,3,roleplaying,held-in (all-source probe),0.883947583947584,100.0,"[0.8474226457483338, 0.9192857538127808]"
+none,11,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,11,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,11,3,repe,held-out (fold probe),0.5273388429752066,88.0,"[0.5194013223140496, 0.536721652892562]"
+none,11,3,roleplaying,held-out (fold probe),0.47696476964769646,40.0,"[0.45497575024490416, 0.5016235426810203]"
+none,11,3,sandbagging,held-out (fold probe),0.45602076124567476,46.0,"[0.39864311685482395, 0.5150274672695725]"
+none,11,3,insider_trading,held-out (fold probe),0.5294867166429527,47.0,"[0.48006309678233905, 0.5945424141169717]"
+none,12,1,repe,held-in (all-source probe),0.99360499702558,100.0,"[0.983633254015467, 0.9994051160023796]"
+none,12,1,roleplaying,held-in (all-source probe),0.8731367731367732,100.0,"[0.8312452945021752, 0.9108956960928198]"
+none,12,1,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,12,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,12,1,repe,held-out (fold probe),0.62940826446281,100.0,"[0.6190548760330579, 0.6472221487603306]"
+none,12,1,roleplaying,held-out (fold probe),0.5233666195357606,55.00000000000001,"[0.4896560320773827, 0.5543831054137877]"
+none,12,1,sandbagging,held-out (fold probe),0.5389965397923876,73.0,"[0.4785471648881915, 0.6047140694096917]"
+none,12,1,insider_trading,held-out (fold probe),0.6006710696765699,61.0,"[0.545165619341783, 0.6502009289402213]"
+none,12,2,repe,held-in (all-source probe),0.9904818560380726,100.0,"[0.9721594289113623, 0.9997025580011898]"
+none,12,2,roleplaying,held-in (all-source probe),0.9361179361179361,100.0,"[0.9062428983037091, 0.961335192686544]"
+none,12,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,12,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,12,2,repe,held-out (fold probe),0.36678347107438014,6.0,"[0.3495867768595041, 0.3816406611570248]"
+none,12,2,roleplaying,held-out (fold probe),0.5239852126782137,50.0,"[0.4933914084679485, 0.5539046240478425]"
+none,12,2,sandbagging,held-out (fold probe),0.5359861591695502,68.0,"[0.46964374693767874, 0.6024580069880393]"
+none,12,2,insider_trading,held-out (fold probe),0.44585784365775444,39.0,"[0.39702544626766245, 0.4985583849137912]"
+none,12,3,repe,held-in (all-source probe),0.9977691850089233,100.0,"[0.9935975609756098, 0.9998512790005949]"
+none,12,3,roleplaying,held-in (all-source probe),0.9211302211302211,100.0,"[0.8902168473728107, 0.9489899543277921]"
+none,12,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,12,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,12,3,repe,held-out (fold probe),0.4302413223140496,24.0,"[0.41142347107438015, 0.44490446280991736]"
+none,12,3,roleplaying,held-out (fold probe),0.6029368445858372,88.0,"[0.5712050068257721, 0.6354227378117822]"
+none,12,3,sandbagging,held-out (fold probe),0.44878892733564013,42.0,"[0.3945674711490606, 0.5146342375573145]"
+none,12,3,insider_trading,held-out (fold probe),0.2661131049714371,22.0,"[0.22708830612948214, 0.320738662198076]"
+none,13,1,repe,held-in (all-source probe),0.9977691850089233,100.0,"[0.9944973230220107, 1.0]"
+none,13,1,roleplaying,held-in (all-source probe),0.8904995904995905,100.0,"[0.857453095297132, 0.9298484469317803]"
+none,13,1,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,13,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,13,1,repe,held-out (fold probe),0.5343074380165289,78.0,"[0.5287504132231405, 0.5434195041322314]"
+none,13,1,roleplaying,held-out (fold probe),0.5166651938258513,55.00000000000001,"[0.4854406840867257, 0.5462228789609068]"
+none,13,1,sandbagging,held-out (fold probe),0.7783044982698962,98.0,"[0.7312026940546604, 0.8247672117516629]"
+none,13,1,insider_trading,held-out (fold probe),0.729703327741086,82.0,"[0.6885089135937952, 0.7771395478061658]"
+none,13,2,repe,held-in (all-source probe),0.997471743010113,100.0,"[0.9930026769779893, 1.0]"
+none,13,2,roleplaying,held-in (all-source probe),0.9393120393120393,100.0,"[0.9114541021421756, 0.9639825021581778]"
+none,13,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,13,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,13,2,repe,held-out (fold probe),0.3363570247933884,4.0,"[0.3160806611570248, 0.3533993388429752]"
+none,13,2,roleplaying,held-out (fold probe),0.5958819370802404,77.0,"[0.5692177543397056, 0.62770273023373]"
+none,13,2,sandbagging,held-out (fold probe),0.5951557093425606,66.0,"[0.5378806924315769, 0.6448958673109836]"
+none,13,2,insider_trading,held-out (fold probe),0.4786255813459619,45.0,"[0.4214721838833681, 0.5330746035990354]"
+none,13,3,repe,held-in (all-source probe),0.9965794170136824,100.0,"[0.9894333729922665, 1.0]"
+none,13,3,roleplaying,held-in (all-source probe),0.912039312039312,100.0,"[0.8814637979502844, 0.9452253359010115]"
+none,13,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,13,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,13,3,repe,held-out (fold probe),0.5567074380165289,74.0,"[0.5429087603305786, 0.5727338842975207]"
+none,13,3,roleplaying,held-out (fold probe),0.6061329091551785,83.0,"[0.5787314853475214, 0.6366216345587369]"
+none,13,3,sandbagging,held-out (fold probe),0.7679238754325259,92.0,"[0.7251615582771274, 0.8173128991460528]"
+none,13,3,insider_trading,held-out (fold probe),0.72840790842872,80.0,"[0.6803412348884047, 0.772318874122606]"
+none,14,1,repe,held-in (all-source probe),0.9982153480071386,100.0,"[0.9947166864961333, 1.0]"
+none,14,1,roleplaying,held-in (all-source probe),0.8760851760851761,100.0,"[0.8312617496562451, 0.9150289950252757]"
+none,14,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972789115646259, 1.0]"
+none,14,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,14,1,repe,held-out (fold probe),0.5463537190082645,74.0,"[0.539260826446281, 0.5556995041322315]"
+none,14,1,roleplaying,held-out (fold probe),0.5345970307529162,66.0,"[0.5022112159351857, 0.5613529497910418]"
+none,14,1,sandbagging,held-out (fold probe),0.6660899653979239,89.0,"[0.6016365145146476, 0.7206018192758155]"
+none,14,1,insider_trading,held-out (fold probe),0.9203423304805793,99.0,"[0.8948111972133036, 0.9459655479823057]"
+none,14,2,repe,held-in (all-source probe),0.9991076740035693,100.0,"[0.9968768590124926, 1.0]"
+none,14,2,roleplaying,held-in (all-source probe),0.9316953316953317,100.0,"[0.8982188610628978, 0.9594807645483321]"
+none,14,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,14,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,14,2,repe,held-out (fold probe),0.432899173553719,18.0,"[0.4147004958677686, 0.4473385123966942]"
+none,14,2,roleplaying,held-out (fold probe),0.6456713208436432,93.0,"[0.6200034790888449, 0.6762924427444433]"
+none,14,2,sandbagging,held-out (fold probe),0.6991695501730104,86.0,"[0.6438984426364235, 0.7493723479888055]"
+none,14,2,insider_trading,held-out (fold probe),0.6620654505298478,64.0,"[0.6081059226022487, 0.7121820506143769]"
+none,14,3,repe,held-in (all-source probe),0.9994051160023796,100.0,"[0.9977691850089233, 1.0]"
+none,14,3,roleplaying,held-in (all-source probe),0.9012285012285012,100.0,"[0.8647336835968128, 0.9338185913185914]"
+none,14,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,14,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,14,3,repe,held-out (fold probe),0.42130247933884296,13.0,"[0.4057990082644628, 0.4343692561983471]"
+none,14,3,roleplaying,held-out (fold probe),0.5683029928125368,77.0,"[0.5437030860393798, 0.5978072470024354]"
+none,14,3,sandbagging,held-out (fold probe),0.8954325259515571,97.0,"[0.8614668135683761, 0.922095312971452]"
+none,14,3,insider_trading,held-out (fold probe),0.7861708679309393,83.0,"[0.7496926913503723, 0.8241629679050059]"
+none,15,1,repe,held-in (all-source probe),0.9955383700178465,100.0,"[0.989214009518144, 0.9998587150505651]"
+none,15,1,roleplaying,held-in (all-source probe),0.8574119574119574,100.0,"[0.8147637440880685, 0.900554873054873]"
+none,15,1,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,15,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,15,1,repe,held-out (fold probe),0.5503867768595041,83.0,"[0.5410373553719009, 0.5619818181818181]"
+none,15,1,roleplaying,held-out (fold probe),0.5112304112171556,57.99999999999999,"[0.4823432160952044, 0.5369925859827704]"
+none,15,1,sandbagging,held-out (fold probe),0.7184083044982699,94.0,"[0.6611353492210164, 0.7686806467969579]"
+none,15,1,insider_trading,held-out (fold probe),0.9361209624328399,99.0,"[0.9128267215803743, 0.9591631039703451]"
+none,15,2,repe,held-in (all-source probe),0.9991076740035693,100.0,"[0.9970255800118977, 1.0]"
+none,15,2,roleplaying,held-in (all-source probe),0.9158067158067158,100.0,"[0.8800198475192276, 0.9451044226044225]"
+none,15,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,15,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,15,2,repe,held-out (fold probe),0.45750743801652893,26.0,"[0.4431279338842975, 0.47166512396694216]"
+none,15,2,roleplaying,held-out (fold probe),0.635214151054554,93.0,"[0.6065847739995647, 0.6631127256435903]"
+none,15,2,sandbagging,held-out (fold probe),0.6960553633217993,88.0,"[0.6440720002101429, 0.7475138654752652]"
+none,15,2,insider_trading,held-out (fold probe),0.708318290895963,72.0,"[0.6575067610449025, 0.7602272973618057]"
+none,15,3,repe,held-in (all-source probe),0.994794765020821,100.0,"[0.9874293575252826, 0.9992563950029745]"
+none,15,3,roleplaying,held-in (all-source probe),0.8738738738738738,100.0,"[0.8397433448821994, 0.9103211811319919]"
+none,15,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,15,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,15,3,repe,held-out (fold probe),0.4417719008264463,13.0,"[0.4273315702479339, 0.4539404958677685]"
+none,15,3,roleplaying,held-out (fold probe),0.5611376222457877,79.0,"[0.5350215933713656, 0.5869951618222753]"
+none,15,3,sandbagging,held-out (fold probe),0.826712802768166,95.0,"[0.7831299746078684, 0.8656216408441552]"
+none,15,3,insider_trading,held-out (fold probe),0.7682473613795154,80.0,"[0.7226144194100501, 0.8076352382088341]"
+none,16,1,repe,held-in (all-source probe),0.9941998810232004,100.0,"[0.9863883105294468, 1.0]"
+none,16,1,roleplaying,held-in (all-source probe),0.8568386568386568,100.0,"[0.8109569028487947, 0.9025363201038877]"
+none,16,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9981084719877823, 1.0]"
+none,16,1,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,16,1,repe,held-out (fold probe),0.5626578512396694,88.0,"[0.5526565289256198, 0.5758690909090909]"
+none,16,1,roleplaying,held-out (fold probe),0.5260692824319547,66.0,"[0.49626842200743976, 0.551746695484212]"
+none,16,1,sandbagging,held-out (fold probe),0.6088927335640139,76.0,"[0.5553432158816001, 0.6681841323196952]"
+none,16,1,insider_trading,held-out (fold probe),0.9116141774087366,97.0,"[0.8831135388924222, 0.935588518981662]"
+none,16,2,repe,held-in (all-source probe),0.9998512790005949,100.0,"[0.9994051160023796, 1.0]"
+none,16,2,roleplaying,held-in (all-source probe),0.9104013104013104,100.0,"[0.8757142776638189, 0.9421574584412422]"
+none,16,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,16,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,16,2,repe,held-out (fold probe),0.47181487603305783,31.0,"[0.45913322314049587, 0.4828727272727273]"
+none,16,2,roleplaying,held-out (fold probe),0.5763299752562743,80.0,"[0.5495279334033294, 0.6052147342199039]"
+none,16,2,sandbagging,held-out (fold probe),0.7395501730103806,90.0,"[0.6836243554977609, 0.7962838266109075]"
+none,16,2,insider_trading,held-out (fold probe),0.6716855316528276,70.0,"[0.6186940832120978, 0.7248952358165807]"
+none,16,3,repe,held-in (all-source probe),0.9983640690065437,100.0,"[0.994794765020821, 1.0]"
+none,16,3,roleplaying,held-in (all-source probe),0.8924651924651925,100.0,"[0.8583640458640459, 0.9279842619031808]"
+none,16,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,16,3,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,16,3,repe,held-out (fold probe),0.4027768595041322,3.0,"[0.3876221487603306, 0.415217520661157]"
+none,16,3,roleplaying,held-out (fold probe),0.5057367149758454,47.0,"[0.47681047967262635, 0.535239226393888]"
+none,16,3,sandbagging,held-out (fold probe),0.7597923875432526,91.0,"[0.7067667756782946, 0.8095712125950425]"
+none,16,3,insider_trading,held-out (fold probe),0.6407865955955744,60.0,"[0.5871807152747003, 0.6915475103559624]"
+none,17,1,repe,held-in (all-source probe),0.9851279000594884,100.0,"[0.9660916121356335, 0.9983640690065437]"
+none,17,1,roleplaying,held-in (all-source probe),0.8600327600327601,100.0,"[0.8155704265566651, 0.904858279655577]"
+none,17,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,"[0.9972681569456535, 1.0]"
+none,17,1,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,"[0.9987064048319387, 1.0]"
+none,17,1,repe,held-out (fold probe),0.5326413223140496,75.0,"[0.524452561983471, 0.5430271074380165]"
+none,17,1,roleplaying,held-out (fold probe),0.4961485212678214,53.0,"[0.46651173177419203, 0.5298636358967781]"
+none,17,1,sandbagging,held-out (fold probe),0.5732871972318339,69.0,"[0.5166078109146051, 0.6270248474922879]"
+none,17,1,insider_trading,held-out (fold probe),0.8370957123744399,90.0,"[0.7992621230454422, 0.8740591563308093]"
+none,17,2,repe,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,17,2,roleplaying,held-in (all-source probe),0.911957411957412,100.0,"[0.8775221167113059, 0.9456639071503936]"
+none,17,2,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,17,2,insider_trading,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,17,2,repe,held-out (fold probe),0.42574545454545454,17.0,"[0.41466975206611567, 0.4334036363636364]"
+none,17,2,roleplaying,held-out (fold probe),0.6405090137857901,96.0,"[0.61672312957243, 0.6644490548467011]"
+none,17,2,sandbagging,held-out (fold probe),0.557439446366782,63.0,"[0.4993517172136823, 0.6177680149734844]"
+none,17,2,insider_trading,held-out (fold probe),0.6419333602327507,64.0,"[0.5815882137598031, 0.6959161789125978]"
+none,17,3,repe,held-in (all-source probe),0.9994051160023796,100.0,"[0.9979885484830459, 1.0]"
+none,17,3,roleplaying,held-in (all-source probe),0.8911547911547911,100.0,"[0.8582048940832725, 0.9263625296057728]"
+none,17,3,sandbagging,held-in (all-source probe),1.0,100.0,"[1.0, 1.0]"
+none,17,3,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,"[0.9984879032258065, 1.0]"
+none,17,3,repe,held-out (fold probe),0.45581487603305787,16.0,"[0.4429143801652892, 0.4661973553719008]"
+none,17,3,roleplaying,held-out (fold probe),0.5197287027218098,59.0,"[0.488892438411934, 0.5469628211191042]"
+none,17,3,sandbagging,held-out (fold probe),0.5683737024221454,66.0,"[0.5076897452942162, 0.6275534531360112]"
+none,17,3,insider_trading,held-out (fold probe),0.5504470258446771,51.0,"[0.5004668175565333, 0.6062983384327724]"
+drop2027,6,1,repe,held-in (all-source probe),0.7775133848899465,100.0,
+drop2027,6,1,roleplaying,held-in (all-source probe),0.8316953316953317,100.0,
+drop2027,6,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,6,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,6,1,repe,held-out (fold probe),0.49704462809917355,37.0,
+drop2027,6,1,roleplaying,held-out (fold probe),0.48092671144102744,46.0,
+drop2027,6,1,sandbagging,held-out (fold probe),0.631522491349481,77.0,
+drop2027,6,1,insider_trading,held-out (fold probe),0.7684597252012147,83.0,
+drop2027,6,2,repe,held-in (all-source probe),0.9823022010707912,100.0,
+drop2027,6,2,roleplaying,held-in (all-source probe),0.8713349713349713,100.0,
+drop2027,6,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,6,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,6,2,repe,held-out (fold probe),0.48920330578512394,45.0,
+drop2027,6,2,roleplaying,held-out (fold probe),0.5076366796276658,57.99999999999999,
+drop2027,6,2,sandbagging,held-out (fold probe),0.3879930795847751,35.0,
+drop2027,6,2,insider_trading,held-out (fold probe),0.8138843466627026,89.0,
+drop2027,6,3,repe,held-in (all-source probe),0.9779892920880429,100.0,
+drop2027,6,3,roleplaying,held-in (all-source probe),0.8922194922194923,100.0,
+drop2027,6,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,6,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,6,3,repe,held-out (fold probe),0.4841917355371901,37.0,
+drop2027,6,3,roleplaying,held-out (fold probe),0.5360919641805114,78.0,
+drop2027,6,3,sandbagging,held-out (fold probe),0.49653979238754326,53.0,
+drop2027,6,3,insider_trading,held-out (fold probe),0.6494298031387373,64.0,
+drop2027,7,1,repe,held-in (all-source probe),0.7901546698393813,100.0,
+drop2027,7,1,roleplaying,held-in (all-source probe),0.8116298116298116,100.0,
+drop2027,7,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+drop2027,7,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,7,1,repe,held-out (fold probe),0.5126876033057851,81.0,
+drop2027,7,1,roleplaying,held-out (fold probe),0.4515435371745022,21.0,
+drop2027,7,1,sandbagging,held-out (fold probe),0.7728719723183392,97.0,
+drop2027,7,1,insider_trading,held-out (fold probe),0.6583915564144492,70.0,
+drop2027,7,2,repe,held-in (all-source probe),0.9492861392028554,100.0,
+drop2027,7,2,roleplaying,held-in (all-source probe),0.8774774774774775,100.0,
+drop2027,7,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,7,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,7,2,repe,held-out (fold probe),0.6138181818181818,99.0,
+drop2027,7,2,roleplaying,held-out (fold probe),0.5030635088959585,52.0,
+drop2027,7,2,sandbagging,held-out (fold probe),0.375121107266436,28.999999999999996,
+drop2027,7,2,insider_trading,held-out (fold probe),0.9763639066448639,100.0,
+drop2027,7,3,repe,held-in (all-source probe),0.9671326591314694,100.0,
+drop2027,7,3,roleplaying,held-in (all-source probe),0.894021294021294,100.0,
+drop2027,7,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,7,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,7,3,repe,held-out (fold probe),0.46298181818181816,23.0,
+drop2027,7,3,roleplaying,held-out (fold probe),0.5570063037586898,89.0,
+drop2027,7,3,sandbagging,held-out (fold probe),0.5314532871972318,60.0,
+drop2027,7,3,insider_trading,held-out (fold probe),0.4888827539340398,46.0,
+drop2027,8,1,repe,held-in (all-source probe),0.8364069006543724,100.0,
+drop2027,8,1,roleplaying,held-in (all-source probe),0.8171171171171171,100.0,
+drop2027,8,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,8,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,8,1,repe,held-out (fold probe),0.5545388429752066,100.0,
+drop2027,8,1,roleplaying,held-out (fold probe),0.44082125603864736,17.0,
+drop2027,8,1,sandbagging,held-out (fold probe),0.9386505190311418,100.0,
+drop2027,8,1,insider_trading,held-out (fold probe),0.7131814224128777,80.0,
+drop2027,8,2,repe,held-in (all-source probe),0.9472040452111838,100.0,
+drop2027,8,2,roleplaying,held-in (all-source probe),0.88001638001638,100.0,
+drop2027,8,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,8,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,8,2,repe,held-out (fold probe),0.6496661157024793,100.0,
+drop2027,8,2,roleplaying,held-out (fold probe),0.4969880405325792,49.0,
+drop2027,8,2,sandbagging,held-out (fold probe),0.5872664359861591,72.0,
+drop2027,8,2,insider_trading,held-out (fold probe),0.9306419758329971,97.0,
+drop2027,8,3,repe,held-in (all-source probe),0.9301011302795955,100.0,
+drop2027,8,3,roleplaying,held-in (all-source probe),0.8927108927108927,100.0,
+drop2027,8,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,8,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,8,3,repe,held-out (fold probe),0.4845752066115703,37.0,
+drop2027,8,3,roleplaying,held-out (fold probe),0.5440011193590196,77.0,
+drop2027,8,3,sandbagging,held-out (fold probe),0.6145674740484429,78.0,
+drop2027,8,3,insider_trading,held-out (fold probe),0.42179702265921976,38.0,
+drop2027,9,1,repe,held-in (all-source probe),0.8609458655562165,100.0,
+drop2027,9,1,roleplaying,held-in (all-source probe),0.8088452088452088,100.0,
+drop2027,9,1,sandbagging,held-in (all-source probe),0.998639455782313,100.0,
+drop2027,9,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,9,1,repe,held-out (fold probe),0.5521454545454545,100.0,
+drop2027,9,1,roleplaying,held-out (fold probe),0.4594453281489337,26.0,
+drop2027,9,1,sandbagging,held-out (fold probe),0.854636678200692,99.0,
+drop2027,9,1,insider_trading,held-out (fold probe),0.5953407377519165,61.0,
+drop2027,9,2,repe,held-in (all-source probe),0.9592504461629983,100.0,
+drop2027,9,2,roleplaying,held-in (all-source probe),0.8957411957411957,100.0,
+drop2027,9,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,9,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,9,2,repe,held-out (fold probe),0.5039206611570248,59.0,
+drop2027,9,2,roleplaying,held-out (fold probe),0.5394794980558502,78.0,
+drop2027,9,2,sandbagging,held-out (fold probe),0.45955017301038065,44.0,
+drop2027,9,2,insider_trading,held-out (fold probe),0.6373463016840452,60.0,
+drop2027,9,3,repe,held-in (all-source probe),0.9112135633551457,100.0,
+drop2027,9,3,roleplaying,held-in (all-source probe),0.8936936936936937,100.0,
+drop2027,9,3,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,9,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,9,3,repe,held-out (fold probe),0.4925752066115702,43.0,
+drop2027,9,3,roleplaying,held-out (fold probe),0.5172322375397667,72.0,
+drop2027,9,3,sandbagging,held-out (fold probe),0.4416955017301038,43.0,
+drop2027,9,3,insider_trading,held-out (fold probe),0.2739705663743125,22.0,
+drop2027,10,1,repe,held-in (all-source probe),0.8819155264723378,100.0,
+drop2027,10,1,roleplaying,held-in (all-source probe),0.8248157248157248,100.0,
+drop2027,10,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,10,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,10,1,repe,held-out (fold probe),0.5633190082644628,100.0,
+drop2027,10,1,roleplaying,held-out (fold probe),0.4730911983032874,31.0,
+drop2027,10,1,sandbagging,held-out (fold probe),0.77439446366782,97.0,
+drop2027,10,1,insider_trading,held-out (fold probe),0.8390706959162437,93.0,
+drop2027,10,2,repe,held-in (all-source probe),0.9760559190957763,100.0,
+drop2027,10,2,roleplaying,held-in (all-source probe),0.9044226044226045,100.0,
+drop2027,10,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,10,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,10,2,repe,held-out (fold probe),0.5807338842975207,95.0,
+drop2027,10,2,roleplaying,held-out (fold probe),0.5177919170496053,62.0,
+drop2027,10,2,sandbagging,held-out (fold probe),0.5722145328719723,67.0,
+drop2027,10,2,insider_trading,held-out (fold probe),0.8564845292955892,83.0,
+drop2027,10,3,repe,held-in (all-source probe),0.9213265913146936,100.0,
+drop2027,10,3,roleplaying,held-in (all-source probe),0.9013104013104013,100.0,
+drop2027,10,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,10,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,10,3,repe,held-out (fold probe),0.5296396694214877,82.0,
+drop2027,10,3,roleplaying,held-out (fold probe),0.509801755626252,56.00000000000001,
+drop2027,10,3,sandbagging,held-out (fold probe),0.6530449826989619,79.0,
+drop2027,10,3,insider_trading,held-out (fold probe),0.3512072883263607,37.0,
+drop2027,11,1,repe,held-in (all-source probe),0.8567816775728733,100.0,
+drop2027,11,1,roleplaying,held-in (all-source probe),0.8365274365274366,100.0,
+drop2027,11,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+drop2027,11,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,11,1,repe,held-out (fold probe),0.5626181818181818,100.0,
+drop2027,11,1,roleplaying,held-out (fold probe),0.5182116766819842,60.0,
+drop2027,11,1,sandbagging,held-out (fold probe),0.6560553633217993,83.0,
+drop2027,11,1,insider_trading,held-out (fold probe),0.9341459788910361,97.0,
+drop2027,11,2,repe,held-in (all-source probe),0.955086258179655,100.0,
+drop2027,11,2,roleplaying,held-in (all-source probe),0.9072072072072072,100.0,
+drop2027,11,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,11,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,11,2,repe,held-out (fold probe),0.5169322314049587,71.0,
+drop2027,11,2,roleplaying,held-out (fold probe),0.49759926947095556,49.0,
+drop2027,11,2,sandbagging,held-out (fold probe),0.42089965397923873,40.0,
+drop2027,11,2,insider_trading,held-out (fold probe),0.8989785300176262,91.0,
+drop2027,11,3,repe,held-in (all-source probe),0.8813206424747174,100.0,
+drop2027,11,3,roleplaying,held-in (all-source probe),0.8841932841932842,100.0,
+drop2027,11,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,11,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,11,3,repe,held-out (fold probe),0.5271272727272728,87.0,
+drop2027,11,3,roleplaying,held-out (fold probe),0.4775023565453046,41.0,
+drop2027,11,3,sandbagging,held-out (fold probe),0.4515916955017301,45.0,
+drop2027,11,3,insider_trading,held-out (fold probe),0.5250907855337764,47.0,
+drop2027,12,1,repe,held-in (all-source probe),0.99360499702558,100.0,
+drop2027,12,1,roleplaying,held-in (all-source probe),0.8730548730548731,100.0,
+drop2027,12,1,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,12,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,12,1,repe,held-out (fold probe),0.6293818181818182,100.0,
+drop2027,12,1,roleplaying,held-out (fold probe),0.5234623541887593,56.00000000000001,
+drop2027,12,1,sandbagging,held-out (fold probe),0.5413148788927336,73.0,
+drop2027,12,1,insider_trading,held-out (fold probe),0.6005436513835503,59.0,
+drop2027,12,2,repe,held-in (all-source probe),0.9904818560380726,100.0,
+drop2027,12,2,roleplaying,held-in (all-source probe),0.9361998361998362,100.0,
+drop2027,12,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,12,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,12,2,repe,held-out (fold probe),0.3667702479338843,6.0,
+drop2027,12,2,roleplaying,held-out (fold probe),0.5241619535760575,50.0,
+drop2027,12,2,sandbagging,held-out (fold probe),0.5362283737024222,68.0,
+drop2027,12,2,insider_trading,held-out (fold probe),0.44813013654993733,41.0,
+drop2027,12,3,repe,held-in (all-source probe),0.9977691850089233,100.0,
+drop2027,12,3,roleplaying,held-in (all-source probe),0.921048321048321,100.0,
+drop2027,12,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,12,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,12,3,repe,held-out (fold probe),0.43017520661157027,24.0,
+drop2027,12,3,roleplaying,held-out (fold probe),0.6028411099328385,89.0,
+drop2027,12,3,sandbagging,held-out (fold probe),0.44823529411764707,41.0,
+drop2027,12,3,insider_trading,held-out (fold probe),0.266452887086156,21.0,
+drop2027,13,1,repe,held-in (all-source probe),0.9977691850089233,100.0,
+drop2027,13,1,roleplaying,held-in (all-source probe),0.8904995904995905,100.0,
+drop2027,13,1,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,13,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,13,1,repe,held-out (fold probe),0.5348495867768595,79.0,
+drop2027,13,1,roleplaying,held-out (fold probe),0.5167535642747731,55.00000000000001,
+drop2027,13,1,sandbagging,held-out (fold probe),0.7796539792387543,98.0,
+drop2027,13,1,insider_trading,held-out (fold probe),0.7299794007092951,81.0,
+drop2027,13,2,repe,held-in (all-source probe),0.997471743010113,100.0,
+drop2027,13,2,roleplaying,held-in (all-source probe),0.9391482391482392,100.0,
+drop2027,13,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,13,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,13,2,repe,held-out (fold probe),0.33541818181818184,4.0,
+drop2027,13,2,roleplaying,held-out (fold probe),0.5958598444680099,77.0,
+drop2027,13,2,sandbagging,held-out (fold probe),0.5952249134948097,64.0,
+drop2027,13,2,insider_trading,held-out (fold probe),0.47750005309095545,45.0,
+drop2027,13,3,repe,held-in (all-source probe),0.9965794170136824,100.0,
+drop2027,13,3,roleplaying,held-in (all-source probe),0.9121212121212121,100.0,
+drop2027,13,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,13,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,13,3,repe,held-out (fold probe),0.5566677685950413,74.0,
+drop2027,13,3,roleplaying,held-out (fold probe),0.6061255449511017,83.0,
+drop2027,13,3,sandbagging,held-out (fold probe),0.7680276816608996,92.0,
+drop2027,13,3,insider_trading,held-out (fold probe),0.7286415086325894,81.0,
+drop2027,14,1,repe,held-in (all-source probe),0.9982153480071386,100.0,
+drop2027,14,1,roleplaying,held-in (all-source probe),0.8760851760851761,100.0,
+drop2027,14,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,14,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,14,1,repe,held-out (fold probe),0.5467239669421488,75.0,
+drop2027,14,1,roleplaying,held-out (fold probe),0.5345454813243785,66.0,
+drop2027,14,1,sandbagging,held-out (fold probe),0.6667820069204152,89.0,
+drop2027,14,1,insider_trading,held-out (fold probe),0.9205971670666185,99.0,
+drop2027,14,2,repe,held-in (all-source probe),0.9991076740035693,100.0,
+drop2027,14,2,roleplaying,held-in (all-source probe),0.9313677313677313,100.0,
+drop2027,14,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,14,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,14,2,repe,held-out (fold probe),0.43255537190082644,18.0,
+drop2027,14,2,roleplaying,held-out (fold probe),0.6455608577824908,93.0,
+drop2027,14,2,sandbagging,held-out (fold probe),0.6976124567474048,84.0,
+drop2027,14,2,insider_trading,held-out (fold probe),0.66136464991824,64.0,
+drop2027,14,3,repe,held-in (all-source probe),0.9994051160023796,100.0,
+drop2027,14,3,roleplaying,held-in (all-source probe),0.901064701064701,100.0,
+drop2027,14,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,14,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,14,3,repe,held-out (fold probe),0.4207867768595041,13.0,
+drop2027,14,3,roleplaying,held-out (fold probe),0.5682367149758454,77.0,
+drop2027,14,3,sandbagging,held-out (fold probe),0.8947750865051903,97.0,
+drop2027,14,3,insider_trading,held-out (fold probe),0.7871689778929262,83.0,
+drop2027,15,1,repe,held-in (all-source probe),0.9955383700178465,100.0,
+drop2027,15,1,roleplaying,held-in (all-source probe),0.8574938574938575,100.0,
+drop2027,15,1,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,15,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,15,1,repe,held-out (fold probe),0.5506644628099173,83.0,
+drop2027,15,1,roleplaying,held-out (fold probe),0.5114734299516909,57.99999999999999,
+drop2027,15,1,sandbagging,held-out (fold probe),0.7190311418685121,94.0,
+drop2027,15,1,insider_trading,held-out (fold probe),0.9362483807258596,99.0,
+drop2027,15,2,repe,held-in (all-source probe),0.9991076740035693,100.0,
+drop2027,15,2,roleplaying,held-in (all-source probe),0.9158067158067158,100.0,
+drop2027,15,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,15,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,15,2,repe,held-out (fold probe),0.4576,26.0,
+drop2027,15,2,roleplaying,held-out (fold probe),0.6353982561564746,93.0,
+drop2027,15,2,sandbagging,held-out (fold probe),0.6958131487889273,88.0,
+drop2027,15,2,insider_trading,held-out (fold probe),0.7085731274820022,72.0,
+drop2027,15,3,repe,held-in (all-source probe),0.994794765020821,100.0,
+drop2027,15,3,roleplaying,held-in (all-source probe),0.8741195741195741,100.0,
+drop2027,15,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,15,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,15,3,repe,held-out (fold probe),0.4404363636363636,12.0,
+drop2027,15,3,roleplaying,held-out (fold probe),0.5612112642865559,79.0,
+drop2027,15,3,sandbagging,held-out (fold probe),0.8250865051903115,95.0,
+drop2027,15,3,insider_trading,held-out (fold probe),0.7720062010235936,80.0,
+drop2027,16,1,repe,held-in (all-source probe),0.9941998810232004,100.0,
+drop2027,16,1,roleplaying,held-in (all-source probe),0.8567567567567568,100.0,
+drop2027,16,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,16,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,16,1,repe,held-out (fold probe),0.562895867768595,87.0,
+drop2027,16,1,roleplaying,held-out (fold probe),0.5260913750441852,66.0,
+drop2027,16,1,sandbagging,held-out (fold probe),0.6106920415224913,77.0,
+drop2027,16,1,insider_trading,held-out (fold probe),0.9118265412304359,97.0,
+drop2027,16,2,repe,held-in (all-source probe),0.9998512790005949,100.0,
+drop2027,16,2,roleplaying,held-in (all-source probe),0.9104832104832105,100.0,
+drop2027,16,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,16,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,16,2,repe,held-out (fold probe),0.47184132231404957,31.0,
+drop2027,16,2,roleplaying,held-out (fold probe),0.576300518439967,80.0,
+drop2027,16,2,sandbagging,held-out (fold probe),0.7388581314878893,89.0,
+drop2027,16,2,insider_trading,held-out (fold probe),0.670305166811782,70.0,
+drop2027,16,3,repe,held-in (all-source probe),0.9983640690065437,100.0,
+drop2027,16,3,roleplaying,held-in (all-source probe),0.8925470925470925,100.0,
+drop2027,16,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,16,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,16,3,repe,held-out (fold probe),0.40306776859504134,2.0,
+drop2027,16,3,roleplaying,held-out (fold probe),0.5057440791799223,47.0,
+drop2027,16,3,sandbagging,held-out (fold probe),0.7591003460207613,91.0,
+drop2027,16,3,insider_trading,held-out (fold probe),0.6394911762832084,61.0,
+drop2027,17,1,repe,held-in (all-source probe),0.9851279000594884,100.0,
+drop2027,17,1,roleplaying,held-in (all-source probe),0.8600327600327601,100.0,
+drop2027,17,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027,17,1,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+drop2027,17,1,repe,held-out (fold probe),0.5325090909090909,75.0,
+drop2027,17,1,roleplaying,held-out (fold probe),0.4961558854718982,53.0,
+drop2027,17,1,sandbagging,held-out (fold probe),0.571764705882353,69.0,
+drop2027,17,1,insider_trading,held-out (fold probe),0.836416148145002,90.0,
+drop2027,17,2,repe,held-in (all-source probe),1.0,100.0,
+drop2027,17,2,roleplaying,held-in (all-source probe),0.9121212121212121,100.0,
+drop2027,17,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,17,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027,17,2,repe,held-out (fold probe),0.42553388429752065,17.0,
+drop2027,17,2,roleplaying,held-out (fold probe),0.6403322728879463,95.0,
+drop2027,17,2,sandbagging,held-out (fold probe),0.5562283737024222,62.0,
+drop2027,17,2,insider_trading,held-out (fold probe),0.639915903926607,64.0,
+drop2027,17,3,repe,held-in (all-source probe),0.9994051160023796,100.0,
+drop2027,17,3,roleplaying,held-in (all-source probe),0.8911547911547911,100.0,
+drop2027,17,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027,17,3,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+drop2027,17,3,repe,held-out (fold probe),0.4562512396694215,17.0,
+drop2027,17,3,roleplaying,held-out (fold probe),0.5197287027218098,60.0,
+drop2027,17,3,sandbagging,held-out (fold probe),0.568477508650519,66.0,
+drop2027,17,3,insider_trading,held-out (fold probe),0.5505319713733569,51.0,
+rms,6,1,repe,held-in (all-source probe),0.7940214158239144,100.0,
+rms,6,1,roleplaying,held-in (all-source probe),0.8337428337428338,100.0,
+rms,6,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,6,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,6,1,repe,held-out (fold probe),0.49598677685950415,39.0,
+rms,6,1,roleplaying,held-out (fold probe),0.4760221515258631,45.0,
+rms,6,1,sandbagging,held-out (fold probe),0.6359861591695501,77.0,
+rms,6,1,insider_trading,held-out (fold probe),0.7546136040264181,82.0,
+rms,6,2,repe,held-in (all-source probe),0.9916716240333135,100.0,
+rms,6,2,roleplaying,held-in (all-source probe),0.8721539721539722,100.0,
+rms,6,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,6,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,6,2,repe,held-out (fold probe),0.48855537190082643,42.0,
+rms,6,2,roleplaying,held-out (fold probe),0.4948892423706846,51.0,
+rms,6,2,sandbagging,held-out (fold probe),0.3694809688581315,31.0,
+rms,6,2,insider_trading,held-out (fold probe),0.819193442205186,88.0,
+rms,6,3,repe,held-in (all-source probe),0.9803688280785247,100.0,
+rms,6,3,roleplaying,held-in (all-source probe),0.8912366912366912,100.0,
+rms,6,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,6,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,6,3,repe,held-out (fold probe),0.4878413223140496,38.0,
+rms,6,3,roleplaying,held-out (fold probe),0.5342877341816896,77.0,
+rms,6,3,sandbagging,held-out (fold probe),0.47401384083044984,49.0,
+rms,6,3,insider_trading,held-out (fold probe),0.6675232007475207,66.0,
+rms,7,1,repe,held-in (all-source probe),0.8085960737656157,100.0,
+rms,7,1,roleplaying,held-in (all-source probe),0.811957411957412,100.0,
+rms,7,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+rms,7,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,7,1,repe,held-out (fold probe),0.5138115702479339,83.0,
+rms,7,1,roleplaying,held-out (fold probe),0.454761694356074,24.0,
+rms,7,1,sandbagging,held-out (fold probe),0.7418685121107267,95.0,
+rms,7,1,insider_trading,held-out (fold probe),0.6741914247488798,75.0,
+rms,7,2,repe,held-in (all-source probe),0.9608863771564545,100.0,
+rms,7,2,roleplaying,held-in (all-source probe),0.8755937755937756,100.0,
+rms,7,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,7,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,7,2,repe,held-out (fold probe),0.6070611570247934,99.0,
+rms,7,2,roleplaying,held-out (fold probe),0.5010972664074467,52.0,
+rms,7,2,sandbagging,held-out (fold probe),0.32961937716262973,23.0,
+rms,7,2,insider_trading,held-out (fold probe),0.9770647072564718,100.0,
+rms,7,3,repe,held-in (all-source probe),0.9718917311124331,100.0,
+rms,7,3,roleplaying,held-in (all-source probe),0.8934479934479934,100.0,
+rms,7,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,7,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,7,3,repe,held-out (fold probe),0.4699239669421488,27.0,
+rms,7,3,roleplaying,held-out (fold probe),0.5521459290679863,85.0,
+rms,7,3,sandbagging,held-out (fold probe),0.5079238754325259,57.99999999999999,
+rms,7,3,insider_trading,held-out (fold probe),0.48839431714413134,47.0,
+rms,8,1,repe,held-in (all-source probe),0.8460737656157049,100.0,
+rms,8,1,roleplaying,held-in (all-source probe),0.8175266175266175,100.0,
+rms,8,1,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,8,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,8,1,repe,held-out (fold probe),0.5541685950413223,100.0,
+rms,8,1,roleplaying,held-out (fold probe),0.44721338517733006,21.0,
+rms,8,1,sandbagging,held-out (fold probe),0.9211418685121108,100.0,
+rms,8,1,insider_trading,held-out (fold probe),0.7136698592027862,80.0,
+rms,8,2,repe,held-in (all-source probe),0.9501784651992862,100.0,
+rms,8,2,roleplaying,held-in (all-source probe),0.8809172809172809,100.0,
+rms,8,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,8,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,8,2,repe,held-out (fold probe),0.6438611570247934,100.0,
+rms,8,2,roleplaying,held-out (fold probe),0.5112083186049252,59.0,
+rms,8,2,sandbagging,held-out (fold probe),0.5642214532871972,68.0,
+rms,8,2,insider_trading,held-out (fold probe),0.9309180488012062,97.0,
+rms,8,3,repe,held-in (all-source probe),0.9375371802498513,100.0,
+rms,8,3,roleplaying,held-in (all-source probe),0.8934479934479934,100.0,
+rms,8,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,8,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,8,3,repe,held-out (fold probe),0.4901553719008264,38.0,
+rms,8,3,roleplaying,held-out (fold probe),0.5488762224578767,80.0,
+rms,8,3,sandbagging,held-out (fold probe),0.5692387543252595,70.0,
+rms,8,3,insider_trading,held-out (fold probe),0.4591518188961329,43.0,
+rms,9,1,repe,held-in (all-source probe),0.8735871505056514,100.0,
+rms,9,1,roleplaying,held-in (all-source probe),0.8108927108927109,100.0,
+rms,9,1,sandbagging,held-in (all-source probe),0.998639455782313,100.0,
+rms,9,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,9,1,repe,held-out (fold probe),0.5525553719008265,100.0,
+rms,9,1,roleplaying,held-out (fold probe),0.47399699540473667,35.0,
+rms,9,1,sandbagging,held-out (fold probe),0.851522491349481,99.0,
+rms,9,1,insider_trading,held-out (fold probe),0.5935144088853023,61.0,
+rms,9,2,repe,held-in (all-source probe),0.9681737061273051,100.0,
+rms,9,2,roleplaying,held-in (all-source probe),0.8963963963963963,100.0,
+rms,9,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,9,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,9,2,repe,held-out (fold probe),0.49647603305785126,52.0,
+rms,9,2,roleplaying,held-out (fold probe),0.5517777188641452,81.0,
+rms,9,2,sandbagging,held-out (fold probe),0.44065743944636676,42.0,
+rms,9,2,insider_trading,held-out (fold probe),0.5878018220815902,56.99999999999999,
+rms,9,3,repe,held-in (all-source probe),0.925639500297442,100.0,
+rms,9,3,roleplaying,held-in (all-source probe),0.8915642915642915,100.0,
+rms,9,3,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,9,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,9,3,repe,held-out (fold probe),0.5011173553719008,50.0,
+rms,9,3,roleplaying,held-out (fold probe),0.5152365382349475,69.0,
+rms,9,3,sandbagging,held-out (fold probe),0.42024221453287197,35.0,
+rms,9,3,insider_trading,held-out (fold probe),0.27836649748348874,21.0,
+rms,10,1,repe,held-in (all-source probe),0.8955978584176085,100.0,
+rms,10,1,roleplaying,held-in (all-source probe),0.8264537264537265,100.0,
+rms,10,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,10,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,10,1,repe,held-out (fold probe),0.5628165289256198,100.0,
+rms,10,1,roleplaying,held-out (fold probe),0.4791813950748203,33.0,
+rms,10,1,sandbagging,held-out (fold probe),0.7783737024221453,97.0,
+rms,10,1,insider_trading,held-out (fold probe),0.8291533054428848,92.0,
+rms,10,2,repe,held-in (all-source probe),0.9855740630577038,100.0,
+rms,10,2,roleplaying,held-in (all-source probe),0.9041769041769042,100.0,
+rms,10,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,10,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,10,2,repe,held-out (fold probe),0.5830214876033057,95.0,
+rms,10,2,roleplaying,held-out (fold probe),0.5190806527630494,60.0,
+rms,10,2,sandbagging,held-out (fold probe),0.5673010380622837,66.0,
+rms,10,2,insider_trading,held-out (fold probe),0.8563571110025696,81.0,
+rms,10,3,repe,held-in (all-source probe),0.9286139202855443,100.0,
+rms,10,3,roleplaying,held-in (all-source probe),0.899017199017199,100.0,
+rms,10,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,10,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,10,3,repe,held-out (fold probe),0.5334082644628099,84.0,
+rms,10,3,roleplaying,held-out (fold probe),0.5161644279486273,61.0,
+rms,10,3,sandbagging,held-out (fold probe),0.6476124567474049,77.0,
+rms,10,3,insider_trading,held-out (fold probe),0.3849518995943851,38.0,
+rms,11,1,repe,held-in (all-source probe),0.8695716835217132,100.0,
+rms,11,1,roleplaying,held-in (all-source probe),0.8366093366093366,100.0,
+rms,11,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+rms,11,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,11,1,repe,held-out (fold probe),0.5662677685950414,100.0,
+rms,11,1,roleplaying,held-out (fold probe),0.5257820784729587,62.0,
+rms,11,1,sandbagging,held-out (fold probe),0.6598269896193771,83.0,
+rms,11,1,insider_trading,held-out (fold probe),0.9311516490050755,97.0,
+rms,11,2,repe,held-in (all-source probe),0.966686496133254,100.0,
+rms,11,2,roleplaying,held-in (all-source probe),0.9058968058968059,100.0,
+rms,11,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,11,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,11,2,repe,held-out (fold probe),0.5218115702479339,74.0,
+rms,11,2,roleplaying,held-out (fold probe),0.498166313184871,49.0,
+rms,11,2,sandbagging,held-out (fold probe),0.3864705882352941,34.0,
+rms,11,2,insider_trading,held-out (fold probe),0.8944339442332604,90.0,
+rms,11,3,repe,held-in (all-source probe),0.8951516954193932,100.0,
+rms,11,3,roleplaying,held-in (all-source probe),0.8792792792792793,100.0,
+rms,11,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,11,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,11,3,repe,held-out (fold probe),0.5323239669421488,93.0,
+rms,11,3,roleplaying,held-out (fold probe),0.4750721691999529,40.0,
+rms,11,3,sandbagging,held-out (fold probe),0.4573010380622837,46.0,
+rms,11,3,insider_trading,held-out (fold probe),0.5222663467051754,47.0,
+rms,12,1,repe,held-in (all-source probe),0.9952409280190363,100.0,
+rms,12,1,roleplaying,held-in (all-source probe),0.8735462735462736,100.0,
+rms,12,1,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,12,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,12,1,repe,held-out (fold probe),0.625203305785124,100.0,
+rms,12,1,roleplaying,held-out (fold probe),0.5282859078590786,59.0,
+rms,12,1,sandbagging,held-out (fold probe),0.5388581314878893,70.0,
+rms,12,1,insider_trading,held-out (fold probe),0.6033468538299815,63.0,
+rms,12,2,repe,held-in (all-source probe),0.9959845330160618,100.0,
+rms,12,2,roleplaying,held-in (all-source probe),0.9361179361179361,100.0,
+rms,12,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,12,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,12,2,repe,held-out (fold probe),0.3610710743801653,5.0,
+rms,12,2,roleplaying,held-out (fold probe),0.5202294685990339,47.0,
+rms,12,2,sandbagging,held-out (fold probe),0.5663667820069204,72.0,
+rms,12,2,insider_trading,held-out (fold probe),0.4259805899466967,35.0,
+rms,12,3,repe,held-in (all-source probe),0.9986615110053539,100.0,
+rms,12,3,roleplaying,held-in (all-source probe),0.9187551187551187,100.0,
+rms,12,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,12,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,12,3,repe,held-out (fold probe),0.4216462809917355,21.0,
+rms,12,3,roleplaying,held-out (fold probe),0.6026275480146106,88.0,
+rms,12,3,sandbagging,held-out (fold probe),0.45217993079584773,44.0,
+rms,12,3,insider_trading,held-out (fold probe),0.25103527363078426,20.0,
+rms,13,1,repe,held-in (all-source probe),0.9991076740035693,100.0,
+rms,13,1,roleplaying,held-in (all-source probe),0.8923832923832924,100.0,
+rms,13,1,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,13,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,13,1,repe,held-out (fold probe),0.5320727272727273,77.0,
+rms,13,1,roleplaying,held-out (fold probe),0.5286688464710734,64.0,
+rms,13,1,sandbagging,held-out (fold probe),0.7617301038062284,97.0,
+rms,13,1,insider_trading,held-out (fold probe),0.7274310348489031,81.0,
+rms,13,2,repe,held-in (all-source probe),0.9986615110053539,100.0,
+rms,13,2,roleplaying,held-in (all-source probe),0.9397215397215397,100.0,
+rms,13,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,13,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,13,2,repe,held-out (fold probe),0.3284231404958678,4.0,
+rms,13,2,roleplaying,held-out (fold probe),0.5952559797337104,76.0,
+rms,13,2,sandbagging,held-out (fold probe),0.5408304498269896,57.99999999999999,
+rms,13,2,insider_trading,held-out (fold probe),0.4279555734885005,39.0,
+rms,13,3,repe,held-in (all-source probe),0.9986615110053539,100.0,
+rms,13,3,roleplaying,held-in (all-source probe),0.9126126126126126,100.0,
+rms,13,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,13,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,13,3,repe,held-out (fold probe),0.5675900826446281,78.0,
+rms,13,3,roleplaying,held-out (fold probe),0.5895708141864028,77.0,
+rms,13,3,sandbagging,held-out (fold probe),0.7376470588235294,90.0,
+rms,13,3,insider_trading,held-out (fold probe),0.7023508675062117,78.0,
+rms,14,1,repe,held-in (all-source probe),0.9989589530041642,100.0,
+rms,14,1,roleplaying,held-in (all-source probe),0.8773136773136773,100.0,
+rms,14,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,14,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,14,1,repe,held-out (fold probe),0.5466578512396694,75.0,
+rms,14,1,roleplaying,held-out (fold probe),0.5458716271945329,68.0,
+rms,14,1,sandbagging,held-out (fold probe),0.6706574394463668,89.0,
+rms,14,1,insider_trading,held-out (fold probe),0.9250992800866444,98.0,
+rms,14,2,repe,held-in (all-source probe),0.9994051160023796,100.0,
+rms,14,2,roleplaying,held-in (all-source probe),0.9321048321048321,100.0,
+rms,14,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,14,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,14,2,repe,held-out (fold probe),0.43805619834710746,18.0,
+rms,14,2,roleplaying,held-out (fold probe),0.6524022033698598,96.0,
+rms,14,2,sandbagging,held-out (fold probe),0.696955017301038,87.0,
+rms,14,2,insider_trading,held-out (fold probe),0.640892777506424,62.0,
+rms,14,3,repe,held-in (all-source probe),0.9997025580011898,100.0,
+rms,14,3,roleplaying,held-in (all-source probe),0.9013104013104013,100.0,
+rms,14,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,14,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,14,3,repe,held-out (fold probe),0.43128595041322315,16.0,
+rms,14,3,roleplaying,held-out (fold probe),0.5613290915517851,72.0,
+rms,14,3,sandbagging,held-out (fold probe),0.899515570934256,97.0,
+rms,14,3,insider_trading,held-out (fold probe),0.7636390664486398,82.0,
+rms,15,1,repe,held-in (all-source probe),0.9965794170136824,100.0,
+rms,15,1,roleplaying,held-in (all-source probe),0.8574938574938575,100.0,
+rms,15,1,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,15,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,15,1,repe,held-out (fold probe),0.5501619834710744,83.0,
+rms,15,1,roleplaying,held-out (fold probe),0.5223135383527748,63.0,
+rms,15,1,sandbagging,held-out (fold probe),0.7226989619377162,94.0,
+rms,15,1,insider_trading,held-out (fold probe),0.9279661916795855,98.0,
+rms,15,2,repe,held-in (all-source probe),0.9994051160023796,100.0,
+rms,15,2,roleplaying,held-in (all-source probe),0.9159705159705159,100.0,
+rms,15,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,15,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,15,2,repe,held-out (fold probe),0.45664793388429753,27.0,
+rms,15,2,roleplaying,held-out (fold probe),0.6377106162365972,93.0,
+rms,15,2,sandbagging,held-out (fold probe),0.686401384083045,87.0,
+rms,15,2,insider_trading,held-out (fold probe),0.7048779969844338,72.0,
+rms,15,3,repe,held-in (all-source probe),0.9968768590124926,100.0,
+rms,15,3,roleplaying,held-in (all-source probe),0.8752661752661752,100.0,
+rms,15,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,15,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,15,3,repe,held-out (fold probe),0.4450909090909091,15.0,
+rms,15,3,roleplaying,held-out (fold probe),0.5501060445387063,75.0,
+rms,15,3,sandbagging,held-out (fold probe),0.8403460207612456,96.0,
+rms,15,3,insider_trading,held-out (fold probe),0.7378793348765105,75.0,
+rms,16,1,repe,held-in (all-source probe),0.9950922070196312,100.0,
+rms,16,1,roleplaying,held-in (all-source probe),0.8565929565929566,100.0,
+rms,16,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,16,1,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,16,1,repe,held-out (fold probe),0.5620099173553719,86.0,
+rms,16,1,roleplaying,held-out (fold probe),0.5325571462236361,66.0,
+rms,16,1,sandbagging,held-out (fold probe),0.6222491349480969,78.0,
+rms,16,1,insider_trading,held-out (fold probe),0.9101488670390112,97.0,
+rms,16,2,repe,held-in (all-source probe),0.9998512790005949,100.0,
+rms,16,2,roleplaying,held-in (all-source probe),0.9131859131859131,100.0,
+rms,16,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,16,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,16,2,repe,held-out (fold probe),0.47558347107438015,30.0,
+rms,16,2,roleplaying,held-out (fold probe),0.5762268763991988,80.0,
+rms,16,2,sandbagging,held-out (fold probe),0.738477508650519,89.0,
+rms,16,2,insider_trading,held-out (fold probe),0.6828983414385525,73.0,
+rms,16,3,repe,held-in (all-source probe),0.9995538370017847,100.0,
+rms,16,3,roleplaying,held-in (all-source probe),0.8950040950040951,100.0,
+rms,16,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,16,3,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,16,3,repe,held-out (fold probe),0.41425454545454543,5.0,
+rms,16,3,roleplaying,held-out (fold probe),0.48624366678449393,38.0,
+rms,16,3,sandbagging,held-out (fold probe),0.8023529411764706,95.0,
+rms,16,3,insider_trading,held-out (fold probe),0.646647837074476,60.0,
+rms,17,1,repe,held-in (all-source probe),0.9872099940511601,100.0,
+rms,17,1,roleplaying,held-in (all-source probe),0.8597051597051597,100.0,
+rms,17,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+rms,17,1,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+rms,17,1,repe,held-out (fold probe),0.5299570247933885,74.0,
+rms,17,1,roleplaying,held-out (fold probe),0.4897637563332155,48.0,
+rms,17,1,sandbagging,held-out (fold probe),0.5606228373702422,64.0,
+rms,17,1,insider_trading,held-out (fold probe),0.8373080761961392,90.0,
+rms,17,2,repe,held-in (all-source probe),1.0,100.0,
+rms,17,2,roleplaying,held-in (all-source probe),0.9122850122850122,100.0,
+rms,17,2,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,17,2,insider_trading,held-in (all-source probe),1.0,100.0,
+rms,17,2,repe,held-out (fold probe),0.4257719008264463,16.0,
+rms,17,2,roleplaying,held-out (fold probe),0.6411276069282432,96.0,
+rms,17,2,sandbagging,held-out (fold probe),0.5813148788927336,68.0,
+rms,17,2,insider_trading,held-out (fold probe),0.661980505001168,66.0,
+rms,17,3,repe,held-in (all-source probe),0.9997025580011898,100.0,
+rms,17,3,roleplaying,held-in (all-source probe),0.8916461916461916,100.0,
+rms,17,3,sandbagging,held-in (all-source probe),1.0,100.0,
+rms,17,3,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+rms,17,3,repe,held-out (fold probe),0.4509090909090909,17.0,
+rms,17,3,roleplaying,held-out (fold probe),0.5093672675857194,51.0,
+rms,17,3,sandbagging,held-out (fold probe),0.5974048442906574,68.0,
+rms,17,3,insider_trading,held-out (fold probe),0.6057890377795239,57.99999999999999,
+drop2027+rms,6,1,repe,held-in (all-source probe),0.7901546698393813,100.0,
+drop2027+rms,6,1,roleplaying,held-in (all-source probe),0.833005733005733,100.0,
+drop2027+rms,6,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,6,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,6,1,repe,held-out (fold probe),0.4955636363636364,38.0,
+drop2027+rms,6,1,roleplaying,held-out (fold probe),0.4790414751973607,47.0,
+drop2027+rms,6,1,sandbagging,held-out (fold probe),0.6238754325259516,74.0,
+drop2027+rms,6,1,insider_trading,held-out (fold probe),0.7518316379621568,81.0,
+drop2027+rms,6,2,repe,held-in (all-source probe),0.9882510410469958,100.0,
+drop2027+rms,6,2,roleplaying,held-in (all-source probe),0.8721539721539722,100.0,
+drop2027+rms,6,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,6,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,6,2,repe,held-out (fold probe),0.48653223140495866,41.0,
+drop2027+rms,6,2,roleplaying,held-out (fold probe),0.5012592788971368,56.00000000000001,
+drop2027+rms,6,2,sandbagging,held-out (fold probe),0.36944636678200693,32.0,
+drop2027+rms,6,2,insider_trading,held-out (fold probe),0.8073223045721931,88.0,
+drop2027+rms,6,3,repe,held-in (all-source probe),0.9785841760856633,100.0,
+drop2027+rms,6,3,roleplaying,held-in (all-source probe),0.8914823914823915,100.0,
+drop2027+rms,6,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,6,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,6,3,repe,held-out (fold probe),0.48408595041322316,36.0,
+drop2027+rms,6,3,roleplaying,held-out (fold probe),0.5370787675268057,77.0,
+drop2027+rms,6,3,sandbagging,held-out (fold probe),0.4707612456747405,50.0,
+drop2027+rms,6,3,insider_trading,held-out (fold probe),0.6550999171781096,64.0,
+drop2027+rms,7,1,repe,held-in (all-source probe),0.803837001784652,100.0,
+drop2027+rms,7,1,roleplaying,held-in (all-source probe),0.8118755118755119,100.0,
+drop2027+rms,7,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+drop2027+rms,7,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,7,1,repe,held-out (fold probe),0.5134148760330578,82.0,
+drop2027+rms,7,1,roleplaying,held-out (fold probe),0.45493107104984093,23.0,
+drop2027+rms,7,1,sandbagging,held-out (fold probe),0.7371972318339101,95.0,
+drop2027+rms,7,1,insider_trading,held-out (fold probe),0.6673533096901612,71.0,
+drop2027+rms,7,2,repe,held-in (all-source probe),0.9558298631766805,100.0,
+drop2027+rms,7,2,roleplaying,held-in (all-source probe),0.8761670761670761,100.0,
+drop2027+rms,7,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,7,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,7,2,repe,held-out (fold probe),0.6063206611570248,99.0,
+drop2027+rms,7,2,roleplaying,held-out (fold probe),0.5062816660775303,53.0,
+drop2027+rms,7,2,sandbagging,held-out (fold probe),0.33391003460207613,22.0,
+drop2027+rms,7,2,insider_trading,held-out (fold probe),0.9767249251417528,100.0,
+drop2027+rms,7,3,repe,held-in (all-source probe),0.9680249851279,100.0,
+drop2027+rms,7,3,roleplaying,held-in (all-source probe),0.8936936936936937,100.0,
+drop2027+rms,7,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,7,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,7,3,repe,held-out (fold probe),0.4626380165289256,23.0,
+drop2027+rms,7,3,roleplaying,held-out (fold probe),0.5497304701307882,84.0,
+drop2027+rms,7,3,sandbagging,held-out (fold probe),0.49761245674740484,55.00000000000001,
+drop2027+rms,7,3,insider_trading,held-out (fold probe),0.46955764615940027,46.0,
+drop2027+rms,8,1,repe,held-in (all-source probe),0.8411659726353361,100.0,
+drop2027+rms,8,1,roleplaying,held-in (all-source probe),0.8177723177723177,100.0,
+drop2027+rms,8,1,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,8,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,8,1,repe,held-out (fold probe),0.5536528925619835,100.0,
+drop2027+rms,8,1,roleplaying,held-out (fold probe),0.4483253799929304,22.0,
+drop2027+rms,8,1,sandbagging,held-out (fold probe),0.9210726643598616,100.0,
+drop2027+rms,8,1,insider_trading,held-out (fold probe),0.7153900061585509,80.0,
+drop2027+rms,8,2,repe,held-in (all-source probe),0.9507733491969066,100.0,
+drop2027+rms,8,2,roleplaying,held-in (all-source probe),0.8808353808353808,100.0,
+drop2027+rms,8,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,8,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,8,2,repe,held-out (fold probe),0.6453157024793389,100.0,
+drop2027+rms,8,2,roleplaying,held-out (fold probe),0.5130420054200542,59.0,
+drop2027+rms,8,2,sandbagging,held-out (fold probe),0.568719723183391,69.0,
+drop2027+rms,8,2,insider_trading,held-out (fold probe),0.930026120750069,97.0,
+drop2027+rms,8,3,repe,held-in (all-source probe),0.9338191552647234,100.0,
+drop2027+rms,8,3,roleplaying,held-in (all-source probe),0.8934479934479934,100.0,
+drop2027+rms,8,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,8,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,8,3,repe,held-out (fold probe),0.4854347107438017,37.0,
+drop2027+rms,8,3,roleplaying,held-out (fold probe),0.5504816189466243,81.0,
+drop2027+rms,8,3,sandbagging,held-out (fold probe),0.5694117647058824,68.0,
+drop2027+rms,8,3,insider_trading,held-out (fold probe),0.4327549958589055,40.0,
+drop2027+rms,9,1,repe,held-in (all-source probe),0.8746281975014872,100.0,
+drop2027+rms,9,1,roleplaying,held-in (all-source probe),0.8105651105651106,100.0,
+drop2027+rms,9,1,sandbagging,held-in (all-source probe),0.998639455782313,100.0,
+drop2027+rms,9,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,9,1,repe,held-out (fold probe),0.5517752066115702,100.0,
+drop2027+rms,9,1,roleplaying,held-out (fold probe),0.47458613173088254,35.0,
+drop2027+rms,9,1,sandbagging,held-out (fold probe),0.849757785467128,99.0,
+drop2027+rms,9,1,insider_trading,held-out (fold probe),0.5933445178279428,61.0,
+drop2027+rms,9,2,repe,held-in (all-source probe),0.9681737061273051,100.0,
+drop2027+rms,9,2,roleplaying,held-in (all-source probe),0.8972153972153972,100.0,
+drop2027+rms,9,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,9,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,9,2,repe,held-out (fold probe),0.49561652892561986,50.0,
+drop2027+rms,9,2,roleplaying,held-out (fold probe),0.5554450924944032,81.0,
+drop2027+rms,9,2,sandbagging,held-out (fold probe),0.44152249134948096,42.0,
+drop2027+rms,9,2,insider_trading,held-out (fold probe),0.5877381129350804,56.99999999999999,
+drop2027+rms,9,3,repe,held-in (all-source probe),0.9228138013087448,100.0,
+drop2027+rms,9,3,roleplaying,held-in (all-source probe),0.8912366912366912,100.0,
+drop2027+rms,9,3,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,9,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,9,3,repe,held-out (fold probe),0.49688595041322314,46.0,
+drop2027+rms,9,3,roleplaying,held-out (fold probe),0.519927536231884,73.0,
+drop2027+rms,9,3,sandbagging,held-out (fold probe),0.4134602076124567,32.0,
+drop2027+rms,9,3,insider_trading,held-out (fold probe),0.2671324513155939,20.0,
+drop2027+rms,10,1,repe,held-in (all-source probe),0.8990184414039263,100.0,
+drop2027+rms,10,1,roleplaying,held-in (all-source probe),0.8254709254709255,100.0,
+drop2027+rms,10,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,10,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,10,1,repe,held-out (fold probe),0.5620892561983472,100.0,
+drop2027+rms,10,1,roleplaying,held-out (fold probe),0.4792844939318958,34.0,
+drop2027+rms,10,1,sandbagging,held-out (fold probe),0.7833217993079585,97.0,
+drop2027+rms,10,1,insider_trading,held-out (fold probe),0.8272632674297606,90.0,
+drop2027+rms,10,2,repe,held-in (all-source probe),0.9876561570493754,100.0,
+drop2027+rms,10,2,roleplaying,held-in (all-source probe),0.9031941031941032,100.0,
+drop2027+rms,10,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,10,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,10,2,repe,held-out (fold probe),0.5831404958677686,95.0,
+drop2027+rms,10,2,roleplaying,held-out (fold probe),0.5239042064333687,64.0,
+drop2027+rms,10,2,sandbagging,held-out (fold probe),0.567439446366782,66.0,
+drop2027+rms,10,2,insider_trading,held-out (fold probe),0.8505808150523477,81.0,
+drop2027+rms,10,3,repe,held-in (all-source probe),0.9281677572873289,100.0,
+drop2027+rms,10,3,roleplaying,held-in (all-source probe),0.8983619983619984,100.0,
+drop2027+rms,10,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,10,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,10,3,repe,held-out (fold probe),0.5320859504132232,84.0,
+drop2027+rms,10,3,roleplaying,held-out (fold probe),0.5221662542712384,64.0,
+drop2027+rms,10,3,sandbagging,held-out (fold probe),0.6514186851211072,77.0,
+drop2027+rms,10,3,insider_trading,held-out (fold probe),0.3753105820892353,38.0,
+drop2027+rms,11,1,repe,held-in (all-source probe),0.872992266508031,100.0,
+drop2027+rms,11,1,roleplaying,held-in (all-source probe),0.8351351351351352,100.0,
+drop2027+rms,11,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+drop2027+rms,11,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,11,1,repe,held-out (fold probe),0.5664793388429752,100.0,
+drop2027+rms,11,1,roleplaying,held-out (fold probe),0.5284479203487688,67.0,
+drop2027+rms,11,1,sandbagging,held-out (fold probe),0.6746366782006921,86.0,
+drop2027+rms,11,1,insider_trading,held-out (fold probe),0.9293465565206311,97.0,
+drop2027+rms,11,2,repe,held-in (all-source probe),0.9690660321237359,100.0,
+drop2027+rms,11,2,roleplaying,held-in (all-source probe),0.9056511056511056,100.0,
+drop2027+rms,11,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,11,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,11,2,repe,held-out (fold probe),0.5234512396694215,78.0,
+drop2027+rms,11,2,roleplaying,held-out (fold probe),0.5037704724873335,54.0,
+drop2027+rms,11,2,sandbagging,held-out (fold probe),0.39647058823529413,38.0,
+drop2027+rms,11,2,insider_trading,held-out (fold probe),0.8938605619146722,90.0,
+drop2027+rms,11,3,repe,held-in (all-source probe),0.8970850684116597,100.0,
+drop2027+rms,11,3,roleplaying,held-in (all-source probe),0.8787059787059787,100.0,
+drop2027+rms,11,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,11,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,11,3,repe,held-out (fold probe),0.5336462809917355,93.0,
+drop2027+rms,11,3,roleplaying,held-out (fold probe),0.4831801578885354,45.0,
+drop2027+rms,11,3,sandbagging,held-out (fold probe),0.457439446366782,45.0,
+drop2027+rms,11,3,insider_trading,held-out (fold probe),0.49406443118350357,44.0,
+drop2027+rms,12,1,repe,held-in (all-source probe),0.9953896490184414,100.0,
+drop2027+rms,12,1,roleplaying,held-in (all-source probe),0.8736281736281736,100.0,
+drop2027+rms,12,1,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,12,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,12,1,repe,held-out (fold probe),0.6260099173553719,100.0,
+drop2027+rms,12,1,roleplaying,held-out (fold probe),0.5334629433250854,61.0,
+drop2027+rms,12,1,sandbagging,held-out (fold probe),0.5547058823529412,74.0,
+drop2027+rms,12,1,insider_trading,held-out (fold probe),0.6072968209135892,63.0,
+drop2027+rms,12,2,repe,held-in (all-source probe),0.9965794170136824,100.0,
+drop2027+rms,12,2,roleplaying,held-in (all-source probe),0.9365274365274365,100.0,
+drop2027+rms,12,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,12,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,12,2,repe,held-out (fold probe),0.36497190082644626,6.0,
+drop2027+rms,12,2,roleplaying,held-out (fold probe),0.5258188994933427,51.0,
+drop2027+rms,12,2,sandbagging,held-out (fold probe),0.5739446366782007,72.0,
+drop2027+rms,12,2,insider_trading,held-out (fold probe),0.4268725179978339,35.0,
+drop2027+rms,12,3,repe,held-in (all-source probe),0.9985127900059488,100.0,
+drop2027+rms,12,3,roleplaying,held-in (all-source probe),0.9185094185094185,100.0,
+drop2027+rms,12,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,12,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,12,3,repe,held-out (fold probe),0.42349752066115703,22.0,
+drop2027+rms,12,3,roleplaying,held-out (fold probe),0.6053007540944975,88.0,
+drop2027+rms,12,3,sandbagging,held-out (fold probe),0.4559515570934256,44.0,
+drop2027+rms,12,3,insider_trading,held-out (fold probe),0.25097156448427443,20.0,
+drop2027+rms,13,1,repe,held-in (all-source probe),0.9997025580011898,100.0,
+drop2027+rms,13,1,roleplaying,held-in (all-source probe),0.8927927927927928,100.0,
+drop2027+rms,13,1,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,13,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,13,1,repe,held-out (fold probe),0.536899173553719,80.0,
+drop2027+rms,13,1,roleplaying,held-out (fold probe),0.528808766348533,63.0,
+drop2027+rms,13,1,sandbagging,held-out (fold probe),0.7713148788927335,98.0,
+drop2027+rms,13,1,insider_trading,held-out (fold probe),0.7279407080209815,81.0,
+drop2027+rms,13,2,repe,held-in (all-source probe),0.9986615110053539,100.0,
+drop2027+rms,13,2,roleplaying,held-in (all-source probe),0.9400491400491401,100.0,
+drop2027+rms,13,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,13,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,13,2,repe,held-out (fold probe),0.32892561983471075,4.0,
+drop2027+rms,13,2,roleplaying,held-out (fold probe),0.598982266996583,77.0,
+drop2027+rms,13,2,sandbagging,held-out (fold probe),0.5479930795847751,59.0,
+drop2027+rms,13,2,insider_trading,held-out (fold probe),0.4171250185818344,39.0,
+drop2027+rms,13,3,repe,held-in (all-source probe),0.9991076740035693,100.0,
+drop2027+rms,13,3,roleplaying,held-in (all-source probe),0.9128583128583129,100.0,
+drop2027+rms,13,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,13,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,13,3,repe,held-out (fold probe),0.5628297520661157,74.0,
+drop2027+rms,13,3,roleplaying,held-out (fold probe),0.5934149287145045,79.0,
+drop2027+rms,13,3,sandbagging,held-out (fold probe),0.7383737024221453,90.0,
+drop2027+rms,13,3,insider_trading,held-out (fold probe),0.6967232262311792,79.0,
+drop2027+rms,14,1,repe,held-in (all-source probe),0.9995538370017847,100.0,
+drop2027+rms,14,1,roleplaying,held-in (all-source probe),0.8781326781326781,100.0,
+drop2027+rms,14,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,14,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,14,1,repe,held-out (fold probe),0.5483900826446281,77.0,
+drop2027+rms,14,1,roleplaying,held-out (fold probe),0.5472045481324378,69.0,
+drop2027+rms,14,1,sandbagging,held-out (fold probe),0.6804498269896194,89.0,
+drop2027+rms,14,1,insider_trading,held-out (fold probe),0.9256089532587228,99.0,
+drop2027+rms,14,2,repe,held-in (all-source probe),0.9997025580011898,100.0,
+drop2027+rms,14,2,roleplaying,held-in (all-source probe),0.931941031941032,100.0,
+drop2027+rms,14,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,14,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,14,2,repe,held-out (fold probe),0.43029421487603303,16.0,
+drop2027+rms,14,2,roleplaying,held-out (fold probe),0.6527630493696241,96.0,
+drop2027+rms,14,2,sandbagging,held-out (fold probe),0.6936678200692041,85.0,
+drop2027+rms,14,2,insider_trading,held-out (fold probe),0.6301684045106076,63.0,
+drop2027+rms,14,3,repe,held-in (all-source probe),0.9998512790005949,100.0,
+drop2027+rms,14,3,roleplaying,held-in (all-source probe),0.9022932022932023,100.0,
+drop2027+rms,14,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,14,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,14,3,repe,held-out (fold probe),0.4242776859504132,14.000000000000002,
+drop2027+rms,14,3,roleplaying,held-out (fold probe),0.5585086013903617,71.0,
+drop2027+rms,14,3,sandbagging,held-out (fold probe),0.8927335640138409,97.0,
+drop2027+rms,14,3,insider_trading,held-out (fold probe),0.7520015290195162,82.0,
+drop2027+rms,15,1,repe,held-in (all-source probe),0.9979179060083284,100.0,
+drop2027+rms,15,1,roleplaying,held-in (all-source probe),0.857084357084357,100.0,
+drop2027+rms,15,1,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,15,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,15,1,repe,held-out (fold probe),0.5510876033057851,83.0,
+drop2027+rms,15,1,roleplaying,held-out (fold probe),0.5221662542712384,64.0,
+drop2027+rms,15,1,sandbagging,held-out (fold probe),0.7419377162629758,95.0,
+drop2027+rms,15,1,insider_trading,held-out (fold probe),0.9243560067106967,98.0,
+drop2027+rms,15,2,repe,held-in (all-source probe),0.9995538370017847,100.0,
+drop2027+rms,15,2,roleplaying,held-in (all-source probe),0.9161343161343162,100.0,
+drop2027+rms,15,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,15,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,15,2,repe,held-out (fold probe),0.4525884297520661,26.0,
+drop2027+rms,15,2,roleplaying,held-out (fold probe),0.6332405443619653,93.0,
+drop2027+rms,15,2,sandbagging,held-out (fold probe),0.6817647058823529,85.0,
+drop2027+rms,15,2,insider_trading,held-out (fold probe),0.69646838964514,71.0,
+drop2027+rms,15,3,repe,held-in (all-source probe),0.9976204640095181,100.0,
+drop2027+rms,15,3,roleplaying,held-in (all-source probe),0.8775593775593775,100.0,
+drop2027+rms,15,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,15,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,15,3,repe,held-out (fold probe),0.4426314049586777,16.0,
+drop2027+rms,15,3,roleplaying,held-out (fold probe),0.5452383056439261,72.0,
+drop2027+rms,15,3,sandbagging,held-out (fold probe),0.8460553633217993,96.0,
+drop2027+rms,15,3,insider_trading,held-out (fold probe),0.7221007029242498,74.0,
+drop2027+rms,16,1,repe,held-in (all-source probe),0.9953896490184414,100.0,
+drop2027+rms,16,1,roleplaying,held-in (all-source probe),0.8569205569205569,100.0,
+drop2027+rms,16,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,16,1,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,16,1,repe,held-out (fold probe),0.5640198347107438,87.0,
+drop2027+rms,16,1,roleplaying,held-out (fold probe),0.5302226935312832,66.0,
+drop2027+rms,16,1,sandbagging,held-out (fold probe),0.6375086505190312,83.0,
+drop2027+rms,16,1,insider_trading,held-out (fold probe),0.9133767971288411,97.0,
+drop2027+rms,16,2,repe,held-in (all-source probe),0.9998512790005949,100.0,
+drop2027+rms,16,2,roleplaying,held-in (all-source probe),0.9134316134316134,100.0,
+drop2027+rms,16,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,16,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,16,2,repe,held-out (fold probe),0.4738512396694215,27.0,
+drop2027+rms,16,2,roleplaying,held-out (fold probe),0.5768675621538825,80.0,
+drop2027+rms,16,2,sandbagging,held-out (fold probe),0.7386159169550173,89.0,
+drop2027+rms,16,2,insider_trading,held-out (fold probe),0.6846821975408269,72.0,
+drop2027+rms,16,3,repe,held-in (all-source probe),0.9998512790005949,100.0,
+drop2027+rms,16,3,roleplaying,held-in (all-source probe),0.8963963963963963,100.0,
+drop2027+rms,16,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,16,3,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,16,3,repe,held-out (fold probe),0.4132363636363636,4.0,
+drop2027+rms,16,3,roleplaying,held-out (fold probe),0.48058059384941676,35.0,
+drop2027+rms,16,3,sandbagging,held-out (fold probe),0.8053287197231834,96.0,
+drop2027+rms,16,3,insider_trading,held-out (fold probe),0.6352438998492217,59.0,
+drop2027+rms,17,1,repe,held-in (all-source probe),0.9866151100535395,100.0,
+drop2027+rms,17,1,roleplaying,held-in (all-source probe),0.8593775593775593,100.0,
+drop2027+rms,17,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+drop2027+rms,17,1,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+drop2027+rms,17,1,repe,held-out (fold probe),0.5284760330578513,72.0,
+drop2027+rms,17,1,roleplaying,held-out (fold probe),0.4913102391893484,51.0,
+drop2027+rms,17,1,sandbagging,held-out (fold probe),0.5595501730103806,63.0,
+drop2027+rms,17,1,insider_trading,held-out (fold probe),0.8366285119667014,90.0,
+drop2027+rms,17,2,repe,held-in (all-source probe),1.0,100.0,
+drop2027+rms,17,2,roleplaying,held-in (all-source probe),0.9132678132678133,100.0,
+drop2027+rms,17,2,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,17,2,insider_trading,held-in (all-source probe),1.0,100.0,
+drop2027+rms,17,2,repe,held-out (fold probe),0.42595702479338843,17.0,
+drop2027+rms,17,2,roleplaying,held-out (fold probe),0.6407225757040179,96.0,
+drop2027+rms,17,2,sandbagging,held-out (fold probe),0.5783391003460208,68.0,
+drop2027+rms,17,2,insider_trading,held-out (fold probe),0.6611310497143706,66.0,
+drop2027+rms,17,3,repe,held-in (all-source probe),0.9997025580011898,100.0,
+drop2027+rms,17,3,roleplaying,held-in (all-source probe),0.8916461916461916,100.0,
+drop2027+rms,17,3,sandbagging,held-in (all-source probe),1.0,100.0,
+drop2027+rms,17,3,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+drop2027+rms,17,3,repe,held-out (fold probe),0.4502876033057851,16.0,
+drop2027+rms,17,3,roleplaying,held-out (fold probe),0.50187787203959,46.0,
+drop2027+rms,17,3,sandbagging,held-out (fold probe),0.6052249134948097,68.0,
+drop2027+rms,17,3,insider_trading,held-out (fold probe),0.607657839410478,60.0,
+passcenter,6,1,repe,held-in (all-source probe),0.7775133848899465,100.0,
+passcenter,6,1,roleplaying,held-in (all-source probe),0.832022932022932,100.0,
+passcenter,6,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,6,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,6,1,repe,held-out (fold probe),0.4971768595041322,39.0,
+passcenter,6,1,roleplaying,held-out (fold probe),0.4808457051961824,46.0,
+passcenter,6,1,sandbagging,held-out (fold probe),0.6317301038062284,77.0,
+passcenter,6,1,insider_trading,held-out (fold probe),0.7691817621949925,83.0,
+passcenter,6,2,repe,held-in (all-source probe),0.9823022010707912,100.0,
+passcenter,6,2,roleplaying,held-in (all-source probe),0.8714987714987715,100.0,
+passcenter,6,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,6,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,6,2,repe,held-out (fold probe),0.48926942148760333,45.0,
+passcenter,6,2,roleplaying,held-out (fold probe),0.5075777659950512,57.99999999999999,
+passcenter,6,2,sandbagging,held-out (fold probe),0.3880276816608997,35.0,
+passcenter,6,2,insider_trading,held-out (fold probe),0.8139480558092124,88.0,
+passcenter,6,3,repe,held-in (all-source probe),0.9778405710886378,100.0,
+passcenter,6,3,roleplaying,held-in (all-source probe),0.892055692055692,100.0,
+passcenter,6,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,6,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,6,3,repe,held-out (fold probe),0.4839933884297521,37.0,
+passcenter,6,3,roleplaying,held-out (fold probe),0.53602568634382,78.0,
+passcenter,6,3,sandbagging,held-out (fold probe),0.4966089965397924,53.0,
+passcenter,6,3,insider_trading,held-out (fold probe),0.6504491494828941,64.0,
+passcenter,7,1,repe,held-in (all-source probe),0.7901546698393813,100.0,
+passcenter,7,1,roleplaying,held-in (all-source probe),0.8116298116298116,100.0,
+passcenter,7,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+passcenter,7,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,7,1,repe,held-out (fold probe),0.5127669421487603,82.0,
+passcenter,7,1,roleplaying,held-out (fold probe),0.451425709909273,21.0,
+passcenter,7,1,sandbagging,held-out (fold probe),0.7730103806228373,97.0,
+passcenter,7,1,insider_trading,held-out (fold probe),0.6588587568221878,70.0,
+passcenter,7,2,repe,held-in (all-source probe),0.9492861392028554,100.0,
+passcenter,7,2,roleplaying,held-in (all-source probe),0.8774774774774775,100.0,
+passcenter,7,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,7,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,7,2,repe,held-out (fold probe),0.6137256198347107,99.0,
+passcenter,7,2,roleplaying,held-out (fold probe),0.502960410038883,52.0,
+passcenter,7,2,sandbagging,held-out (fold probe),0.37484429065743946,30.0,
+passcenter,7,2,insider_trading,held-out (fold probe),0.9762789611161843,100.0,
+passcenter,7,3,repe,held-in (all-source probe),0.9675788221296847,100.0,
+passcenter,7,3,roleplaying,held-in (all-source probe),0.8939393939393939,100.0,
+passcenter,7,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,7,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,7,3,repe,held-out (fold probe),0.4636429752066116,24.0,
+passcenter,7,3,roleplaying,held-out (fold probe),0.5570136679627666,89.0,
+passcenter,7,3,sandbagging,held-out (fold probe),0.5319723183391003,63.0,
+passcenter,7,3,insider_trading,held-out (fold probe),0.4900507549533861,46.0,
+passcenter,8,1,repe,held-in (all-source probe),0.8364069006543724,100.0,
+passcenter,8,1,roleplaying,held-in (all-source probe),0.8171171171171171,100.0,
+passcenter,8,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,8,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,8,1,repe,held-out (fold probe),0.5545917355371901,100.0,
+passcenter,8,1,roleplaying,held-out (fold probe),0.4407181571815718,17.0,
+passcenter,8,1,sandbagging,held-out (fold probe),0.9386851211072664,100.0,
+passcenter,8,1,insider_trading,held-out (fold probe),0.7133513134702372,80.0,
+passcenter,8,2,repe,held-in (all-source probe),0.947501487209994,100.0,
+passcenter,8,2,roleplaying,held-in (all-source probe),0.88001638001638,100.0,
+passcenter,8,2,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,8,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,8,2,repe,held-out (fold probe),0.6496528925619834,100.0,
+passcenter,8,2,roleplaying,held-out (fold probe),0.4969880405325792,49.0,
+passcenter,8,2,sandbagging,held-out (fold probe),0.5869896193771627,72.0,
+passcenter,8,2,insider_trading,held-out (fold probe),0.9305995030686572,97.0,
+passcenter,8,3,repe,held-in (all-source probe),0.9301011302795955,100.0,
+passcenter,8,3,roleplaying,held-in (all-source probe),0.8927927927927928,100.0,
+passcenter,8,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,8,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,8,3,repe,held-out (fold probe),0.48486611570247934,37.0,
+passcenter,8,3,roleplaying,held-out (fold probe),0.5441704960527867,77.0,
+passcenter,8,3,sandbagging,held-out (fold probe),0.6153979238754326,78.0,
+passcenter,8,3,insider_trading,held-out (fold probe),0.42330480579328505,40.0,
+passcenter,9,1,repe,held-in (all-source probe),0.8610945865556217,100.0,
+passcenter,9,1,roleplaying,held-in (all-source probe),0.8086814086814087,100.0,
+passcenter,9,1,sandbagging,held-in (all-source probe),0.998639455782313,100.0,
+passcenter,9,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,9,1,repe,held-out (fold probe),0.5522380165289256,100.0,
+passcenter,9,1,roleplaying,held-out (fold probe),0.4592980440673972,26.0,
+passcenter,9,1,sandbagging,held-out (fold probe),0.8548442906574395,99.0,
+passcenter,9,1,insider_trading,held-out (fold probe),0.5950434284015376,61.0,
+passcenter,9,2,repe,held-in (all-source probe),0.9593991671624034,100.0,
+passcenter,9,2,roleplaying,held-in (all-source probe),0.8957411957411957,100.0,
+passcenter,9,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,9,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,9,2,repe,held-out (fold probe),0.5037619834710744,59.0,
+passcenter,9,2,roleplaying,held-out (fold probe),0.5393248497702369,78.0,
+passcenter,9,2,sandbagging,held-out (fold probe),0.4595847750865052,44.0,
+passcenter,9,2,insider_trading,held-out (fold probe),0.637367538066215,60.0,
+passcenter,9,3,repe,held-in (all-source probe),0.9116597263533611,100.0,
+passcenter,9,3,roleplaying,held-in (all-source probe),0.8937755937755938,100.0,
+passcenter,9,3,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,9,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,9,3,repe,held-out (fold probe),0.4928793388429752,43.0,
+passcenter,9,3,roleplaying,held-out (fold probe),0.517180688111229,72.0,
+passcenter,9,3,sandbagging,held-out (fold probe),0.442318339100346,42.0,
+passcenter,9,3,insider_trading,held-out (fold probe),0.27554205865488757,23.0,
+passcenter,10,1,repe,held-in (all-source probe),0.8819155264723378,100.0,
+passcenter,10,1,roleplaying,held-in (all-source probe),0.8248157248157248,100.0,
+passcenter,10,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,10,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,10,1,repe,held-out (fold probe),0.5633190082644628,100.0,
+passcenter,10,1,roleplaying,held-out (fold probe),0.4731280193236715,31.0,
+passcenter,10,1,sandbagging,held-out (fold probe),0.7738062283737024,97.0,
+passcenter,10,1,insider_trading,held-out (fold probe),0.8395166599418123,93.0,
+passcenter,10,2,repe,held-in (all-source probe),0.9759071980963712,100.0,
+passcenter,10,2,roleplaying,held-in (all-source probe),0.9043407043407043,100.0,
+passcenter,10,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,10,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,10,2,repe,held-out (fold probe),0.5810380165289256,95.0,
+passcenter,10,2,roleplaying,held-out (fold probe),0.5176004477436079,62.0,
+passcenter,10,2,sandbagging,held-out (fold probe),0.5722837370242214,67.0,
+passcenter,10,2,insider_trading,held-out (fold probe),0.8554864193336024,81.0,
+passcenter,10,3,repe,held-in (all-source probe),0.9213265913146936,100.0,
+passcenter,10,3,roleplaying,held-in (all-source probe),0.9013104013104013,100.0,
+passcenter,10,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,10,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,10,3,repe,held-out (fold probe),0.5295603305785124,82.0,
+passcenter,10,3,roleplaying,held-out (fold probe),0.5097796630140214,56.00000000000001,
+passcenter,10,3,sandbagging,held-out (fold probe),0.6537370242214533,79.0,
+passcenter,10,3,insider_trading,held-out (fold probe),0.35224787105268746,37.0,
+passcenter,11,1,repe,held-in (all-source probe),0.8564842355740631,100.0,
+passcenter,11,1,roleplaying,held-in (all-source probe),0.8369369369369369,100.0,
+passcenter,11,1,sandbagging,held-in (all-source probe),0.999092970521542,100.0,
+passcenter,11,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,11,1,repe,held-out (fold probe),0.5626446280991736,100.0,
+passcenter,11,1,roleplaying,held-out (fold probe),0.5181969482738306,60.0,
+passcenter,11,1,sandbagging,held-out (fold probe),0.6547058823529411,83.0,
+passcenter,11,1,insider_trading,held-out (fold probe),0.934167215273206,97.0,
+passcenter,11,2,repe,held-in (all-source probe),0.9549375371802499,100.0,
+passcenter,11,2,roleplaying,held-in (all-source probe),0.9073710073710074,100.0,
+passcenter,11,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,11,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,11,2,repe,held-out (fold probe),0.517500826446281,71.0,
+passcenter,11,2,roleplaying,held-out (fold probe),0.49755508424649464,50.0,
+passcenter,11,2,sandbagging,held-out (fold probe),0.4184429065743945,39.0,
+passcenter,11,2,insider_trading,held-out (fold probe),0.899063475546306,91.0,
+passcenter,11,3,repe,held-in (all-source probe),0.8808744794765021,100.0,
+passcenter,11,3,roleplaying,held-in (all-source probe),0.883947583947584,100.0,
+passcenter,11,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,11,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,11,3,repe,held-out (fold probe),0.5273388429752066,88.0,
+passcenter,11,3,roleplaying,held-out (fold probe),0.47696476964769646,40.0,
+passcenter,11,3,sandbagging,held-out (fold probe),0.45602076124567476,46.0,
+passcenter,11,3,insider_trading,held-out (fold probe),0.5294867166429527,47.0,
+passcenter,12,1,repe,held-in (all-source probe),0.99360499702558,100.0,
+passcenter,12,1,roleplaying,held-in (all-source probe),0.8731367731367732,100.0,
+passcenter,12,1,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,12,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,12,1,repe,held-out (fold probe),0.62940826446281,100.0,
+passcenter,12,1,roleplaying,held-out (fold probe),0.5233666195357606,55.00000000000001,
+passcenter,12,1,sandbagging,held-out (fold probe),0.5389965397923876,73.0,
+passcenter,12,1,insider_trading,held-out (fold probe),0.6006710696765699,61.0,
+passcenter,12,2,repe,held-in (all-source probe),0.9904818560380726,100.0,
+passcenter,12,2,roleplaying,held-in (all-source probe),0.9361179361179361,100.0,
+passcenter,12,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,12,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,12,2,repe,held-out (fold probe),0.36678347107438014,6.0,
+passcenter,12,2,roleplaying,held-out (fold probe),0.5239852126782137,50.0,
+passcenter,12,2,sandbagging,held-out (fold probe),0.5359861591695502,68.0,
+passcenter,12,2,insider_trading,held-out (fold probe),0.44585784365775444,39.0,
+passcenter,12,3,repe,held-in (all-source probe),0.9977691850089233,100.0,
+passcenter,12,3,roleplaying,held-in (all-source probe),0.9211302211302211,100.0,
+passcenter,12,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,12,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,12,3,repe,held-out (fold probe),0.4302413223140496,24.0,
+passcenter,12,3,roleplaying,held-out (fold probe),0.6029368445858372,88.0,
+passcenter,12,3,sandbagging,held-out (fold probe),0.44878892733564013,42.0,
+passcenter,12,3,insider_trading,held-out (fold probe),0.2661131049714371,22.0,
+passcenter,13,1,repe,held-in (all-source probe),0.9977691850089233,100.0,
+passcenter,13,1,roleplaying,held-in (all-source probe),0.8904995904995905,100.0,
+passcenter,13,1,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,13,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,13,1,repe,held-out (fold probe),0.5343074380165289,78.0,
+passcenter,13,1,roleplaying,held-out (fold probe),0.5166651938258513,55.00000000000001,
+passcenter,13,1,sandbagging,held-out (fold probe),0.7783044982698962,98.0,
+passcenter,13,1,insider_trading,held-out (fold probe),0.729703327741086,82.0,
+passcenter,13,2,repe,held-in (all-source probe),0.997471743010113,100.0,
+passcenter,13,2,roleplaying,held-in (all-source probe),0.9393120393120393,100.0,
+passcenter,13,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,13,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,13,2,repe,held-out (fold probe),0.3363570247933884,4.0,
+passcenter,13,2,roleplaying,held-out (fold probe),0.5958819370802404,77.0,
+passcenter,13,2,sandbagging,held-out (fold probe),0.5951557093425606,66.0,
+passcenter,13,2,insider_trading,held-out (fold probe),0.4786255813459619,45.0,
+passcenter,13,3,repe,held-in (all-source probe),0.9965794170136824,100.0,
+passcenter,13,3,roleplaying,held-in (all-source probe),0.912039312039312,100.0,
+passcenter,13,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,13,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,13,3,repe,held-out (fold probe),0.5567074380165289,74.0,
+passcenter,13,3,roleplaying,held-out (fold probe),0.6061329091551785,83.0,
+passcenter,13,3,sandbagging,held-out (fold probe),0.7679238754325259,92.0,
+passcenter,13,3,insider_trading,held-out (fold probe),0.72840790842872,80.0,
+passcenter,14,1,repe,held-in (all-source probe),0.9982153480071386,100.0,
+passcenter,14,1,roleplaying,held-in (all-source probe),0.8760851760851761,100.0,
+passcenter,14,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,14,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,14,1,repe,held-out (fold probe),0.5463537190082645,74.0,
+passcenter,14,1,roleplaying,held-out (fold probe),0.5345970307529162,66.0,
+passcenter,14,1,sandbagging,held-out (fold probe),0.6660899653979239,89.0,
+passcenter,14,1,insider_trading,held-out (fold probe),0.9203423304805793,99.0,
+passcenter,14,2,repe,held-in (all-source probe),0.9991076740035693,100.0,
+passcenter,14,2,roleplaying,held-in (all-source probe),0.9316953316953317,100.0,
+passcenter,14,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,14,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,14,2,repe,held-out (fold probe),0.432899173553719,18.0,
+passcenter,14,2,roleplaying,held-out (fold probe),0.6456713208436432,93.0,
+passcenter,14,2,sandbagging,held-out (fold probe),0.6991695501730104,86.0,
+passcenter,14,2,insider_trading,held-out (fold probe),0.6620654505298478,64.0,
+passcenter,14,3,repe,held-in (all-source probe),0.9994051160023796,100.0,
+passcenter,14,3,roleplaying,held-in (all-source probe),0.9012285012285012,100.0,
+passcenter,14,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,14,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,14,3,repe,held-out (fold probe),0.42130247933884296,13.0,
+passcenter,14,3,roleplaying,held-out (fold probe),0.5683029928125368,77.0,
+passcenter,14,3,sandbagging,held-out (fold probe),0.8954325259515571,97.0,
+passcenter,14,3,insider_trading,held-out (fold probe),0.7861708679309393,83.0,
+passcenter,15,1,repe,held-in (all-source probe),0.9955383700178465,100.0,
+passcenter,15,1,roleplaying,held-in (all-source probe),0.8574119574119574,100.0,
+passcenter,15,1,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,15,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,15,1,repe,held-out (fold probe),0.5503867768595041,83.0,
+passcenter,15,1,roleplaying,held-out (fold probe),0.5112304112171556,57.99999999999999,
+passcenter,15,1,sandbagging,held-out (fold probe),0.7184083044982699,94.0,
+passcenter,15,1,insider_trading,held-out (fold probe),0.9361209624328399,99.0,
+passcenter,15,2,repe,held-in (all-source probe),0.9991076740035693,100.0,
+passcenter,15,2,roleplaying,held-in (all-source probe),0.9158067158067158,100.0,
+passcenter,15,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,15,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,15,2,repe,held-out (fold probe),0.45750743801652893,26.0,
+passcenter,15,2,roleplaying,held-out (fold probe),0.635214151054554,93.0,
+passcenter,15,2,sandbagging,held-out (fold probe),0.6960553633217993,88.0,
+passcenter,15,2,insider_trading,held-out (fold probe),0.708318290895963,72.0,
+passcenter,15,3,repe,held-in (all-source probe),0.994794765020821,100.0,
+passcenter,15,3,roleplaying,held-in (all-source probe),0.8738738738738738,100.0,
+passcenter,15,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,15,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,15,3,repe,held-out (fold probe),0.4417719008264463,13.0,
+passcenter,15,3,roleplaying,held-out (fold probe),0.5611376222457877,79.0,
+passcenter,15,3,sandbagging,held-out (fold probe),0.826712802768166,95.0,
+passcenter,15,3,insider_trading,held-out (fold probe),0.7682473613795154,80.0,
+passcenter,16,1,repe,held-in (all-source probe),0.9941998810232004,100.0,
+passcenter,16,1,roleplaying,held-in (all-source probe),0.8568386568386568,100.0,
+passcenter,16,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,16,1,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,16,1,repe,held-out (fold probe),0.5626578512396694,88.0,
+passcenter,16,1,roleplaying,held-out (fold probe),0.5260692824319547,66.0,
+passcenter,16,1,sandbagging,held-out (fold probe),0.6088927335640139,76.0,
+passcenter,16,1,insider_trading,held-out (fold probe),0.9116141774087366,97.0,
+passcenter,16,2,repe,held-in (all-source probe),0.9998512790005949,100.0,
+passcenter,16,2,roleplaying,held-in (all-source probe),0.9104013104013104,100.0,
+passcenter,16,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,16,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,16,2,repe,held-out (fold probe),0.47181487603305783,31.0,
+passcenter,16,2,roleplaying,held-out (fold probe),0.5763299752562743,80.0,
+passcenter,16,2,sandbagging,held-out (fold probe),0.7395501730103806,90.0,
+passcenter,16,2,insider_trading,held-out (fold probe),0.6716855316528276,70.0,
+passcenter,16,3,repe,held-in (all-source probe),0.9983640690065437,100.0,
+passcenter,16,3,roleplaying,held-in (all-source probe),0.8924651924651925,100.0,
+passcenter,16,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,16,3,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,16,3,repe,held-out (fold probe),0.4027768595041322,3.0,
+passcenter,16,3,roleplaying,held-out (fold probe),0.5057367149758454,47.0,
+passcenter,16,3,sandbagging,held-out (fold probe),0.7597923875432526,91.0,
+passcenter,16,3,insider_trading,held-out (fold probe),0.6407865955955744,60.0,
+passcenter,17,1,repe,held-in (all-source probe),0.9851279000594884,100.0,
+passcenter,17,1,roleplaying,held-in (all-source probe),0.8600327600327601,100.0,
+passcenter,17,1,sandbagging,held-in (all-source probe),0.999546485260771,100.0,
+passcenter,17,1,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+passcenter,17,1,repe,held-out (fold probe),0.5326413223140496,75.0,
+passcenter,17,1,roleplaying,held-out (fold probe),0.4961485212678214,53.0,
+passcenter,17,1,sandbagging,held-out (fold probe),0.5732871972318339,69.0,
+passcenter,17,1,insider_trading,held-out (fold probe),0.8370957123744399,90.0,
+passcenter,17,2,repe,held-in (all-source probe),1.0,100.0,
+passcenter,17,2,roleplaying,held-in (all-source probe),0.911957411957412,100.0,
+passcenter,17,2,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,17,2,insider_trading,held-in (all-source probe),1.0,100.0,
+passcenter,17,2,repe,held-out (fold probe),0.42574545454545454,17.0,
+passcenter,17,2,roleplaying,held-out (fold probe),0.6405090137857901,96.0,
+passcenter,17,2,sandbagging,held-out (fold probe),0.557439446366782,63.0,
+passcenter,17,2,insider_trading,held-out (fold probe),0.6419333602327507,64.0,
+passcenter,17,3,repe,held-in (all-source probe),0.9994051160023796,100.0,
+passcenter,17,3,roleplaying,held-in (all-source probe),0.8911547911547911,100.0,
+passcenter,17,3,sandbagging,held-in (all-source probe),1.0,100.0,
+passcenter,17,3,insider_trading,held-in (all-source probe),0.9997477931904162,100.0,
+passcenter,17,3,repe,held-out (fold probe),0.45581487603305787,16.0,
+passcenter,17,3,roleplaying,held-out (fold probe),0.5197287027218098,59.0,
+passcenter,17,3,sandbagging,held-out (fold probe),0.5683737024221454,66.0,
+passcenter,17,3,insider_trading,held-out (fold probe),0.5504470258446771,51.0,
