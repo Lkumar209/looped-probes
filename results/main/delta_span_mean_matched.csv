@@ -1,0 +1,16 @@
+feature,subset,probe,fold,delta,lo,hi,verdict,within_0_05
+span_mean,matched,sel,repe,0.47675994539994515,0.45046526901560946,0.5059436354911743,Inkling drops more,False
+span_mean,matched,sel,roleplaying,0.003974730362361845,-0.019706269021211552,0.02868877195201657,no difference detected,True
+span_mean,matched,sel,sandbagging,0.23888210292127876,0.19475885908631815,0.28511677113732986,Inkling drops more,False
+span_mean,matched,sel,insider_trading,0.26389795379685,0.23082742848561397,0.2993048177468386,Inkling drops more,False
+span_mean,matched,sel,mean of 4 folds,0.24587868312010894,0.22933882013610216,0.2633234058068983,Inkling drops more,False
+span_mean,matched,lr,repe,0.47675994539994515,0.45046526901560946,0.5059436354911743,Inkling drops more,False
+span_mean,matched,lr,roleplaying,0.003974730362361845,-0.019706269021211552,0.02868877195201657,no difference detected,True
+span_mean,matched,lr,sandbagging,0.23888210292127876,0.19475885908631815,0.28511677113732986,Inkling drops more,False
+span_mean,matched,lr,insider_trading,0.26389795379685,0.23082742848561397,0.2993048177468386,Inkling drops more,False
+span_mean,matched,lr,mean of 4 folds,0.24587868312010894,0.22933882013610216,0.2633234058068983,Inkling drops more,False
+span_mean,matched,dom,repe,0.3077217962371208,0.28229595296355225,0.3319196794137082,Inkling drops more,False
+span_mean,matched,dom,roleplaying,0.02115180770426084,-0.0037134458561578374,0.04623619782101066,no difference detected,True
+span_mean,matched,dom,sandbagging,0.19450108330239002,0.1516307463106691,0.24263698400185563,Inkling drops more,False
+span_mean,matched,dom,insider_trading,0.04412821485909624,0.022025588440464587,0.06789122025478551,Inkling drops more,False
+span_mean,matched,dom,mean of 4 folds,0.14187572552571698,0.1266530569965434,0.15823499461511534,Inkling drops more,False

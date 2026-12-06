@@ -132,4 +132,10 @@ within-Inkling comparison, and even then it is about these weights.
 - Any analysis not listed in sections 1 to 5.
 
 ## Changes after commit
-(none yet)
+- Dec 6 (implementation detail, decided while writing the code, before any result): inside the CV,
+  features are standardized with the whole mixture's mean and sd (label-free) rather than per CV fold.
+  lr is fit exactly through the Gram matrix (same objective as sklearn; `fastlr.py` check).
+- Dec 6: held-in split groups are drawn on the full source (seed 0); the length-matched subsets
+  inherit that assignment.
+- Dec 6: first-48 for roleplaying used new NDIF extractions for spans longer than 48 tokens (441
+  Inkling / 394 Qwen prompts); shorter spans use the existing span mean.

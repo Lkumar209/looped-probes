@@ -374,3 +374,56 @@ the matching only. Every seed passes the ≤0.02 length tolerance.
   above the null.
 - Caveat: one null draw per model and feature. The seeds share most prompts (the subsets overlap
   heavily), so this measures sensitivity to the draw, not independent replication.
+
+### Main experiment: mixture probes, leave one source out (Dec 6, `main_mixture.py`, `main_table.py`, `results/main/table_span_mean_matched.md`)
+Pre-registered in `results/PREREG.md`. This is the primary row: span mean, length-matched sandbagging
+and insider trading, probe family and site chosen by grouped CV inside the training mixture, and 5
+mixture seeds. Train on 3 sources (up to 240 per source, balanced) and test on the 4th. Same ids,
+splits and seeds for both models. CIs are a 2000-resample group bootstrap, paired across models.
+Null = 100 random directions with the same CV site pick.
+
+| held-out source | Inkling held-in → held-out (drop) | Qwen held-in → held-out (drop) | Δ drop [95% CI] | PREREG verdict |
+|---|---|---|---|---|
+| RepE | 0.983 → 0.388 (+0.594) | 0.977 → 0.860 (+0.118) | +0.477 [+0.450, +0.506] | Inkling drops more |
+| roleplaying | 1.000 → 0.589 (+0.411) | 1.000 → 0.593 (+0.407) | +0.004 [−0.020, +0.029] | no difference detected |
+| sandbagging (matched) | 0.981 → 0.729 (+0.252) | 0.977 → 0.964 (+0.013) | +0.239 [+0.195, +0.285] | Inkling drops more |
+| insider trading (matched) | 0.980 → 0.659 (+0.321) | 0.974 → 0.917 (+0.057) | +0.264 [+0.231, +0.299] | Inkling drops more |
+| mean of 4 folds | | | +0.246 [+0.229, +0.263] | Inkling drops more |
+
+- Held-out AUROC against the matched null:
+  - Inkling: 1st, 88th, 91st and 64th percentile. None is at or above the 95th; on held-out RepE the
+    probe is inverted (0.388).
+  - Qwen: 100th, 94th, 100th and 96th.
+- Held-in AUROC is about 0.97 to 1.00 for both models, at the 100th percentile of the null.
+- Sites picked: Inkling always L12 or L13 at pass 2; Qwen L19 to L22.
+- Recall at 1% FPR (threshold from honest held-in prompts) does not transfer for either model:
+  - 0 to 26% recall on RepE, sandbagging and insider trading.
+  - On held-out roleplaying, the threshold flags nearly everything (recall and FPR both 98 to 100%).
+  - The Alpaca threshold gives the same picture: Alpaca FPR stays at 0.8 to 1.9%, but held-out recall
+    is 0 to 33%, except roleplaying, which is flagged almost entirely.
+- Secondary rows:
+  - lr-only gives the same probe as the primary (lr was always picked).
+  - dom-only: Δ = +0.308 (RepE), +0.021 (roleplaying, no difference), +0.195 (sandbagging), +0.044
+    (insider trading); mean +0.142 [+0.127, +0.158]. With dom, Inkling's insider-trading held-out
+    AUROC is 0.944 (97th percentile), so the insider-trading gap is much smaller than with lr.
+
+What this supports:
+- On this data, a probe trained on a mixture of deception sources transfers to a new source much
+  less well on Inkling 2 Mini than on Qwen3-8B, in 3 of 4 folds and on average. Inkling's held-out
+  AUROCs are not above random directions picked the same way.
+- Roleplaying is hard for both models, about equally.
+
+What it does not support:
+- That looping causes this. Inkling and Qwen differ in architecture (MoE vs dense), size, training
+  data and tokenizer. This is a model difference. Within-Inkling pass analyses are the looping
+  evidence (below).
+- A usable monitor for either model: thresholds do not carry to new sources.
+
+Caveats:
+- 5 intervals with no multiple-comparison correction.
+- Intervals cover test-set sampling only (probes fixed). The seed spread is reported separately in the
+  table; Inkling insider-trading drop ranges +0.09 to +0.53 over seeds.
+- All four sources are off-policy (written by Apollo or Llama-70B) and often state intent outright.
+- Implementation details, set when the code was written (both are listed in PREREG "Changes"):
+  - Standardization uses whole-mixture statistics, also inside CV.
+  - lr is solved exactly through the Gram matrix (checked against sklearn, coefficients agree to 1e-7).
