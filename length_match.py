@@ -57,7 +57,7 @@ def match(y, A, B, na, nb, seed=0):
     return np.sort(np.array(keep, dtype=int))
 
 
-def main():
+def main(seed=0):
     tl = json.load(open(os.path.join(HERE, "results", "length", "token_lengths.json")))
     rng = np.random.default_rng(0)
     out, md = {}, ["| set | bins | n honest / deceptive (before) | n honest / deceptive (matched) | "
@@ -74,7 +74,7 @@ def main():
         cands = []
         for na in range(4, 16):
             for nf in range(2, 9):
-                k = match(y, Li, Fi, na, nf)
+                k = match(y, Li, Fi, na, nf, seed)
                 dev = max(abs(roc_auc_score(y[k], v[k]) - 0.5) for v in (Li, Lq, Fi, Fq))
                 cands.append((dev, -len(k), na, nf, k))
         dev, _, na, nf, k = min(cands, key=lambda c: c[:2])
@@ -94,11 +94,13 @@ def main():
         md.append(f"| {t} | {nb} | {r['n_before'][0]} / {r['n_before'][1]} | {r['n_after'][0]} / {r['n_after'][1]} | "
                   f"{f(r['span_auc_before_inkling'])} | {f(r['span_auc_after_inkling'])} | {f(r['span_auc_after_qwen'])} | "
                   f"{f(r['full_auc_before_inkling'])} | {f(r['full_auc_after_inkling'])} / {f(r['full_auc_after_qwen'])} |")
-    json.dump(out, open(os.path.join(HERE, "results", "length", "matched_ids.json"), "w"), indent=2)
+    sfx = "" if seed == 0 else f"_seed{seed}"
+    json.dump(out, open(os.path.join(HERE, "results", "length", f"matched_ids{sfx}.json"), "w"), indent=2)
     txt = "\n".join(md)
-    open(os.path.join(HERE, "results", "length", "match.md"), "w").write(txt + "\n")
+    open(os.path.join(HERE, "results", "length", f"match{sfx}.md"), "w").write(txt + "\n")
     print(txt)
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 0)

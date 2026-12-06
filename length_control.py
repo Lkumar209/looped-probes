@@ -62,9 +62,10 @@ def rho_ci(x, s):
     return [float(r), float(np.nanpercentile(bs, 2.5)), float(np.nanpercentile(bs, 97.5))]
 
 
-def main():
+def main(seed=0):
+    sfx = "" if seed == 0 else f"_seed{seed}"
     tl = json.load(open(os.path.join(HERE, "results", "length", "token_lengths.json")))
-    mt = json.load(open(os.path.join(HERE, "results", "length", "matched_ids.json")))
+    mt = json.load(open(os.path.join(HERE, "results", "length", f"matched_ids{sfx}.json")))
     out = []
     for model, act in [("inkling", "activations"), ("qwen", "activations/qwen")]:
         act = os.path.join(HERE, act)
@@ -149,7 +150,7 @@ def main():
                             r["rho_full_within_class"] = float(np.mean([spearmanr(fl[y == c], sc[y == c]).statistic for c in (0, 1)]))
                         out.append(r)
             print(f"{model} {feat} done", flush=True)
-    json.dump(out, open(os.path.join(HERE, "results", "length", "control.json"), "w"), indent=2)
+    json.dump(out, open(os.path.join(HERE, "results", "length", f"control{sfx}.json"), "w"), indent=2)
     f3 = lambda r: f"{r['test_auroc']:.3f} [{r['ci'][0]:.3f}, {r['ci'][1]:.3f}]"
     fr = lambda x: f"{x[0]:+.2f} [{x[1]:+.2f}, {x[2]:+.2f}]"
     md = ["## AUROC with matched null, full set vs length-matched subset", "",
@@ -166,9 +167,10 @@ def main():
             md.append(f"| {r['model']} | {r['feature']} | {r['probe']} | {r['target']} | {r['version']} | {fr(r['rho_span'])} | "
                       f"{r['rho_span_within_class']:+.2f} | {fr(r['rho_full'])} | {r['rho_full_within_class']:+.2f} |")
     txt = "\n".join(md)
-    open(os.path.join(HERE, "results", "length", "control.md"), "w").write(txt + "\n")
+    open(os.path.join(HERE, "results", "length", f"control{sfx}.md"), "w").write(txt + "\n")
     print(txt)
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 0)

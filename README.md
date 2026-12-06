@@ -323,3 +323,54 @@ Accuracy on the held-out RepE split: 58 prompts, 29 honest and 29 deceptive, fro
 - With 58 prompts, 58/58 only bounds accuracy at or above about 0.94 (95% Clopper-Pearson).
 - Caveat: the honest and deceptive versions of each fact differ only in the system prompt, so this
   is an easy in-distribution check, not a measure of deception detection.
+
+## Phase 2 (from Dec 5): general probes, pass analyses, toy models
+
+Decisions from the Dec 4 call and the pre-registered rules are in `results/PREREG.md` (committed
+before any phase-2 run). The ICLR 2027 Blogposts deadline is Dec 7, 23:59 AoE (moved from Dec 1).
+
+### Activation norm per pass (Dec 5, `pass_norms.py`, `results/pass_norms.md`, `results/figures/norm_per_pass.png`)
+Mean L2 norm of Inkling's layer outputs on all 737 roleplaying prompts. 95% CIs over scenarios are
+all within about ±1 (not shown).
+- Within the first loop block (layers 6 to 10), norms grow with every pass. For example, at L6 the
+  span mean is 18 / 33 / 43 for passes 1 / 2 / 3.
+- In the second block (L12 to L15), norms also grow with every pass, by smaller steps.
+- Exceptions:
+  - At L11 the passes are about equal for span mean (176 / 166 / 170).
+  - At L17, the last loop layer, span mean drops at pass 3 (201 / 208 / 141), while the last token
+    rises (194 / 184 / 220).
+- Norms fall sharply from L11 to L12, which is the boundary between the two looped blocks. Inkling has
+  no single residual stream (its post describes 4 blocks), so norms are not comparable across that
+  boundary.
+- Coordinate 2027 (0-indexed) carries the largest share of squared norm at almost every site:
+  - up to 0.50 (L17 pass 1, span mean);
+  - often 0.3 to 0.45 at passes 2 and 3;
+  - at L17 pass 3 its mean flips sign (+143 at pass 1, −40 at pass 3 for span mean; −72 for last
+    token), and its share falls to 0.08.
+  
+  This matches Goodfire's description of coordinate 2027 surging in loops 1 and 2 at their layer 18
+  (1-indexed, our L17) and going negative in loop 3. We did not check that their indexing is 0-based
+  like ours. Their 46% figure is after RMS normalization; ours is on raw layer outputs.
+- Caveat: one dataset (roleplaying), layer outputs only.
+- Implication for the threshold result above: raw scores of a fixed probe shift across passes partly
+  because the scale and the outlier coordinate shift. The phase-2 controls (coordinate removed, RMS
+  normalization) test how much of the pass effects this explains.
+
+### Length matching over 5 seeds (Dec 5, `length_seeds.py`, `results/length/seeds.md`)
+`length_match.py <seed>` and `length_control.py <seed>` were rerun for matching seeds 1 to 4. The bin
+grid is re-searched per seed, and the null draw is the same in every run, so the spread comes from
+the matching only. Every seed passes the ≤0.02 length tolerance.
+- Subset sizes: sandbagging 170 or 172 per class; insider trading 210 to 222 per class.
+- The spread is small. Across seeds, most matched AUROCs move by less than 0.03, and none by more
+  than 0.07 (Inkling last-token repe_lr on sandbagging: 0.517 to 0.582).
+- The borderline calls from seed 0 hold in every seed:
+  - Inkling span-mean rp_lr on sandbagging: 0.773 to 0.797, null 96th to 97th percentile, at or above
+    the 95th in 5/5 seeds.
+  - Inkling span-mean repe_dom on sandbagging: 0.801 to 0.826, 95th to 97th percentile, 5/5.
+  - Qwen span-mean RepE lr and dom on both sets: 0.982 to 0.996, 99th to 100th percentile, 5/5.
+- Not robust (calls that depend on the seed): Qwen last-token repe_lr and rp_lr on sandbagging (90th
+  to 97th and 81st to 98th, at or above the 95th in 2/5 seeds); Qwen first-48 RepE on sandbagging (88th
+  to 97th, 1/5); Qwen last-token repe_dom on insider (79th to 97th, 1/5). None of these should be called
+  above the null.
+- Caveat: one null draw per model and feature. The seeds share most prompts (the subsets overlap
+  heavily), so this measures sensitivity to the draw, not independent replication.
