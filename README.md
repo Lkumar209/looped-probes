@@ -441,3 +441,42 @@ Last-token feature (secondary, `results/main/table_last_matched.md`):
 - With last token, Qwen also transfers poorly: its held-out AUROCs are at the 49th to 99th null
   percentile. Only roleplaying is above the 95th for either model (Inkling 96th, Qwen 99th).
 - So Qwen's good transfer in the primary row depends on the span-mean feature.
+
+### Inkling pass analyses with mixture probes (Dec 6, exploratory; `pass_analysis.py`, `pass_ci.py`, `results/passes_mix/`)
+Mixture lr probes at fixed sites (mixture seed 0, span mean, length-matched). Each number is the mean
+over the 12 loop layers for a pass. Pass differences come with paired 95% bootstrap CIs over groups
+(1000 resamples, probes fixed). Source: `results/passes_mix/pass_ci_span_mean.md`.
+- Held-in (probe trained on all 4 sources):
+  - Pass 1 is lowest on RepE and roleplaying. p2 − p1 is +0.066 [+0.049, +0.080] and +0.061
+    [+0.043, +0.082].
+  - Passes 2 and 3 are close (p3 − p2 is −0.015 and −0.011).
+  - Sandbagging and insider trading are at 1.000 at every pass.
+- Held-out (fold probe, tested on the left-out source):
+  - Pass 1 transfers best for 3 of 4 sources. p3 − p1 is −0.076 [−0.085, −0.069] (RepE), −0.087
+    [−0.118, −0.055] (sandbagging) and −0.249 [−0.283, −0.218] (insider trading).
+  - Roleplaying goes the other way: p3 − p1 is +0.048 [+0.029, +0.067].
+  - So, on these sources, later passes fit the training mixture better but transfer worse to new
+    sources, except roleplaying.
+- Cross-pass transfer: moving the probe one pass at the same layer costs 0.072 held-in AUROC, and two
+  passes cost 0.093. Within a pass, moving 1 / 3 / 6 layers costs 0.021 / 0.066 / 0.130.
+- Controls: removing coordinate 2027, RMS-normalizing, or both change every decodability and transfer
+  number by 0.01 or less. Pass-centering adds a constant to every score, so it cannot change AUROC; it
+  can only matter for thresholds (see the threshold section above).
+- Similarity:
+  - Cosine between passes at the same layer is 0.88 to 0.98; linear CKA is 0.93 to 0.97.
+  - At L17, pass 3 points away from passes 1 and 2 (cosine −0.15 and −0.10), which fits the
+    coordinate-2027 sign flip.
+- Pass-aware probe (all 3 passes concatenated at one layer, layer by CV), against the best single
+  site, held-out change:
+  - Inkling: +0.158 [+0.144, +0.177] RepE, −0.027 [−0.056, +0.004] roleplaying, +0.180
+    [+0.139, +0.222] sandbagging, +0.296 [+0.245, +0.351] insider trading.
+  - Qwen fed 3 layers (l, l+4, l+8): −0.045 to +0.051.
+  - The best single site is always pass 2, and pass 1 alone transfers better (see above). So the
+    concat gain may be mostly "includes pass 1" rather than "uses pass structure". No null was run for
+    the concat probe.
+- Caveats:
+  - One mixture seed.
+  - Means over layers hide layer-to-layer variation (best-layer columns are in the file).
+  - Many comparisons, no correction.
+  - Pass 1 is not an unlooped model (same weights, trained for 3 passes), so none of this is a clean
+    looping-vs-not comparison.
