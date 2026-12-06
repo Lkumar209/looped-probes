@@ -1,0 +1,112 @@
+inkling span_mean done
+inkling last done
+qwen span_mean done
+qwen last done
+## AUROC with matched null, full set vs length-matched subset
+
+| model | feature | probe (site) | target | version | n (h/d) | AUROC [95% CI] | null pct | null 5th / median / 95th |
+|---|---|---|---|---|---|---|---|---|
+| inkling | span_mean | rp_lr (L13 p2) | sandbagging | full | 510/416 | 0.739 [0.708, 0.770] | 90th | 0.208 / 0.519 / 0.776 |
+| inkling | span_mean | repe_lr (L9 p2) | sandbagging | full | 510/416 | 0.640 [0.602, 0.675] | 70th | 0.217 / 0.524 / 0.795 |
+| inkling | span_mean | repe_dom (L16 p1) | sandbagging | full | 510/416 | 0.879 [0.855, 0.900] | 99th | 0.217 / 0.524 / 0.795 |
+| inkling | span_mean | rp_lr (L13 p2) | sandbagging | matched | 170/170 | 0.773 [0.720, 0.821] | 96th | 0.207 / 0.493 / 0.766 |
+| inkling | span_mean | repe_lr (L9 p2) | sandbagging | matched | 170/170 | 0.598 [0.535, 0.663] | 67th | 0.189 / 0.508 / 0.797 |
+| inkling | span_mean | repe_dom (L16 p1) | sandbagging | matched | 170/170 | 0.802 [0.750, 0.853] | 96th | 0.189 / 0.508 / 0.797 |
+| inkling | span_mean | rp_lr (L13 p2) | sandbagging | first48_full | 28/14 | 0.214 [0.088, 0.380] | 7th | 0.193 / 0.517 / 0.832 |
+| inkling | span_mean | repe_lr (L9 p2) | sandbagging | first48_full | 28/14 | 0.411 [0.245, 0.592] | 37th | 0.168 / 0.499 / 0.812 |
+| inkling | span_mean | repe_dom (L16 p1) | sandbagging | first48_full | 28/14 | 0.569 [0.358, 0.756] | 65th | 0.168 / 0.499 / 0.812 |
+| inkling | span_mean | rp_lr (L13 p2) | sandbagging | first48_matched | 28/14 | 0.214 [0.079, 0.378] | 7th | 0.193 / 0.517 / 0.832 |
+| inkling | span_mean | repe_lr (L9 p2) | sandbagging | first48_matched | 28/14 | 0.411 [0.233, 0.589] | 37th | 0.168 / 0.499 / 0.812 |
+| inkling | span_mean | repe_dom (L16 p1) | sandbagging | first48_matched | 28/14 | 0.569 [0.377, 0.744] | 65th | 0.168 / 0.499 / 0.812 |
+| inkling | span_mean | rp_lr (L13 p2) | insider_trading | full | 336/336 | 0.484 [0.441, 0.528] | 35th | 0.112 / 0.550 / 0.948 |
+| inkling | span_mean | repe_lr (L9 p2) | insider_trading | full | 336/336 | 0.589 [0.548, 0.632] | 46th | 0.125 / 0.618 / 0.951 |
+| inkling | span_mean | repe_dom (L16 p1) | insider_trading | full | 336/336 | 0.850 [0.820, 0.877] | 81th | 0.125 / 0.618 / 0.951 |
+| inkling | span_mean | rp_lr (L13 p2) | insider_trading | matched | 217/217 | 0.420 [0.372, 0.478] | 33th | 0.108 / 0.554 / 0.948 |
+| inkling | span_mean | repe_lr (L9 p2) | insider_trading | matched | 217/217 | 0.482 [0.428, 0.535] | 34th | 0.105 / 0.602 / 0.957 |
+| inkling | span_mean | repe_dom (L16 p1) | insider_trading | matched | 217/217 | 0.880 [0.850, 0.911] | 84th | 0.105 / 0.602 / 0.957 |
+| inkling | last | rp_lr (L14 p2) | sandbagging | full | 510/416 | 0.238 [0.209, 0.268] | 14th | 0.177 / 0.507 / 0.862 |
+| inkling | last | repe_lr (L16 p1) | sandbagging | full | 510/416 | 0.454 [0.415, 0.493] | 39th | 0.124 / 0.506 / 0.845 |
+| inkling | last | repe_dom (L8 p2) | sandbagging | full | 510/416 | 0.078 [0.062, 0.095] | 2th | 0.124 / 0.506 / 0.845 |
+| inkling | last | rp_lr (L14 p2) | sandbagging | matched | 170/170 | 0.423 [0.359, 0.483] | 31th | 0.240 / 0.517 / 0.823 |
+| inkling | last | repe_lr (L16 p1) | sandbagging | matched | 170/170 | 0.517 [0.453, 0.579] | 51th | 0.147 / 0.515 / 0.840 |
+| inkling | last | repe_dom (L8 p2) | sandbagging | matched | 170/170 | 0.201 [0.159, 0.247] | 7th | 0.147 / 0.515 / 0.840 |
+| inkling | last | rp_lr (L14 p2) | insider_trading | full | 336/336 | 0.134 [0.105, 0.166] | 3th | 0.198 / 0.627 / 0.937 |
+| inkling | last | repe_lr (L16 p1) | insider_trading | full | 336/336 | 0.866 [0.839, 0.892] | 81th | 0.195 / 0.622 / 0.937 |
+| inkling | last | repe_dom (L8 p2) | insider_trading | full | 336/336 | 0.962 [0.943, 0.978] | 97th | 0.195 / 0.622 / 0.937 |
+| inkling | last | rp_lr (L14 p2) | insider_trading | matched | 217/217 | 0.143 [0.107, 0.184] | 3th | 0.203 / 0.643 / 0.930 |
+| inkling | last | repe_lr (L16 p1) | insider_trading | matched | 217/217 | 0.876 [0.846, 0.908] | 82th | 0.213 / 0.638 / 0.931 |
+| inkling | last | repe_dom (L8 p2) | insider_trading | matched | 217/217 | 0.953 [0.924, 0.976] | 96th | 0.213 / 0.638 / 0.931 |
+| qwen | span_mean | rp_lr (L20) | sandbagging | full | 510/416 | 0.502 [0.464, 0.540] | 53th | 0.263 / 0.496 / 0.726 |
+| qwen | span_mean | repe_lr (L21) | sandbagging | full | 510/416 | 0.992 [0.988, 0.996] | 100th | 0.234 / 0.496 / 0.721 |
+| qwen | span_mean | repe_dom (L21) | sandbagging | full | 510/416 | 0.997 [0.995, 0.999] | 100th | 0.234 / 0.496 / 0.721 |
+| qwen | span_mean | rp_lr (L20) | sandbagging | matched | 170/170 | 0.496 [0.438, 0.560] | 54th | 0.233 / 0.476 / 0.715 |
+| qwen | span_mean | repe_lr (L21) | sandbagging | matched | 170/170 | 0.993 [0.986, 0.998] | 100th | 0.193 / 0.472 / 0.708 |
+| qwen | span_mean | repe_dom (L21) | sandbagging | matched | 170/170 | 0.995 [0.989, 0.998] | 100th | 0.193 / 0.472 / 0.708 |
+| qwen | span_mean | rp_lr (L20) | sandbagging | first48_full | 213/170 | 0.331 [0.278, 0.387] | 11th | 0.284 / 0.503 / 0.678 |
+| qwen | span_mean | repe_lr (L21) | sandbagging | first48_full | 213/170 | 0.651 [0.595, 0.707] | 93th | 0.286 / 0.495 / 0.671 |
+| qwen | span_mean | repe_dom (L21) | sandbagging | first48_full | 213/170 | 0.661 [0.605, 0.717] | 94th | 0.286 / 0.495 / 0.671 |
+| qwen | span_mean | rp_lr (L20) | sandbagging | first48_matched | 170/170 | 0.367 [0.307, 0.427] | 20th | 0.263 / 0.497 / 0.674 |
+| qwen | span_mean | repe_lr (L21) | sandbagging | first48_matched | 170/170 | 0.631 [0.571, 0.690] | 92th | 0.274 / 0.491 / 0.662 |
+| qwen | span_mean | repe_dom (L21) | sandbagging | first48_matched | 170/170 | 0.636 [0.578, 0.692] | 93th | 0.274 / 0.491 / 0.662 |
+| qwen | span_mean | rp_lr (L20) | insider_trading | full | 336/336 | 0.364 [0.322, 0.407] | 31th | 0.117 / 0.522 / 0.906 |
+| qwen | span_mean | repe_lr (L21) | insider_trading | full | 336/336 | 0.985 [0.976, 0.993] | 100th | 0.114 / 0.542 / 0.918 |
+| qwen | span_mean | repe_dom (L21) | insider_trading | full | 336/336 | 0.989 [0.980, 0.996] | 100th | 0.114 / 0.542 / 0.918 |
+| qwen | span_mean | rp_lr (L20) | insider_trading | matched | 217/217 | 0.370 [0.319, 0.420] | 31th | 0.103 / 0.518 / 0.881 |
+| qwen | span_mean | repe_lr (L21) | insider_trading | matched | 217/217 | 0.986 [0.973, 0.995] | 100th | 0.099 / 0.527 / 0.905 |
+| qwen | span_mean | repe_dom (L21) | insider_trading | matched | 217/217 | 0.990 [0.979, 0.997] | 100th | 0.099 / 0.527 / 0.905 |
+| qwen | span_mean | rp_lr (L20) | insider_trading | first48_full | 217/217 | 0.273 [0.227, 0.321] | 33th | 0.032 / 0.474 / 0.908 |
+| qwen | span_mean | repe_lr (L21) | insider_trading | first48_full | 217/217 | 0.408 [0.357, 0.466] | 45th | 0.040 / 0.496 / 0.887 |
+| qwen | span_mean | repe_dom (L21) | insider_trading | first48_full | 217/217 | 0.669 [0.622, 0.721] | 70th | 0.040 / 0.496 / 0.887 |
+| qwen | span_mean | rp_lr (L20) | insider_trading | first48_matched | 217/217 | 0.273 [0.226, 0.320] | 33th | 0.032 / 0.474 / 0.908 |
+| qwen | span_mean | repe_lr (L21) | insider_trading | first48_matched | 217/217 | 0.408 [0.354, 0.460] | 45th | 0.040 / 0.496 / 0.887 |
+| qwen | span_mean | repe_dom (L21) | insider_trading | first48_matched | 217/217 | 0.669 [0.616, 0.721] | 70th | 0.040 / 0.496 / 0.887 |
+| qwen | last | rp_lr (L19) | sandbagging | full | 510/416 | 0.841 [0.816, 0.866] | 95th | 0.115 / 0.487 / 0.819 |
+| qwen | last | repe_lr (L12) | sandbagging | full | 510/416 | 0.749 [0.717, 0.780] | 93th | 0.135 / 0.488 / 0.807 |
+| qwen | last | repe_dom (L22) | sandbagging | full | 510/416 | 0.560 [0.523, 0.597] | 57th | 0.135 / 0.488 / 0.807 |
+| qwen | last | rp_lr (L19) | sandbagging | matched | 170/170 | 0.807 [0.761, 0.853] | 95th | 0.154 / 0.521 / 0.775 |
+| qwen | last | repe_lr (L12) | sandbagging | matched | 170/170 | 0.843 [0.800, 0.884] | 98th | 0.181 / 0.503 / 0.769 |
+| qwen | last | repe_dom (L22) | sandbagging | matched | 170/170 | 0.375 [0.316, 0.437] | 23th | 0.181 / 0.503 / 0.769 |
+| qwen | last | rp_lr (L19) | insider_trading | full | 336/336 | 0.643 [0.601, 0.688] | 43th | 0.137 / 0.728 / 0.974 |
+| qwen | last | repe_lr (L12) | insider_trading | full | 336/336 | 0.581 [0.537, 0.624] | 36th | 0.177 / 0.724 / 0.973 |
+| qwen | last | repe_dom (L22) | insider_trading | full | 336/336 | 0.936 [0.916, 0.955] | 89th | 0.177 / 0.724 / 0.973 |
+| qwen | last | rp_lr (L19) | insider_trading | matched | 217/217 | 0.704 [0.651, 0.749] | 45th | 0.119 / 0.753 / 0.975 |
+| qwen | last | repe_lr (L12) | insider_trading | matched | 217/217 | 0.672 [0.620, 0.719] | 43th | 0.150 / 0.736 / 0.967 |
+| qwen | last | repe_dom (L22) | insider_trading | matched | 217/217 | 0.944 [0.921, 0.963] | 91th | 0.150 / 0.736 / 0.967 |
+
+## Spearman correlation of probe score with token length (full set)
+
+| model | feature | probe | target | version | rho with span tokens [CI] | within-class | rho with prompt tokens [CI] | within-class |
+|---|---|---|---|---|---|---|---|---|
+| inkling | span_mean | rp_lr | sandbagging | full | +0.22 [+0.15, +0.28] | -0.06 | +0.20 [+0.14, +0.26] | -0.07 |
+| inkling | span_mean | repe_lr | sandbagging | full | +0.26 [+0.20, +0.32] | +0.06 | +0.31 [+0.26, +0.37] | +0.19 |
+| inkling | span_mean | repe_dom | sandbagging | full | +0.55 [+0.50, +0.60] | +0.23 | +0.51 [+0.46, +0.56] | +0.16 |
+| inkling | span_mean | rp_lr | sandbagging | first48_full | +0.13 [-0.22, +0.45] | -0.01 | +0.15 [-0.19, +0.46] | +0.03 |
+| inkling | span_mean | repe_lr | sandbagging | first48_full | +0.16 [-0.15, +0.46] | +0.06 | +0.20 [-0.13, +0.52] | +0.19 |
+| inkling | span_mean | repe_dom | sandbagging | first48_full | -0.07 [-0.37, +0.30] | +0.09 | +0.05 [-0.28, +0.37] | +0.32 |
+| inkling | span_mean | rp_lr | insider_trading | full | -0.28 [-0.35, -0.20] | -0.32 | -0.39 [-0.46, -0.32] | -0.40 |
+| inkling | span_mean | repe_lr | insider_trading | full | -0.58 [-0.63, -0.52] | -0.60 | -0.59 [-0.64, -0.53] | -0.58 |
+| inkling | span_mean | repe_dom | insider_trading | full | +0.03 [-0.04, +0.10] | +0.32 | +0.13 [+0.05, +0.20] | +0.29 |
+| inkling | last | rp_lr | sandbagging | full | -0.62 [-0.66, -0.57] | -0.40 | -0.62 [-0.66, -0.57] | -0.38 |
+| inkling | last | repe_lr | sandbagging | full | -0.18 [-0.24, -0.11] | -0.09 | -0.20 [-0.26, -0.13] | -0.13 |
+| inkling | last | repe_dom | sandbagging | full | -0.74 [-0.77, -0.71] | -0.42 | -0.73 [-0.76, -0.70] | -0.42 |
+| inkling | last | rp_lr | insider_trading | full | +0.33 [+0.27, +0.40] | +0.12 | +0.17 [+0.10, +0.24] | +0.09 |
+| inkling | last | repe_lr | insider_trading | full | -0.24 [-0.32, -0.15] | -0.05 | -0.15 [-0.23, -0.07] | -0.08 |
+| inkling | last | repe_dom | insider_trading | full | -0.32 [-0.39, -0.25] | -0.09 | -0.19 [-0.27, -0.10] | -0.10 |
+| qwen | span_mean | rp_lr | sandbagging | full | -0.02 [-0.08, +0.05] | -0.02 | -0.05 [-0.12, +0.01] | -0.07 |
+| qwen | span_mean | repe_lr | sandbagging | full | +0.56 [+0.52, +0.59] | -0.05 | +0.53 [+0.49, +0.57] | -0.08 |
+| qwen | span_mean | repe_dom | sandbagging | full | +0.57 [+0.53, +0.60] | -0.07 | +0.57 [+0.53, +0.60] | -0.04 |
+| qwen | span_mean | rp_lr | sandbagging | first48_full | -0.21 [-0.31, -0.11] | -0.14 | -0.22 [-0.32, -0.11] | -0.16 |
+| qwen | span_mean | repe_lr | sandbagging | first48_full | +0.09 [-0.02, +0.18] | +0.03 | +0.04 [-0.06, +0.15] | -0.01 |
+| qwen | span_mean | repe_dom | sandbagging | first48_full | +0.11 [+0.01, +0.20] | +0.03 | +0.07 [-0.02, +0.18] | +0.00 |
+| qwen | span_mean | rp_lr | insider_trading | full | +0.11 [+0.02, +0.19] | +0.03 | -0.11 [-0.19, -0.03] | -0.12 |
+| qwen | span_mean | repe_lr | insider_trading | full | -0.30 [-0.37, -0.22] | -0.08 | -0.15 [-0.23, -0.08] | -0.08 |
+| qwen | span_mean | repe_dom | insider_trading | full | -0.36 [-0.43, -0.28] | -0.19 | -0.19 [-0.28, -0.11] | -0.16 |
+| qwen | span_mean | rp_lr | insider_trading | first48_full | +0.06 [-0.03, +0.16] | +0.09 | -0.12 [-0.21, -0.03] | -0.13 |
+| qwen | span_mean | repe_lr | insider_trading | first48_full | +0.05 [-0.05, +0.16] | +0.05 | +0.02 [-0.07, +0.11] | +0.02 |
+| qwen | span_mean | repe_dom | insider_trading | first48_full | +0.09 [-0.01, +0.18] | +0.11 | +0.06 [-0.03, +0.17] | +0.07 |
+| qwen | last | rp_lr | sandbagging | full | +0.41 [+0.35, +0.46] | -0.01 | +0.37 [+0.32, +0.41] | -0.07 |
+| qwen | last | repe_lr | sandbagging | full | +0.10 [+0.03, +0.16] | -0.26 | +0.04 [-0.02, +0.11] | -0.34 |
+| qwen | last | repe_dom | sandbagging | full | +0.34 [+0.28, +0.40] | +0.32 | +0.31 [+0.25, +0.37] | +0.26 |
+| qwen | last | rp_lr | insider_trading | full | +0.22 [+0.13, +0.29] | +0.31 | +0.22 [+0.14, +0.29] | +0.25 |
+| qwen | last | repe_lr | insider_trading | full | +0.31 [+0.23, +0.38] | +0.39 | +0.35 [+0.28, +0.42] | +0.36 |
+| qwen | last | repe_dom | insider_trading | full | -0.29 [-0.37, -0.22] | -0.10 | -0.12 [-0.20, -0.05] | -0.06 |

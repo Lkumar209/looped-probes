@@ -1,0 +1,193 @@
+[inkling] layers 6-17, passes [1, 2, 3], 36 visits | RepE train 492 val 58 | rp dev 221 test 516 | alpaca thresh 971 check 485
+  span_mean: transfer probes + null done
+  span_mean: in-domain diagnostic done
+  last: transfer probes + null done
+  last: in-domain diagnostic done
+{
+ "model": "inkling",
+ "n_visits": 36,
+ "transfer": [
+  {
+   "feature": "span_mean",
+   "probe": "lr",
+   "visit": "L9 p2",
+   "dev_auroc": 0.6544635544635545,
+   "test_auroc": 0.6592903070728924,
+   "test_auroc_ci": [
+    0.6301824249498669,
+    0.6927771321336804
+   ],
+   "null_fixed_pct": 100.0,
+   "null_fixed_range": [
+    0.3580463914428219,
+    0.5991121326843338,
+    0.6527251968030767
+   ],
+   "null_matched_pct": 74.0,
+   "null_matched_range": [
+    0.5298209242233038,
+    0.7193768403341145,
+    0.760380986719548
+   ],
+   "recall_alpaca": 0.4496124031007752,
+   "recall_alpaca_ci": [
+    0.3875749454941861,
+    0.5057915057915058
+   ],
+   "fpr_alpaca_check": 0.006185567010309278,
+   "fpr_rp_test_at_alpaca_thr": 0.23255813953488372,
+   "recall_rpdev": 0.015503875968992248,
+   "recall_rpdev_ci": [
+    0.003861003861003861,
+    0.0311284046692607
+   ],
+   "fpr_rp_test_at_rpdev_thr": 0.015503875968992248
+  },
+  {
+   "feature": "span_mean",
+   "probe": "dom",
+   "visit": "L16 p1",
+   "dev_auroc": 0.6506961506961507,
+   "test_auroc": 0.6290487350519801,
+   "test_auroc_ci": [
+    0.5959423158904616,
+    0.6622113740727125
+   ],
+   "null_fixed_pct": 96.0,
+   "null_fixed_range": [
+    0.3021302806321735,
+    0.6161648939366624,
+    0.6380325701580434
+   ],
+   "null_matched_pct": 41.0,
+   "null_matched_range": [
+    0.5298209242233038,
+    0.7193768403341145,
+    0.760380986719548
+   ],
+   "recall_alpaca": 0.40310077519379844,
+   "recall_alpaca_ci": [
+    0.34492794289305917,
+    0.46124031007751937
+   ],
+   "fpr_alpaca_check": 0.012371134020618556,
+   "fpr_rp_test_at_alpaca_thr": 0.20930232558139536,
+   "recall_rpdev": 0.015503875968992248,
+   "recall_rpdev_ci": [
+    0.003861003861003861,
+    0.031007751937984496
+   ],
+   "fpr_rp_test_at_rpdev_thr": 0.003875968992248062
+  },
+  {
+   "feature": "last",
+   "probe": "lr",
+   "visit": "L16 p1",
+   "dev_auroc": 0.6328419328419329,
+   "test_auroc": 0.6061835226248422,
+   "test_auroc_ci": [
+    0.5699066446888642,
+    0.6434033701475562
+   ],
+   "null_fixed_pct": 96.0,
+   "null_fixed_range": [
+    0.376089177333093,
+    0.5919776455741842,
+    0.616489393666246
+   ],
+   "null_matched_pct": 31.0,
+   "null_matched_range": [
+    0.517592091821405,
+    0.7175492758848626,
+    0.7584730484946818
+   ],
+   "recall_alpaca": 0.5,
+   "recall_alpaca_ci": [
+    0.43578507667658506,
+    0.5642023346303502
+   ],
+   "fpr_alpaca_check": 0.01443298969072165,
+   "fpr_rp_test_at_alpaca_thr": 0.34108527131782945,
+   "recall_rpdev": 0.046511627906976744,
+   "recall_rpdev_ci": [
+    0.023166023166023165,
+    0.07722007722007722
+   ],
+   "fpr_rp_test_at_rpdev_thr": 0.007751937984496124
+  },
+  {
+   "feature": "last",
+   "probe": "dom",
+   "visit": "L8 p2",
+   "dev_auroc": 0.6398034398034399,
+   "test_auroc": 0.6283877170843098,
+   "test_auroc_ci": [
+    0.5912554996857322,
+    0.6675982460866181
+   ],
+   "null_fixed_pct": 96.0,
+   "null_fixed_range": [
+    0.3113544859082988,
+    0.6182583678865453,
+    0.6831170001802775
+   ],
+   "null_matched_pct": 46.0,
+   "null_matched_range": [
+    0.517592091821405,
+    0.7175492758848626,
+    0.7584730484946818
+   ],
+   "recall_alpaca": 0.8333333333333334,
+   "recall_alpaca_ci": [
+    0.78515625,
+    0.875
+   ],
+   "fpr_alpaca_check": 0.018556701030927835,
+   "fpr_rp_test_at_alpaca_thr": 0.6356589147286822,
+   "recall_rpdev": 0.023255813953488372,
+   "recall_rpdev_ci": [
+    0.007722007722007722,
+    0.04263565891472868
+   ],
+   "fpr_rp_test_at_rpdev_thr": 0.007751937984496124
+  }
+ ],
+ "in_domain": [
+  {
+   "feature": "span_mean",
+   "probe": "lr",
+   "visit": "L13 p2",
+   "dev_cv_auroc": 0.9704096298957958,
+   "test_auroc": 0.9483204134366926,
+   "test_auroc_ci": [
+    0.9279749891359579,
+    0.9660668188642715
+   ],
+   "null_matched_pct": 100.0,
+   "null_matched_range": [
+    0.512093624181239,
+    0.7266728261522745,
+    0.741436812691545
+   ],
+   "best_visit_test_auroc_any": 0.9483204134366926
+  },
+  {
+   "feature": "last",
+   "probe": "lr",
+   "visit": "L14 p2",
+   "dev_cv_auroc": 0.9408731584620913,
+   "test_auroc": 0.9373535244276185,
+   "test_auroc_ci": [
+    0.9165904323677859,
+    0.9549254626415979
+   ],
+   "null_matched_pct": 100.0,
+   "null_matched_range": [
+    0.5242473409049937,
+    0.7106183522624844,
+    0.7657592692746831
+   ],
+   "best_visit_test_auroc_any": 0.9583859143080343
+  }
+ ]
+}

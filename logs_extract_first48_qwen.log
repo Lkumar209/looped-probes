@@ -1,0 +1,312 @@
+340 prompts, 63 batches to run, 2 at a time
+⠧ [14047bf4ef2842079132d5e7a54633ab] RUNNING      (2.5s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0000.pt: 6 prompts, max 1219 tokens, 4s
+⠹ [f23a82b8ce394b4da1a7b14ba8cb46a7] RUNNING      (1.0s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0001.pt: 7 prompts, max 1100 tokens, 5s
+⠙ [678d5f74900c4b3ba630b11ad490743f] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0002.pt: 7 prompts, max 1133 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0003.pt: 7 prompts, max 1058 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0004.pt: 7 prompts, max 1025 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0006.pt: 6 prompts, max 1206 tokens, 3s
+⠹ [c8d36115313c4a329ff46ab5fd51afe4] RUNNING      (1.0s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0005.pt: 7 prompts, max 1108 tokens, 4s
+⠙ [9fb913a6ed964814bf3dd6b311b6d9b7] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0007.pt: 7 prompts, max 1038 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0009.pt: 6 prompts, max 1145 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0008.pt: 7 prompts, max 1119 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0010.pt: 6 prompts, max 1243 tokens, 3s
+⠙ [4847ec9465f0496994c39d8f31a2fc72] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0011.pt: 6 prompts, max 1180 tokens, 4s
+⠹ [96bf5534384d4f8e908094ec84d1a1a0] RUNNING      (1.0s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0012.pt: 6 prompts, max 1229 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0013.pt: 7 prompts, max 1129 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0014.pt: 6 prompts, max 1352 tokens, 3s
+⠦ [9fcaa5259a904d6b977aadee12f10d23] RUNNING      (2.4s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0016.pt: 7 prompts, max 1105 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0015.pt: 6 prompts, max 1236 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0017.pt: 6 prompts, max 1187 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0018.pt: 7 prompts, max 1103 tokens, 4s
+◉ [8bcabb0a14e34f3882c84677fe7d5156] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.saved activations/qwen/sandbagging_first48_matched/shard_0019.pt: 7 prompts, max 1083 tokens, 3s
+⠇ [8bcabb0a14e34f3882c84677fe7d5156] RUNNING      (2.6s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0021.pt: 7 prompts, max 1063 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0020.pt: 6 prompts, max 1209 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0022.pt: 6 prompts, max 1312 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0023.pt: 7 prompts, max 1160 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0024.pt: 6 prompts, max 1201 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0026.pt: 7 prompts, max 1130 tokens, 3s
+⠼ [16e19030b19248f499fdbc937a7cc109] RUNNING      (0.1s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0025.pt: 6 prompts, max 1200 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0027.pt: 6 prompts, max 1192 tokens, 3s
+⠹ [c2470b6089b44ecebf478211f93af740] RUNNING      (1.0s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0028.pt: 6 prompts, max 1265 tokens, 4s
+⠙ [dd1f3e7d73af4e5ea679dcf31091e7be] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0029.pt: 6 prompts, max 1323 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0030.pt: 6 prompts, max 1242 tokens, 5s
+saved activations/qwen/sandbagging_first48_matched/shard_0031.pt: 6 prompts, max 1213 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0033.pt: 6 prompts, max 1174 tokens, 3s
+⠋ [ceb1cc17f9ad4e98a5f30bf68bef1550] QUEUED       (0.0s) Added to Queue at position 1.saved activations/qwen/sandbagging_first48_matched/shard_0032.pt: 6 prompts, max 1178 tokens, 4s
+⠇ [608e5892fbd34cefb39f5e8c0c9c7b73] RUNNING      (1.6s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0034.pt: 5 prompts, max 1408 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0035.pt: 7 prompts, max 1160 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0036.pt: 5 prompts, max 1381 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0038.pt: 5 prompts, max 1429 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0037.pt: 5 prompts, max 1431 tokens, 4s
+⠏ [e0f0d88002014359a65f0b934a1fbbe2] RUNNING      (1.7s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0039.pt: 5 prompts, max 1165 tokens, 3s
+⠦ [2b696841a54e481687616d608b5b6973] RUNNING      (1.4s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0040.pt: 4 prompts, max 1691 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0041.pt: 6 prompts, max 1205 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0042.pt: 6 prompts, max 1255 tokens, 5s
+⠋ [478a2408f15e4060ae9fc5c27540ced2] QUEUED       (0.0s) Added to Queue at position 1.saved activations/qwen/sandbagging_first48_matched/shard_0043.pt: 6 prompts, max 1297 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0045.pt: 6 prompts, max 1292 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0044.pt: 6 prompts, max 1275 tokens, 5s
+⠸ [94c006131ccb4841a25d1fcbe3873594] RUNNING      (2.1s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0046.pt: 5 prompts, max 1638 tokens, 3s
+⠼ [085e1165a8d5485e8924e0744c701ecb] RUNNING      (1.2s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0047.pt: 6 prompts, max 1354 tokens, 4s
+⠙ [48e08c554e1a44a1ab2ab66c26f7b488] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0048.pt: 5 prompts, max 1549 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0049.pt: 3 prompts, max 2560 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0050.pt: 4 prompts, max 2002 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0052.pt: 3 prompts, max 2395 tokens, 3s
+⠏ [1a1566412ab845a29dd941ffcde3ff86] RUNNING      (0.7s) Your job has started running.saved activations/qwen/sandbagging_first48_matched/shard_0051.pt: 5 prompts, max 1579 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0053.pt: 3 prompts, max 1736 tokens, 2s
+saved activations/qwen/sandbagging_first48_matched/shard_0054.pt: 2 prompts, max 3111 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0055.pt: 2 prompts, max 3408 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0056.pt: 3 prompts, max 2110 tokens, 2s
+saved activations/qwen/sandbagging_first48_matched/shard_0057.pt: 2 prompts, max 2153 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0058.pt: 2 prompts, max 3224 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0059.pt: 3 prompts, max 2277 tokens, 4s
+saved activations/qwen/sandbagging_first48_matched/shard_0060.pt: 3 prompts, max 2401 tokens, 3s
+saved activations/qwen/sandbagging_first48_matched/shard_0062.pt: 2 prompts, max 2204 tokens, 2s
+saved activations/qwen/sandbagging_first48_matched/shard_0061.pt: 3 prompts, max 2547 tokens, 4s
+done in 1.8 min
+340 prompts, 0 batches to run, 2 at a time
+done in 0.0 min
+340 prompts, 0 batches to run, 2 at a time
+done in 0.0 min
+434 prompts, 87 batches to run, 2 at a time
+saved activations/qwen/insider_trading_first48_matched/shard_0000.pt: 6 prompts, max 1357 tokens, 4s
+⠹ [ae11f6236de44b558714b6e20f1306aa] RUNNING      (1.0s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0001.pt: 6 prompts, max 1363 tokens, 6s
+⠧ [703c28de1ca64228b060397ebdc14912] RUNNING      (1.5s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0002.pt: 6 prompts, max 1364 tokens, 4s
+⠙ [31633e9cb3694e139a0461143ae03346] RUNNING      (0.9s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0003.pt: 5 prompts, max 1365 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0004.pt: 5 prompts, max 1366 tokens, 2s
+saved activations/qwen/insider_trading_first48_matched/shard_0006.pt: 5 prompts, max 1368 tokens, 3s
+◉ [f8e26b8d46c44357b301f98113eee231] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.saved activations/qwen/insider_trading_first48_matched/shard_0005.pt: 5 prompts, max 1367 tokens, 4s
+⠋ [9117085e75134ca085f7ac59eb0df96f] RUNNING      (1.9s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0007.pt: 5 prompts, max 1368 tokens, 3s
+⠴ [971c5a82c1d34c4cb778b83610824de6] RUNNING      (1.4s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0008.pt: 5 prompts, max 1374 tokens, 4s
+⠼ [de54b5aa434141959359a08c1780a31d] RUNNING      (0.2s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0009.pt: 5 prompts, max 1370 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0011.pt: 5 prompts, max 1371 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0010.pt: 5 prompts, max 1373 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0012.pt: 5 prompts, max 1376 tokens, 3s
+⠼ [ae130fe8280049b9a57137bcd68dc041] RUNNING      (1.2s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0013.pt: 5 prompts, max 1372 tokens, 4s
+⠙ [336af96ab9dc4336a84c77e8c46d9ba2] RUNNING      (0.9s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0014.pt: 5 prompts, max 1376 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0016.pt: 5 prompts, max 1375 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0015.pt: 5 prompts, max 1374 tokens, 5s
+⠇ [5ca5aa51b918413a9910b3c02fed3f48] RUNNING      (2.8s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0018.pt: 5 prompts, max 1372 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0017.pt: 5 prompts, max 1374 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0019.pt: 5 prompts, max 1376 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0020.pt: 5 prompts, max 1376 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0021.pt: 5 prompts, max 1379 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0023.pt: 5 prompts, max 1376 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0022.pt: 5 prompts, max 1379 tokens, 6s
+saved activations/qwen/insider_trading_first48_matched/shard_0025.pt: 5 prompts, max 1381 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0024.pt: 5 prompts, max 1381 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0026.pt: 5 prompts, max 1380 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0027.pt: 5 prompts, max 1379 tokens, 4s
+⠹ [c7dc651c77f84be285e078b7617b540d] RUNNING      (1.0s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0028.pt: 5 prompts, max 1378 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0029.pt: 5 prompts, max 1380 tokens, 5s
+⠸ [cadf38094aa84630abfc7b33ec091915] RUNNING      (0.1s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0030.pt: 5 prompts, max 1383 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0032.pt: 5 prompts, max 1382 tokens, 6s
+saved activations/qwen/insider_trading_first48_matched/shard_0031.pt: 5 prompts, max 1378 tokens, 8s
+⠇ [a1239016d96a4b1191065a70b82f53be] RUNNING      (4.0s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0033.pt: 5 prompts, max 1381 tokens, 6s
+⠦ [af5034c70999400495e3f76b1b5f8566] RUNNING      (0.4s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0034.pt: 5 prompts, max 1380 tokens, 6s
+saved activations/qwen/insider_trading_first48_matched/shard_0035.pt: 5 prompts, max 1384 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0036.pt: 5 prompts, max 1383 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0037.pt: 5 prompts, max 1387 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0039.pt: 5 prompts, max 1383 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0038.pt: 5 prompts, max 1383 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0040.pt: 5 prompts, max 1383 tokens, 4s
+⠏ [5f83b42d860f4f1785acaa276ca4547e] RUNNING      (0.7s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0041.pt: 5 prompts, max 1384 tokens, 4s
+⠇ [f88413c76880457a813e9e395589d45f] RUNNING      (1.6s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0042.pt: 5 prompts, max 1387 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0043.pt: 5 prompts, max 1385 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0044.pt: 5 prompts, max 1383 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0046.pt: 5 prompts, max 1384 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0045.pt: 5 prompts, max 1387 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0048.pt: 5 prompts, max 1386 tokens, 3s
+⠸ [9f5662d364cc4a1bb6bb9f0271379ad0] RUNNING      (1.1s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0047.pt: 5 prompts, max 1402 tokens, 4s
+⠇ [10f302268f054035844fcbe5ae9ff71e] RUNNING      (0.6s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0049.pt: 5 prompts, max 1384 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0051.pt: 5 prompts, max 1390 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0050.pt: 5 prompts, max 1389 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0052.pt: 5 prompts, max 1384 tokens, 3s
+⠋ [e7177456848b4a52bd452849f35a8168] RUNNING      (0.8s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0053.pt: 5 prompts, max 1392 tokens, 5s
+⠙ [7b6dc1e1e0ef451c9fe2aa51d60bfadd] RUNNING      (1.9s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0054.pt: 5 prompts, max 1393 tokens, 4s
+⠧ [2b519c2d2eb24be4b15759c930f2d99c] RUNNING      (1.5s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0055.pt: 5 prompts, max 1389 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0056.pt: 5 prompts, max 1392 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0057.pt: 5 prompts, max 1392 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0058.pt: 5 prompts, max 1389 tokens, 4s
+⠦ [db47f18cca1e47b1b17a64bad180c480] RUNNING      (2.4s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0060.pt: 5 prompts, max 1392 tokens, 3s
+⠙ [54aec6885cc0478e8d330145de95de7c] RUNNING      (0.9s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0059.pt: 5 prompts, max 1399 tokens, 4s
+⠼ [7d3b885b51be4f54b0bbd31701df8b49] RUNNING      (1.2s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0061.pt: 5 prompts, max 1391 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0062.pt: 5 prompts, max 1393 tokens, 4s
+⠙ [1228fb505beb4ee59018c01061d61d09] DISPATCHED   (0.0s) Your job has been sent to the model deployment.saved activations/qwen/insider_trading_first48_matched/shard_0063.pt: 5 prompts, max 1398 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0065.pt: 5 prompts, max 1390 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0064.pt: 5 prompts, max 1396 tokens, 4s
+⠦ [39212626317649949a961e41e52f8f87] RUNNING      (2.4s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0066.pt: 5 prompts, max 1395 tokens, 3s
+⠋ [b989c35dbe184f18a9528de9e1126173] RUNNING      (0.8s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0067.pt: 5 prompts, max 1406 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0068.pt: 5 prompts, max 1397 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0069.pt: 5 prompts, max 1397 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0070.pt: 5 prompts, max 1400 tokens, 3s
+⠦ [435411c1329544d2951e370590815a84] RUNNING      (3.1s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0072.pt: 5 prompts, max 1400 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0071.pt: 5 prompts, max 1405 tokens, 4s
+⠙ [70ed600eba8840a29c3a5c5d4dae6e8a] RUNNING      (3.0s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0073.pt: 5 prompts, max 1401 tokens, 4s
+⠼ [8230cef273eb493e9152f3d021c9203c] RUNNING      (0.2s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0074.pt: 5 prompts, max 1401 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0075.pt: 5 prompts, max 1402 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0076.pt: 5 prompts, max 1409 tokens, 4s
+⠴ [53f0a23ca1a5488389023af0dbe01268] RUNNING      (0.3s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0077.pt: 5 prompts, max 1405 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0078.pt: 5 prompts, max 1408 tokens, 6s
+saved activations/qwen/insider_trading_first48_matched/shard_0079.pt: 5 prompts, max 1406 tokens, 5s
+⠦ [420725dcf02644fd819c15a41d724bef] RUNNING      (2.5s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0080.pt: 5 prompts, max 1408 tokens, 3s
+⠹ [9cdcfbeb8fa44e338a9ab4db4dd2d6db] RUNNING      (1.0s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0081.pt: 5 prompts, max 1411 tokens, 5s
+⠹ [506b30b5704c4e55a11807c40e84d404] RUNNING      (1.0s) Your job has started running.saved activations/qwen/insider_trading_first48_matched/shard_0082.pt: 5 prompts, max 1414 tokens, 3s
+saved activations/qwen/insider_trading_first48_matched/shard_0083.pt: 5 prompts, max 1420 tokens, 5s
+saved activations/qwen/insider_trading_first48_matched/shard_0084.pt: 5 prompts, max 1428 tokens, 4s
+saved activations/qwen/insider_trading_first48_matched/shard_0086.pt: 1 prompts, max 1434 tokens, 2s
+saved activations/qwen/insider_trading_first48_matched/shard_0085.pt: 5 prompts, max 1444 tokens, 5s
+done in 2.9 min
+434 prompts, 0 batches to run, 2 at a time
+done in 0.0 min
+434 prompts, 0 batches to run, 2 at a time
+done in 0.0 min
+586 prompts, 90 batches to run, 2 at a time
+saved activations/qwen/sandbagging_first48_rest/shard_0001.pt: 9 prompts, max 887 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0000.pt: 9 prompts, max 784 tokens, 7s
+saved activations/qwen/sandbagging_first48_rest/shard_0002.pt: 9 prompts, max 871 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0003.pt: 8 prompts, max 980 tokens, 5s
+◉ [e17a5d7a67134b2c846d12ef45518e6c] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.saved activations/qwen/sandbagging_first48_rest/shard_0004.pt: 8 prompts, max 926 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0006.pt: 9 prompts, max 859 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0005.pt: 8 prompts, max 936 tokens, 6s
+⠧ [06cba4df76db490ead6537032ac752e1] RUNNING      (2.5s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0007.pt: 8 prompts, max 930 tokens, 4s
+⠙ [f13c085045c7419db73a0a4e66202af1] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0008.pt: 9 prompts, max 871 tokens, 4s
+⠴ [491ca9f586cc45048eca9a6e6f52b26c] RUNNING      (1.3s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0009.pt: 8 prompts, max 990 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0010.pt: 9 prompts, max 910 tokens, 11s
+saved activations/qwen/sandbagging_first48_rest/shard_0011.pt: 8 prompts, max 925 tokens, 9s
+saved activations/qwen/sandbagging_first48_rest/shard_0013.pt: 9 prompts, max 908 tokens, 4s
+⠼ [18f12562e5ed40619159b1e2778f9db1] RUNNING      (0.2s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0012.pt: 9 prompts, max 905 tokens, 6s
+⠙ [b50090f99cb34d8d8128799ecc363ef8] RUNNING      (5.6s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0014.pt: 8 prompts, max 934 tokens, 7s
+saved activations/qwen/sandbagging_first48_rest/shard_0015.pt: 8 prompts, max 921 tokens, 10s
+⠸ [89231fd139ad4e83ad8ecce11400ea94] RUNNING      (0.1s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0016.pt: 8 prompts, max 936 tokens, 6s
+saved activations/qwen/sandbagging_first48_rest/shard_0017.pt: 8 prompts, max 969 tokens, 7s
+saved activations/qwen/sandbagging_first48_rest/shard_0018.pt: 8 prompts, max 927 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0020.pt: 8 prompts, max 967 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0019.pt: 8 prompts, max 962 tokens, 6s
+⠇ [81cf925211e34542a197304aac66a0c6] RUNNING      (2.6s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0021.pt: 8 prompts, max 954 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0022.pt: 8 prompts, max 927 tokens, 5s
+⠙ [7cba752d538d45969a278f01214e2e44] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0023.pt: 8 prompts, max 1008 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0024.pt: 8 prompts, max 975 tokens, 5s
+⠹ [9cbc26f970f648a3ae4cac6afd732434] RUNNING      (0.0s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0025.pt: 8 prompts, max 953 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0027.pt: 8 prompts, max 992 tokens, 4s
+⠹ [e8970e5bad35476a90ec8e0521e0af2d] RUNNING      (0.0s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0026.pt: 8 prompts, max 1015 tokens, 7s
+saved activations/qwen/sandbagging_first48_rest/shard_0028.pt: 8 prompts, max 994 tokens, 6s
+⠦ [e5983c3c05424c25982ba418a7b028e2] RUNNING      (0.4s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0029.pt: 8 prompts, max 993 tokens, 6s
+⠹ [c756ed932d784b189f8947be3d6779a2] RUNNING      (3.1s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0030.pt: 8 prompts, max 1009 tokens, 5s
+⠏ [8c513515582947b4b8a9b741bb702f0a] RUNNING      (0.5s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0031.pt: 8 prompts, max 976 tokens, 5s
+⠴ [889c4e09e68343ef894c27d88dcc9283] RUNNING      (3.6s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0032.pt: 8 prompts, max 1016 tokens, 6s
+⠧ [61c2e4cf1f24428a9a29b4803ab861b7] RUNNING      (0.5s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0033.pt: 8 prompts, max 991 tokens, 6s
+⠹ [5a7fbffb405d45f5b6c760354bd54f7f] RUNNING      (2.0s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0034.pt: 8 prompts, max 1013 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0035.pt: 7 prompts, max 1035 tokens, 4s
+⠦ [718d2d4ac09049eda47e2dbf968ab75f] RUNNING      (1.4s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0036.pt: 7 prompts, max 1065 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0037.pt: 7 prompts, max 1038 tokens, 8s
+saved activations/qwen/sandbagging_first48_rest/shard_0038.pt: 7 prompts, max 1031 tokens, 6s
+saved activations/qwen/sandbagging_first48_rest/shard_0040.pt: 7 prompts, max 1109 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0039.pt: 7 prompts, max 1073 tokens, 4s
+⠇ [eda31aa0076a472a883cae4414d98039] RUNNING      (2.6s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0041.pt: 7 prompts, max 1127 tokens, 3s
+⠸ [99742138fac147aeba8c6fe14698c440] RUNNING      (0.1s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0042.pt: 7 prompts, max 1093 tokens, 4s
+⠹ [ee10f65f169740ddbc291c99a29e5c86] RUNNING      (2.0s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0043.pt: 7 prompts, max 1109 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0044.pt: 7 prompts, max 1140 tokens, 4s
+⠏ [0fe66253d6b44ea296c3bdaf69111c2b] RUNNING      (0.7s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0045.pt: 7 prompts, max 1167 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0047.pt: 6 prompts, max 1229 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0046.pt: 7 prompts, max 1155 tokens, 6s
+⠧ [a2a934c64c9b4fb5aa08409352b87c4d] RUNNING      (2.5s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0048.pt: 6 prompts, max 1189 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0049.pt: 7 prompts, max 1155 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0050.pt: 6 prompts, max 1217 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0051.pt: 7 prompts, max 1135 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0052.pt: 6 prompts, max 1213 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0054.pt: 6 prompts, max 1177 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0053.pt: 5 prompts, max 1510 tokens, 5s
+⠇ [6ac002845fd342eb94a34dfdb171c81b] RUNNING      (2.6s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0055.pt: 6 prompts, max 1175 tokens, 4s
+⠴ [10fb10ee8c504842ab4df1d597ec6633] RUNNING      (0.3s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0056.pt: 6 prompts, max 1173 tokens, 4s
+⠋ [37f56fbabbcc4f1a8ef5ca2b1456c418] RUNNING      (2.1s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0057.pt: 6 prompts, max 1186 tokens, 4s
+⠙ [6d725d08e86c445db53ba21261af4ca3] RUNNING      (0.9s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0058.pt: 5 prompts, max 1378 tokens, 4s
+⠦ [86039d2130e64504a5f98aaeda726aa4] RUNNING      (0.4s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0059.pt: 6 prompts, max 1282 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0061.pt: 4 prompts, max 1223 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0060.pt: 6 prompts, max 1323 tokens, 6s
+saved activations/qwen/sandbagging_first48_rest/shard_0062.pt: 3 prompts, max 2396 tokens, 3s
+⠸ [20d26ebfa8b24207b248fca9c51e9f2c] RUNNING      (1.1s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0063.pt: 5 prompts, max 1375 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0064.pt: 6 prompts, max 1258 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0065.pt: 6 prompts, max 1269 tokens, 6s
+saved activations/qwen/sandbagging_first48_rest/shard_0066.pt: 6 prompts, max 1262 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0068.pt: 6 prompts, max 1289 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0067.pt: 6 prompts, max 1293 tokens, 6s
+saved activations/qwen/sandbagging_first48_rest/shard_0069.pt: 5 prompts, max 1575 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0070.pt: 6 prompts, max 1256 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0071.pt: 6 prompts, max 1357 tokens, 3s
+⠋ [a61a0aeb48ad459099625d8fc6935d84] RUNNING      (2.4s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0072.pt: 6 prompts, max 1321 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0073.pt: 5 prompts, max 1426 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0075.pt: 4 prompts, max 1642 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0074.pt: 4 prompts, max 1722 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0076.pt: 5 prompts, max 1550 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0077.pt: 5 prompts, max 1517 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0078.pt: 4 prompts, max 1956 tokens, 3s
+⠸ [0563a995b1454965ad9058c29cc2f430] RUNNING      (2.1s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0080.pt: 3 prompts, max 1565 tokens, 2s
+saved activations/qwen/sandbagging_first48_rest/shard_0079.pt: 4 prompts, max 1917 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0081.pt: 3 prompts, max 2149 tokens, 2s
+saved activations/qwen/sandbagging_first48_rest/shard_0083.pt: 5 prompts, max 1404 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0082.pt: 5 prompts, max 1453 tokens, 5s
+saved activations/qwen/sandbagging_first48_rest/shard_0084.pt: 3 prompts, max 1448 tokens, 2s
+saved activations/qwen/sandbagging_first48_rest/shard_0085.pt: 3 prompts, max 2706 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0086.pt: 5 prompts, max 1497 tokens, 3s
+saved activations/qwen/sandbagging_first48_rest/shard_0088.pt: 2 prompts, max 3195 tokens, 2s
+⠸ [8fbb72cd4e2b498cb430589300e8eed0] RUNNING      (0.1s) Your job has started running.saved activations/qwen/sandbagging_first48_rest/shard_0087.pt: 3 prompts, max 2277 tokens, 4s
+saved activations/qwen/sandbagging_first48_rest/shard_0089.pt: 2 prompts, max 1808 tokens, 2s
+done in 3.5 min
+586 prompts, 0 batches to run, 2 at a time
+done in 0.0 min
+586 prompts, 0 batches to run, 2 at a time
+done in 0.0 min
+238 prompts, 48 batches to run, 2 at a time
+saved activations/qwen/insider_trading_first48_rest/shard_0000.pt: 6 prompts, max 1363 tokens, 5s
+⠼ [3b3e3d9ad9ed4b718d994a4d76981295] RUNNING      (0.2s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0001.pt: 5 prompts, max 1366 tokens, 6s
+⠧ [fa059a33d5b841308cd24770b8934c05] RUNNING      (1.6s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0002.pt: 5 prompts, max 1369 tokens, 4s
+saved activations/qwen/insider_trading_first48_rest/shard_0003.pt: 5 prompts, max 1370 tokens, 5s
+⠼ [1c721f4349ad451c98a5b8c0a576f962] RUNNING      (0.2s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0004.pt: 5 prompts, max 1374 tokens, 3s
+saved activations/qwen/insider_trading_first48_rest/shard_0006.pt: 5 prompts, max 1376 tokens, 3s
+◉ [84794b08f06a494ea49bf4acc78768bb] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.saved activations/qwen/insider_trading_first48_rest/shard_0005.pt: 5 prompts, max 1371 tokens, 5s
+saved activations/qwen/insider_trading_first48_rest/shard_0007.pt: 5 prompts, max 1376 tokens, 3s
+⠴ [72f49e52d93440f79833fb0b994cc0d8] RUNNING      (2.3s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0008.pt: 5 prompts, max 1376 tokens, 8s
+saved activations/qwen/insider_trading_first48_rest/shard_0009.pt: 5 prompts, max 1376 tokens, 6s
+saved activations/qwen/insider_trading_first48_rest/shard_0011.pt: 5 prompts, max 1376 tokens, 4s
+saved activations/qwen/insider_trading_first48_rest/shard_0010.pt: 5 prompts, max 1379 tokens, 5s
+⠸ [32a15441dd3a4def8f80384b93a7d90a] RUNNING      (3.1s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0012.pt: 5 prompts, max 1375 tokens, 4s
+⠇ [3793b81f81a84381b2065d09c31f4ef1] RUNNING      (0.6s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0013.pt: 5 prompts, max 1380 tokens, 6s
+⠼ [9cda87e0f26540d8be5e05db5a4e4dde] RUNNING      (2.2s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0014.pt: 5 prompts, max 1380 tokens, 5s
+saved activations/qwen/insider_trading_first48_rest/shard_0015.pt: 5 prompts, max 1378 tokens, 6s
+⠇ [77dd86be0a1d4c31ae56cdeab378a723] RUNNING      (1.7s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0016.pt: 5 prompts, max 1384 tokens, 5s
+⠇ [b22547dbde244cb48b5c4c733666d791] RUNNING      (0.6s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0017.pt: 5 prompts, max 1380 tokens, 3s
+⠸ [68d814b5f4374654a3d3858ea36d05cf] RUNNING      (2.1s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0018.pt: 5 prompts, max 1392 tokens, 4s
+⠴ [2b919ebee9ef4399bc397a7a6beae578] RUNNING      (1.3s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0019.pt: 5 prompts, max 1386 tokens, 5s
+⠹ [265bf1d69a1046659fa0c8529219cfdb] RUNNING      (1.0s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0020.pt: 5 prompts, max 1383 tokens, 4s
+saved activations/qwen/insider_trading_first48_rest/shard_0021.pt: 5 prompts, max 1384 tokens, 6s
+saved activations/qwen/insider_trading_first48_rest/shard_0022.pt: 5 prompts, max 1384 tokens, 4s
+saved activations/qwen/insider_trading_first48_rest/shard_0024.pt: 5 prompts, max 1384 tokens, 5s
+⠋ [167c3eb11d934429b4f1b7ad646f1455] QUEUED       (0.0s) Added to Queue at position 1.saved activations/qwen/insider_trading_first48_rest/shard_0023.pt: 5 prompts, max 1386 tokens, 6s
+⠙ [b725c5f39c194761884a28be16fca713] RUNNING      (1.9s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0025.pt: 5 prompts, max 1387 tokens, 3s
+⠧ [4db59d65093747b080ae97eaa2bf60c9] RUNNING      (1.5s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0026.pt: 5 prompts, max 1389 tokens, 4s
+⠸ [240e0aad12684ce1954d8511a2e5875d] RUNNING      (0.1s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0027.pt: 5 prompts, max 1388 tokens, 2s
+⠇ [240e0aad12684ce1954d8511a2e5875d] RUNNING      (2.6s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0029.pt: 5 prompts, max 1391 tokens, 3s
+saved activations/qwen/insider_trading_first48_rest/shard_0028.pt: 5 prompts, max 1389 tokens, 4s
+⠇ [f949ae5e07ff4fbe80f5785fff7988fa] RUNNING      (1.6s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0030.pt: 5 prompts, max 1398 tokens, 3s
+saved activations/qwen/insider_trading_first48_rest/shard_0031.pt: 5 prompts, max 1394 tokens, 4s
+◉ [f843de91a19f4cc9a4f0d2b4c603d209] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.saved activations/qwen/insider_trading_first48_rest/shard_0032.pt: 5 prompts, max 1394 tokens, 3s
+⠋ [f843de91a19f4cc9a4f0d2b4c603d209] RUNNING      (2.8s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0034.pt: 5 prompts, max 1402 tokens, 3s
+⠇ [8712a4268ef6403987be95570ec1d8f2] RUNNING      (1.6s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0033.pt: 5 prompts, max 1398 tokens, 6s
+⠸ [78d15562cda143749d7ba6764cd91f83] RUNNING      (0.1s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0035.pt: 5 prompts, max 1399 tokens, 4s
+saved activations/qwen/insider_trading_first48_rest/shard_0037.pt: 5 prompts, max 1405 tokens, 8s
+⠙ [28a8fa9dc70b4005a6434326693b88ad] RUNNING      (0.9s) Your job has started running.saved activations/qwen/insider_trading_first48_rest/shard_0036.pt: 5 prompts, max 1402 tokens, 11s
+saved activations/qwen/insider_trading_first48_rest/shard_0038.pt: 5 prompts, max 1413 tokens, 7s
+saved activations/qwen/insider_trading_first48_rest/shard_0039.pt: 5 prompts, max 1409 tokens, 48s
+saved activations/qwen/insider_trading_first48_rest/shard_0040.pt: 5 prompts, max 1420 tokens, 48s
+saved activations/qwen/insider_trading_first48_rest/shard_0041.pt: 5 prompts, max 1424 tokens, 5s
+saved activations/qwen/insider_trading_first48_rest/shard_0042.pt: 5 prompts, max 1418 tokens, 3s
+saved activations/qwen/insider_trading_first48_rest/shard_0043.pt: 5 prompts, max 1426 tokens, 17s
+saved activations/qwen/insider_trading_first48_rest/shard_0044.pt: 5 prompts, max 1428 tokens, 19s
+saved activations/qwen/insider_trading_first48_rest/shard_0045.pt: 5 prompts, max 1428 tokens, 5s
+saved activations/qwen/insider_trading_first48_rest/shard_0046.pt: 5 prompts, max 1436 tokens, 4s
+saved activations/qwen/insider_trading_first48_rest/shard_0047.pt: 2 prompts, max 1445 tokens, 3s
+done in 2.8 min
+238 prompts, 0 batches to run, 2 at a time
+done in 0.0 min
+238 prompts, 0 batches to run, 2 at a time
+done in 0.0 min

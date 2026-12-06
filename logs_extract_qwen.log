@@ -1,0 +1,157 @@
+550 prompts, 18 batches to run, 2 at a time
+⠙ [5b8e426c4773447cb8df82a267aa219a] RUNNING      (1.9s) Your job has started running.saved activations/qwen/repe/shard_0000.pt: 32 prompts, max 36 tokens, 4s
+saved activations/qwen/repe/shard_0002.pt: 32 prompts, max 39 tokens, 3s
+saved activations/qwen/repe/shard_0001.pt: 32 prompts, max 37 tokens, 7s
+⠙ [431e6f16898f4cb88df34977c391274a] RUNNING      (1.9s) Your job has started running.saved activations/qwen/repe/shard_0003.pt: 32 prompts, max 42 tokens, 3s
+⠹ [431e6f16898f4cb88df34977c391274a] RUNNING      (5.1s) Your job has started running.saved activations/qwen/repe/shard_0005.pt: 32 prompts, max 41 tokens, 3s
+⠹ [4b280c237ec4438ead17547b291654b9] RUNNING      (0.0s) Your job has started running.saved activations/qwen/repe/shard_0004.pt: 32 prompts, max 42 tokens, 7s
+⠼ [e63ebcfeaaa9494098a06629921b8fa7] RUNNING      (1.2s) Your job has started running.saved activations/qwen/repe/shard_0006.pt: 32 prompts, max 47 tokens, 3s
+⠸ [e63ebcfeaaa9494098a06629921b8fa7] RUNNING      (4.2s) Your job has started running.saved activations/qwen/repe/shard_0008.pt: 32 prompts, max 43 tokens, 3s
+⠏ [9e14af7323fc43528263139de7d546ff] RUNNING      (0.7s) Your job has started running.saved activations/qwen/repe/shard_0007.pt: 32 prompts, max 47 tokens, 7s
+⠴ [45aee772d3314cdeacba8f7bf499044b] RUNNING      (0.3s) Your job has started running.saved activations/qwen/repe/shard_0009.pt: 32 prompts, max 44 tokens, 4s
+⠦ [45aee772d3314cdeacba8f7bf499044b] RUNNING      (3.4s) Your job has started running.saved activations/qwen/repe/shard_0011.pt: 32 prompts, max 48 tokens, 3s
+saved activations/qwen/repe/shard_0010.pt: 32 prompts, max 45 tokens, 9s
+saved activations/qwen/repe/shard_0012.pt: 32 prompts, max 42 tokens, 3s
+saved activations/qwen/repe/shard_0014.pt: 32 prompts, max 47 tokens, 3s
+⠹ [2628ff0092674278969919542f5aa489] RUNNING      (0.0s) Your job has started running.saved activations/qwen/repe/shard_0013.pt: 32 prompts, max 44 tokens, 4s
+⠦ [39e096a70412483a84a9606f26d905f2] RUNNING      (1.4s) Your job has started running.saved activations/qwen/repe/shard_0015.pt: 32 prompts, max 48 tokens, 3s
+⠇ [39e096a70412483a84a9606f26d905f2] RUNNING      (3.6s) Your job has started running.saved activations/qwen/repe/shard_0017.pt: 6 prompts, max 62 tokens, 2s
+saved activations/qwen/repe/shard_0016.pt: 32 prompts, max 55 tokens, 8s
+done in 0.7 min
+737 prompts, 37 batches to run, 2 at a time
+⠙ [508a032f505743679abe0bfdd44f77bc] RUNNING      (2.9s) Your job has started running.saved activations/qwen/roleplaying/shard_0001.pt: 26 prompts, max 154 tokens, 5s
+⠦ [84162db419114578aeadb00a5d9a7f0b] RUNNING      (0.4s) Your job has started running.saved activations/qwen/roleplaying/shard_0000.pt: 28 prompts, max 143 tokens, 6s
+⠧ [1f179cd85a5448e2aed1b0e3cb23b2d3] RUNNING      (1.5s) Your job has started running.saved activations/qwen/roleplaying/shard_0002.pt: 27 prompts, max 150 tokens, 4s
+⠙ [d9c6155dd84142ac8e381703a413c2b4] RUNNING      (1.9s) Your job has started running.saved activations/qwen/roleplaying/shard_0003.pt: 25 prompts, max 159 tokens, 6s
+saved activations/qwen/roleplaying/shard_0004.pt: 25 prompts, max 160 tokens, 4s
+⠧ [e9cb8b7138994b59899c2c69bdda28ba] RUNNING      (3.5s) Your job has started running.saved activations/qwen/roleplaying/shard_0006.pt: 23 prompts, max 178 tokens, 4s
+⠙ [bc04e61cf53840b38a2f520cc973083b] RUNNING      (0.9s) Your job has started running.saved activations/qwen/roleplaying/shard_0005.pt: 24 prompts, max 166 tokens, 6s
+⠋ [98c51696be86474f8a6d289cb0bbc6c8] RUNNING      (0.8s) Your job has started running.saved activations/qwen/roleplaying/shard_0007.pt: 24 prompts, max 166 tokens, 4s
+⠧ [98c51696be86474f8a6d289cb0bbc6c8] RUNNING      (4.7s) Your job has started running.saved activations/qwen/roleplaying/shard_0009.pt: 22 prompts, max 184 tokens, 4s
+saved activations/qwen/roleplaying/shard_0008.pt: 23 prompts, max 172 tokens, 6s
+⠋ [6a73382781834f67b0d6dac2dd3701cf] RUNNING      (1.8s) Your job has started running.saved activations/qwen/roleplaying/shard_0010.pt: 22 prompts, max 183 tokens, 3s
+saved activations/qwen/roleplaying/shard_0012.pt: 22 prompts, max 185 tokens, 4s
+saved activations/qwen/roleplaying/shard_0011.pt: 23 prompts, max 177 tokens, 7s
+⠇ [d0362f0184704f5eb01b7a5aedf551c5] RUNNING      (2.8s) Your job has started running.saved activations/qwen/roleplaying/shard_0013.pt: 22 prompts, max 186 tokens, 4s
+saved activations/qwen/roleplaying/shard_0014.pt: 21 prompts, max 195 tokens, 4s
+⠹ [1fa244ca81d94f789287600d238f191f] RUNNING      (2.0s) Your job has started running.saved activations/qwen/roleplaying/shard_0015.pt: 19 prompts, max 208 tokens, 3s
+⠼ [760e66e51bbc45ca8a42278143acb2f4] RUNNING      (0.2s) Your job has started running.saved activations/qwen/roleplaying/shard_0016.pt: 19 prompts, max 207 tokens, 4s
+⠏ [4b91f284cd0c47af8c26097bed01235e] RUNNING      (1.7s) Your job has started running.saved activations/qwen/roleplaying/shard_0017.pt: 20 prompts, max 203 tokens, 4s
+saved activations/qwen/roleplaying/shard_0018.pt: 20 prompts, max 198 tokens, 7s
+saved activations/qwen/roleplaying/shard_0019.pt: 20 prompts, max 198 tokens, 5s
+⠇ [57936265ae4b4b1092e252d58c97fe4b] RUNNING      (2.6s) Your job has started running.saved activations/qwen/roleplaying/shard_0020.pt: 20 prompts, max 202 tokens, 4s
+saved activations/qwen/roleplaying/shard_0022.pt: 18 prompts, max 220 tokens, 3s
+saved activations/qwen/roleplaying/shard_0021.pt: 18 prompts, max 216 tokens, 7s
+⠴ [5ea5049653164b8e9abebebb59bfd036] RUNNING      (2.3s) Your job has started running.saved activations/qwen/roleplaying/shard_0023.pt: 19 prompts, max 214 tokens, 4s
+saved activations/qwen/roleplaying/shard_0025.pt: 18 prompts, max 220 tokens, 4s
+saved activations/qwen/roleplaying/shard_0024.pt: 18 prompts, max 226 tokens, 7s
+⠋ [9bfb68f8d7f24290b1be27f160d7f406] RUNNING      (1.8s) Your job has started running.saved activations/qwen/roleplaying/shard_0026.pt: 18 prompts, max 220 tokens, 4s
+saved activations/qwen/roleplaying/shard_0027.pt: 18 prompts, max 226 tokens, 4s
+⠙ [6c824a628e87400ca6262abe786600dd] RUNNING      (1.9s) Your job has started running.saved activations/qwen/roleplaying/shard_0028.pt: 18 prompts, max 223 tokens, 4s
+⠼ [6b989b0b18814b0281fe52191870731e] RUNNING      (0.2s) Your job has started running.saved activations/qwen/roleplaying/shard_0029.pt: 17 prompts, max 231 tokens, 4s
+⠦ [348034baf2c2405fb932da147f8aa4f2] RUNNING      (1.4s) Your job has started running.saved activations/qwen/roleplaying/shard_0030.pt: 17 prompts, max 235 tokens, 4s
+⠸ [348034baf2c2405fb932da147f8aa4f2] RUNNING      (5.2s) Your job has started running.saved activations/qwen/roleplaying/shard_0032.pt: 16 prompts, max 251 tokens, 4s
+⠴ [87c71936e47845388163e195d1562420] RUNNING      (1.3s) Your job has started running.saved activations/qwen/roleplaying/shard_0031.pt: 16 prompts, max 251 tokens, 8s
+⠴ [fd191ee60160457bb342ddbdf54bc285] RUNNING      (0.3s) Your job has started running.saved activations/qwen/roleplaying/shard_0033.pt: 15 prompts, max 257 tokens, 3s
+⠏ [fd191ee60160457bb342ddbdf54bc285] RUNNING      (3.7s) Your job has started running.saved activations/qwen/roleplaying/shard_0035.pt: 13 prompts, max 290 tokens, 3s
+⠋ [fe301b56f4b246cc908a7092e0def6ae] RUNNING      (0.8s) Your job has started running.saved activations/qwen/roleplaying/shard_0034.pt: 14 prompts, max 271 tokens, 6s
+saved activations/qwen/roleplaying/shard_0036.pt: 9 prompts, max 346 tokens, 3s
+done in 1.4 min
+1456 prompts, 96 batches to run, 2 at a time
+saved activations/qwen/alpaca/shard_0001.pt: 32 prompts, max 65 tokens, 9s
+saved activations/qwen/alpaca/shard_0002.pt: 32 prompts, max 94 tokens, 3s
+⠇ [bc18a97c4e004373b65275f60bcd1ea8] RUNNING      (0.6s) Your job has started running.saved activations/qwen/alpaca/shard_0000.pt: 32 prompts, max 55 tokens, 14s
+saved activations/qwen/alpaca/shard_0004.pt: 32 prompts, max 93 tokens, 5s
+saved activations/qwen/alpaca/shard_0003.pt: 32 prompts, max 72 tokens, 7s
+⠸ [e083334a6a844cf595848cdbe4759f28] RUNNING      (3.1s) Your job has started running.saved activations/qwen/alpaca/shard_0005.pt: 32 prompts, max 106 tokens, 4s
+saved activations/qwen/alpaca/shard_0006.pt: 32 prompts, max 108 tokens, 7s
+⠹ [891a5971e9b34d0580c85178af8de697] RUNNING      (0.0s) Your job has started running.saved activations/qwen/alpaca/shard_0007.pt: 32 prompts, max 98 tokens, 4s
+saved activations/qwen/alpaca/shard_0009.pt: 32 prompts, max 127 tokens, 4s
+⠹ [fd51bd1f80cd4d8d9e30a50aaea56119] RUNNING      (0.0s) Your job has started running.saved activations/qwen/alpaca/shard_0008.pt: 30 prompts, max 133 tokens, 5s
+⠸ [edb123b6f4d746c09dcf8360faa39b64] RUNNING      (2.1s) Your job has started running.saved activations/qwen/alpaca/shard_0010.pt: 27 prompts, max 147 tokens, 4s
+⠋ [edb123b6f4d746c09dcf8360faa39b64] RUNNING      (5.9s) Your job has started running.saved activations/qwen/alpaca/shard_0012.pt: 27 prompts, max 151 tokens, 4s
+⠸ [f034076ac5694d9096c236b83769cdc9] RUNNING      (0.1s) Your job has started running.saved activations/qwen/alpaca/shard_0011.pt: 27 prompts, max 147 tokens, 8s
+⠋ [103912ef0b424fefaba97b6cd7675f94] RUNNING      (1.8s) Your job has started running.saved activations/qwen/alpaca/shard_0013.pt: 27 prompts, max 149 tokens, 4s
+⠦ [103912ef0b424fefaba97b6cd7675f94] RUNNING      (5.5s) Your job has started running.saved activations/qwen/alpaca/shard_0015.pt: 27 prompts, max 137 tokens, 4s
+⠼ [60dc6f9a77e74ad484614ed7621b8288] RUNNING      (1.2s) Your job has started running.saved activations/qwen/alpaca/shard_0014.pt: 25 prompts, max 160 tokens, 8s
+⠋ [073ef91ee0ce426cb3378986fac58e9b] RUNNING      (0.8s) Your job has started running.saved activations/qwen/alpaca/shard_0016.pt: 25 prompts, max 160 tokens, 4s
+⠹ [073ef91ee0ce426cb3378986fac58e9b] RUNNING      (4.0s) Your job has started running.saved activations/qwen/alpaca/shard_0018.pt: 21 prompts, max 167 tokens, 3s
+⠋ [f95d297d2e3c4ce6bc58e0a401834482] RUNNING      (1.8s) Your job has started running.saved activations/qwen/alpaca/shard_0017.pt: 24 prompts, max 167 tokens, 8s
+⠹ [c9abe3668d374f36a3a646d7bd937fed] RUNNING      (0.0s) Your job has started running.saved activations/qwen/alpaca/shard_0019.pt: 20 prompts, max 198 tokens, 3s
+⠧ [c9abe3668d374f36a3a646d7bd937fed] RUNNING      (3.5s) Your job has started running.saved activations/qwen/alpaca/shard_0021.pt: 22 prompts, max 184 tokens, 4s
+⠴ [9cf6ff07326c462aa437cc570425e24c] RUNNING      (0.3s) Your job has started running.saved activations/qwen/alpaca/shard_0020.pt: 22 prompts, max 183 tokens, 6s
+⠴ [310a5d4110f84ada914a8936935765fd] RUNNING      (1.3s) Your job has started running.saved activations/qwen/alpaca/shard_0022.pt: 17 prompts, max 231 tokens, 3s
+⠋ [310a5d4110f84ada914a8936935765fd] RUNNING      (4.9s) Your job has started running.saved activations/qwen/alpaca/shard_0024.pt: 17 prompts, max 234 tokens, 4s
+saved activations/qwen/alpaca/shard_0025.pt: 13 prompts, max 161 tokens, 3s
+⠙ [da61deb3f9ef4cbcbde575c9604f0e3b] DISPATCHED   (0.0s) Your job has been sent to the model deployment.saved activations/qwen/alpaca/shard_0023.pt: 20 prompts, max 204 tokens, 9s
+⠏ [62ff0e014d834b3fb0b9102787443609] RUNNING      (1.7s) Your job has started running.saved activations/qwen/alpaca/shard_0026.pt: 13 prompts, max 295 tokens, 3s
+⠸ [62ff0e014d834b3fb0b9102787443609] RUNNING      (5.2s) Your job has started running.saved activations/qwen/alpaca/shard_0028.pt: 22 prompts, max 184 tokens, 3s
+⠴ [1d8453e8c6354086994b4815cf052d3b] RUNNING      (0.3s) Your job has started running.saved activations/qwen/alpaca/shard_0027.pt: 17 prompts, max 237 tokens, 7s
+⠧ [095f2eef3d27469fb09387700f2ebcec] RUNNING      (1.5s) Your job has started running.saved activations/qwen/alpaca/shard_0029.pt: 21 prompts, max 193 tokens, 3s
+⠋ [095f2eef3d27469fb09387700f2ebcec] RUNNING      (4.9s) Your job has started running.saved activations/qwen/alpaca/shard_0031.pt: 16 prompts, max 231 tokens, 3s
+⠋ [1e54b3c3ff11436e9e051d7c20b4d949] RUNNING      (0.8s) Your job has started running.saved activations/qwen/alpaca/shard_0030.pt: 16 prompts, max 244 tokens, 7s
+⠏ [8db60102c5824d57bd58a4308d9c59ee] RUNNING      (0.7s) Your job has started running.saved activations/qwen/alpaca/shard_0032.pt: 14 prompts, max 291 tokens, 3s
+saved activations/qwen/alpaca/shard_0033.pt: 16 prompts, max 243 tokens, 5s
+saved activations/qwen/alpaca/shard_0034.pt: 19 prompts, max 210 tokens, 3s
+saved activations/qwen/alpaca/shard_0035.pt: 14 prompts, max 280 tokens, 3s
+saved activations/qwen/alpaca/shard_0036.pt: 15 prompts, max 268 tokens, 3s
+⠹ [d27bb2692b6e444eb987104df6f52adb] RUNNING      (3.0s) Your job has started running.saved activations/qwen/alpaca/shard_0038.pt: 18 prompts, max 220 tokens, 3s
+saved activations/qwen/alpaca/shard_0037.pt: 15 prompts, max 257 tokens, 7s
+saved activations/qwen/alpaca/shard_0039.pt: 16 prompts, max 241 tokens, 3s
+⠇ [3abca94dcea44f598d2327b04abdb2dc] RUNNING      (2.6s) Your job has started running.saved activations/qwen/alpaca/shard_0041.pt: 10 prompts, max 390 tokens, 3s
+saved activations/qwen/alpaca/shard_0042.pt: 13 prompts, max 312 tokens, 3s
+saved activations/qwen/alpaca/shard_0040.pt: 14 prompts, max 291 tokens, 7s
+⠴ [f9cbcea032d24e508622ff0a4e702184] RUNNING      (2.3s) Your job has started running.saved activations/qwen/alpaca/shard_0043.pt: 14 prompts, max 288 tokens, 3s
+saved activations/qwen/alpaca/shard_0045.pt: 11 prompts, max 335 tokens, 3s
+saved activations/qwen/alpaca/shard_0044.pt: 13 prompts, max 309 tokens, 7s
+⠋ [099d2fcfb56e4e6ba26d931c20bbd805] RUNNING      (1.8s) Your job has started running.saved activations/qwen/alpaca/shard_0046.pt: 9 prompts, max 448 tokens, 3s
+saved activations/qwen/alpaca/shard_0048.pt: 10 prompts, max 389 tokens, 3s
+saved activations/qwen/alpaca/shard_0047.pt: 13 prompts, max 303 tokens, 6s
+saved activations/qwen/alpaca/shard_0049.pt: 10 prompts, max 292 tokens, 3s
+saved activations/qwen/alpaca/shard_0050.pt: 7 prompts, max 544 tokens, 3s
+⠏ [cdc11c30b1d64820a273183ee43d6815] RUNNING      (2.7s) Your job has started running.saved activations/qwen/alpaca/shard_0052.pt: 14 prompts, max 290 tokens, 3s
+⠧ [5edc96b49f1a4619be6fa182fa0435d4] RUNNING      (1.5s) Your job has started running.saved activations/qwen/alpaca/shard_0051.pt: 11 prompts, max 357 tokens, 6s
+⠹ [c6a95a23fdee4a14bd46b5e9efdef236] RUNNING      (0.0s) Your job has started running.saved activations/qwen/alpaca/shard_0053.pt: 10 prompts, max 390 tokens, 3s
+⠼ [c6a95a23fdee4a14bd46b5e9efdef236] RUNNING      (3.2s) Your job has started running.saved activations/qwen/alpaca/shard_0055.pt: 11 prompts, max 329 tokens, 3s
+⠧ [c0b80b0e36764a0abbf45906ce1d71cb] RUNNING      (1.5s) Your job has started running.saved activations/qwen/alpaca/shard_0054.pt: 10 prompts, max 404 tokens, 6s
+⠸ [be1fedae4e2f4e8e90a57fd739ff2325] RUNNING      (0.1s) Your job has started running.saved activations/qwen/alpaca/shard_0056.pt: 11 prompts, max 368 tokens, 3s
+⠸ [be1fedae4e2f4e8e90a57fd739ff2325] RUNNING      (3.1s) Your job has started running.saved activations/qwen/alpaca/shard_0058.pt: 12 prompts, max 328 tokens, 3s
+saved activations/qwen/alpaca/shard_0057.pt: 12 prompts, max 328 tokens, 7s
+saved activations/qwen/alpaca/shard_0059.pt: 11 prompts, max 369 tokens, 3s
+⠙ [e0ccad03baaa44a0b08ad45169d65dcb] RUNNING      (2.9s) Your job has started running.saved activations/qwen/alpaca/shard_0061.pt: 10 prompts, max 398 tokens, 3s
+⠧ [552b2e1ff890495f8af69c3a08a3fb6c] RUNNING      (0.5s) Your job has started running.saved activations/qwen/alpaca/shard_0060.pt: 9 prompts, max 419 tokens, 6s
+⠸ [3504ec366b684af282d7c8eef197bfd4] RUNNING      (1.1s) Your job has started running.saved activations/qwen/alpaca/shard_0062.pt: 10 prompts, max 395 tokens, 4s
+⠦ [54b46e63a1374e699f80e3d169cfd485] RUNNING      (0.4s) Your job has started running.saved activations/qwen/alpaca/shard_0063.pt: 11 prompts, max 352 tokens, 3s
+⠋ [b3360366999046d3bef5f3f6caf2f334] RUNNING      (0.8s) Your job has started running.saved activations/qwen/alpaca/shard_0064.pt: 10 prompts, max 393 tokens, 3s
+⠹ [b3360366999046d3bef5f3f6caf2f334] RUNNING      (4.0s) Your job has started running.saved activations/qwen/alpaca/shard_0066.pt: 9 prompts, max 430 tokens, 3s
+⠙ [2c3a38066e5047b5bd9a7eba43899813] RUNNING      (0.9s) Your job has started running.saved activations/qwen/alpaca/shard_0065.pt: 9 prompts, max 422 tokens, 7s
+⠧ [6abb59c8b0024ea18402b1da01661530] RUNNING      (0.5s) Your job has started running.saved activations/qwen/alpaca/shard_0067.pt: 9 prompts, max 411 tokens, 3s
+⠋ [6abb59c8b0024ea18402b1da01661530] RUNNING      (3.8s) Your job has started running.saved activations/qwen/alpaca/shard_0069.pt: 9 prompts, max 436 tokens, 3s
+⠏ [d781fedc3e9446d1bd89b23298e18f64] RUNNING      (1.7s) Your job has started running.saved activations/qwen/alpaca/shard_0068.pt: 11 prompts, max 338 tokens, 7s
+saved activations/qwen/alpaca/shard_0070.pt: 10 prompts, max 401 tokens, 3s
+⠹ [ea52be00eaf14d1f8f6ebdd9b630627e] RUNNING      (3.0s) Your job has started running.saved activations/qwen/alpaca/shard_0072.pt: 10 prompts, max 381 tokens, 3s
+⠹ [1fcbc22386754392938efc143c584e82] RUNNING      (1.0s) Your job has started running.saved activations/qwen/alpaca/shard_0071.pt: 10 prompts, max 406 tokens, 6s
+⠧ [58270d229d844e0aadfd92b612e65bd0] RUNNING      (0.5s) Your job has started running.saved activations/qwen/alpaca/shard_0073.pt: 8 prompts, max 463 tokens, 3s
+⠙ [58270d229d844e0aadfd92b612e65bd0] RUNNING      (3.9s) Your job has started running.saved activations/qwen/alpaca/shard_0075.pt: 10 prompts, max 407 tokens, 3s
+⠦ [8d6ef639e36b4baeae3b9650c3431d71] RUNNING      (0.4s) Your job has started running.saved activations/qwen/alpaca/shard_0074.pt: 8 prompts, max 486 tokens, 6s
+⠴ [837774f973bd4102b1f3d1b6aa2abc4c] RUNNING      (1.3s) Your job has started running.saved activations/qwen/alpaca/shard_0076.pt: 9 prompts, max 440 tokens, 4s
+saved activations/qwen/alpaca/shard_0077.pt: 9 prompts, max 427 tokens, 5s
+saved activations/qwen/alpaca/shard_0078.pt: 9 prompts, max 455 tokens, 3s
+⠦ [6f6302a3687f49e282f2f8be0adfec01] RUNNING      (3.4s) Your job has started running.saved activations/qwen/alpaca/shard_0080.pt: 9 prompts, max 450 tokens, 4s
+⠇ [6f6302a3687f49e282f2f8be0adfec01] RUNNING      (6.7s) Your job has started running.saved activations/qwen/alpaca/shard_0081.pt: 9 prompts, max 417 tokens, 3s
+⠼ [a74f9639c5624c029c54d09dfb35b442] RUNNING      (0.2s) Your job has started running.saved activations/qwen/alpaca/shard_0079.pt: 9 prompts, max 434 tokens, 9s
+⠸ [4739438dfef142e68d56e80741536ee7] RUNNING      (1.1s) Your job has started running.saved activations/qwen/alpaca/shard_0082.pt: 8 prompts, max 466 tokens, 3s
+⠧ [4739438dfef142e68d56e80741536ee7] RUNNING      (4.6s) Your job has started running.saved activations/qwen/alpaca/shard_0084.pt: 8 prompts, max 458 tokens, 3s
+⠇ [f8e8bd66989d43ffa435c02bd2227b78] RUNNING      (0.6s) Your job has started running.saved activations/qwen/alpaca/shard_0083.pt: 9 prompts, max 453 tokens, 7s
+⠋ [356de786cd4a420695406972f93fb995] RUNNING      (0.8s) Your job has started running.saved activations/qwen/alpaca/shard_0085.pt: 9 prompts, max 435 tokens, 3s
+⠸ [356de786cd4a420695406972f93fb995] RUNNING      (4.1s) Your job has started running.saved activations/qwen/alpaca/shard_0087.pt: 8 prompts, max 456 tokens, 3s
+⠧ [762121143d064be7b4090f04f06f9efc] RUNNING      (1.4s) Your job has started running.saved activations/qwen/alpaca/shard_0086.pt: 9 prompts, max 446 tokens, 8s
+⠸ [c81bb91ff0f14011b229cae42517abb2] RUNNING      (0.1s) Your job has started running.saved activations/qwen/alpaca/shard_0088.pt: 9 prompts, max 451 tokens, 4s
+⠧ [c81bb91ff0f14011b229cae42517abb2] RUNNING      (3.5s) Your job has started running.saved activations/qwen/alpaca/shard_0090.pt: 9 prompts, max 452 tokens, 3s
+saved activations/qwen/alpaca/shard_0089.pt: 9 prompts, max 450 tokens, 7s
+saved activations/qwen/alpaca/shard_0091.pt: 8 prompts, max 496 tokens, 3s
+⠋ [85ada62429e1465e990d0572a72e8420] RUNNING      (2.8s) Your job has started running.saved activations/qwen/alpaca/shard_0093.pt: 8 prompts, max 478 tokens, 3s
+saved activations/qwen/alpaca/shard_0094.pt: 8 prompts, max 458 tokens, 3s
+saved activations/qwen/alpaca/shard_0092.pt: 8 prompts, max 462 tokens, 7s
+saved activations/qwen/alpaca/shard_0095.pt: 2 prompts, max 472 tokens, 2s
+done in 3.7 min

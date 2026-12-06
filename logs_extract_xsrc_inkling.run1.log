@@ -1,0 +1,49 @@
+932 prompts, 169 batches to run, 2 at a time
+⠇ [20854568829648e1b964d41a79e80f1a] RUNNING      (9.5s) Your job has started running.saved activations/sandbagging/shard_0000.pt: 9 prompts, max 881 tokens, 131s
+⠋ [cbc2b1f4678746308ab381820c440275] QUEUED       (11.3s) Added to Queue at position 34.saved activations/sandbagging/shard_0001.pt: 8 prompts, max 952 tokens, 144s
+⠋ [ad78f89ec9854f0193d3d5f30cbf7f37] RUNNING      (9.7s) Your job has started running.saved activations/sandbagging/shard_0002.pt: 8 prompts, max 922 tokens, 181s
+⠴ [99424ef1066b4282b9435558c87ea10c] QUEUED       (10.8s) Added to Queue at position 32.saved activations/sandbagging/shard_0003.pt: 7 prompts, max 1077 tokens, 181s
+⠇ [735474580edd474ba111cfa5cb2b6d33] QUEUED       (1m 18s) Added to Queue at position 36.saved activations/sandbagging/shard_0004.pt: 7 prompts, max 1029 tokens, 91s
+⠧ [827adbdc6b4d4157842d732b61e152d7] QUEUED       (18.1s) Added to Queue at position 40.saved activations/sandbagging/shard_0005.pt: 8 prompts, max 941 tokens, 99s
+⠏ [fdb2c8fefc7f4f98b8c920639740d311] QUEUED       (1m 52s) Added to Queue at position 40.saved activations/sandbagging/shard_0006.pt: 8 prompts, max 1004 tokens, 133s
+⠧ [f840ac84f3384728a55ac79a27d996ec] QUEUED       (32.4s) Added to Queue at position 35.saved activations/sandbagging/shard_0007.pt: 8 prompts, max 1020 tokens, 147s
+⠇ [e7c5cfdac7d841fe9e154a57443e20db] QUEUED       (2m 37s) Added to Queue at position 37.saved activations/sandbagging/shard_0008.pt: 8 prompts, max 967 tokens, 192s
+⠸ [5a2da57db5904170beec7001374cd7a5] QUEUED       (55.5s) Added to Queue at position 36.saved activations/sandbagging/shard_0009.pt: 8 prompts, max 964 tokens, 215s
+⠋ [0cfb0ec3796b47289599599da74a7890] QUEUED       (1m 0s) Added to Queue at position 39.saved activations/sandbagging/shard_0010.pt: 6 prompts, max 1219 tokens, 118s
+⠦ [c23ebe6339fe4578a69caf3df1f465c2] QUEUED       (2m 15s) Added to Queue at position 36.saved activations/sandbagging/shard_0011.pt: 7 prompts, max 1062 tokens, 198s
+⠼ [6ac8d7bd4e3c4fd8b89a8001ba853afe] QUEUED       (1m 7s) Added to Queue at position 41.saved activations/sandbagging/shard_0012.pt: 8 prompts, max 1015 tokens, 205s
+⠸ [710206e8affa4f75beddd015985bc622] QUEUED       (1m 47s) Added to Queue at position 51.saved activations/sandbagging/shard_0013.pt: 8 prompts, max 1008 tokens, 177s
+⠦ [b4399938e6d54303876df047cc91f9a1] QUEUED       (3m 0s) Added to Queue at position 54.saved activations/sandbagging/shard_0014.pt: 7 prompts, max 1095 tokens, 290s
+⠙ [857d70a0231a4b1dbe011a7a6fc21435] QUEUED       (1m 0s) Added to Queue at position 53.saved activations/sandbagging/shard_0015.pt: 8 prompts, max 992 tokens, 243s
+⠴ [6d1378e71abb45149362ab8e05a6c64e] QUEUED       (2m 32s) Added to Queue at position 50.saved activations/sandbagging/shard_0016.pt: 8 prompts, max 1018 tokens, 215s
+⠇ [54bafaf49d8b434b9c78d52a969caec0] QUEUED       (1m 12s) Added to Queue at position 55.saved activations/sandbagging/shard_0017.pt: 8 prompts, max 1012 tokens, 227s
+⠧ [784fe0fea4f64326a5b0f8e1cda22591] QUEUED       (1m 49s) Added to Queue at position 56.saved activations/sandbagging/shard_0018.pt: 7 prompts, max 1038 tokens, 184s
+⠼ [7dc95f34a510422fa5c4dc0bcd88ce85] QUEUED       (1m 56s) Added to Queue at position 62.saved activations/sandbagging/shard_0019.pt: 7 prompts, max 1077 tokens, 227s
+⠹ [8601c93de9724697b50b8ad4dfe0b2b7] QUEUED       (3m 0s) Added to Queue at position 53.saved activations/sandbagging/shard_0020.pt: 8 prompts, max 1023 tokens, 298s
+⠏ [f4688550f575457c8160895f2a7f4064] QUEUED       (20.4s) Added to Queue at position 34.saved activations/sandbagging/shard_0021.pt: 7 prompts, max 1067 tokens, 203s
+⠹ [7673ec9670294cca96596818f34d924f] QUEUED       (1m 26s) Added to Queue at position 32.saved activations/sandbagging/shard_0022.pt: 7 prompts, max 1126 tokens, 109s
+⠴ [eafd764d5aa84e528c3ab79c27c139f9] QUEUED       (35.2s) Added to Queue at position 23.saved activations/sandbagging/shard_0023.pt: 6 prompts, max 1345 tokens, 123s
+⠹ [ba8bf623abb1495699de101fa3b1208c] QUEUED       (54.4s) Added to Queue at position 27.saved activations/sandbagging/shard_0024.pt: 7 prompts, max 1039 tokens, 92s
+⠧ [1752bdcabc204068aaa1fe70a4e7184a] QUEUED       (20.1s) Added to Queue at position 20.saved activations/sandbagging/shard_0025.pt: 7 prompts, max 1049 tokens, 77s
+⠋ [276d5387b2e7474b8225839e40ee3fae] QUEUED       (40.9s) Added to Queue at position 24.saved activations/sandbagging/shard_0026.pt: 7 prompts, max 1045 tokens, 64s
+⠼ [e50072ef9c5c4a3aabc17d59a7cc650e] QUEUED       (20.8s) Added to Queue at position 21.saved activations/sandbagging/shard_0027.pt: 7 prompts, max 1120 tokens, 64s
+⠙ [d06527002ccc4c1b984ae7d8e2143713] QUEUED       (31.7s) Added to Queue at position 23.saved activations/sandbagging/shard_0028.pt: 7 prompts, max 1169 tokens, 55s
+⠦ [279969800ff0417db9ded41b1223ca78] QUEUED       (29.2s) Added to Queue at position 14.saved activations/sandbagging/shard_0029.pt: 7 prompts, max 1056 tokens, 63s
+⠧ [0dbba7877e6e48bfa022b6d5ed8f6773] QUEUED       (20.1s) Added to Queue at position 32.saved activations/sandbagging/shard_0030.pt: 7 prompts, max 1073 tokens, 51s
+⠏ [99f662dd380a4c2ead0f304e96b9b630] QUEUED       (1m 6s) Added to Queue at position 32.saved activations/sandbagging/shard_0031.pt: 7 prompts, max 1095 tokens, 89s
+⠼ [8da7ae82d71543819c81d1fe28b2cdcd] QUEUED       (1m 5s) Added to Queue at position 62.saved activations/sandbagging/shard_0032.pt: 7 prompts, max 1108 tokens, 135s
+⠹ [78d44ebc31af4affa57b0d6eb5adf858] QUEUED       (4m 8s) Added to Queue at position 72.saved activations/sandbagging/shard_0033.pt: 7 prompts, max 1123 tokens, 317s
+⠸ [80c012481fdb46d2bd4a6a9aaaf0e509] QUEUED       (52.5s) Added to Queue at position 60.saved activations/sandbagging/shard_0034.pt: 6 prompts, max 1188 tokens, 303s
+⠸ [c506966466144cee85b7299df3097b5f] QUEUED       (4m 49s) Added to Queue at position 50.saved activations/sandbagging/shard_0035.pt: 7 prompts, max 1128 tokens, 344s
+⠏ [5a5372df986d4c7bb53360344d1b09d5] QUEUED       (42.9s) Added to Queue at position 63.saved activations/sandbagging/shard_0036.pt: 6 prompts, max 1093 tokens, 335s
+⠼ [69e454e8cf864dd9a78db5c977a1787e] QUEUED       (2m 29s) Added to Queue at position 59.saved activations/sandbagging/shard_0037.pt: 6 prompts, max 1226 tokens, 195s
+⠏ [28d5a85829d747efa22d1c0495f51390] QUEUED       (39.8s) Added to Queue at position 52.saved activations/sandbagging/shard_0038.pt: 7 prompts, max 1142 tokens, 192s
+⠧ [d73b88f1aa5840ad93d502fd690c6f8d] QUEUED       (2m 44s) Added to Queue at position 54.saved activations/sandbagging/shard_0039.pt: 7 prompts, max 1083 tokens, 206s
+⠏ [036db11ca7d3466cb4a3a16e9be6a64e] QUEUED       (29.5s) Added to Queue at position 56.saved activations/sandbagging/shard_0040.pt: 6 prompts, max 1179 tokens, 196s
+⠧ [b9fe29a3c2b54aed863f233ddc07bc8e] QUEUED       (3m 54s) Added to Queue at position 59.saved activations/sandbagging/shard_0041.pt: 7 prompts, max 1142 tokens, 267s
+⠸ [265bc96ae18d4637987f71cedfc91aa5] QUEUED       (33.0s) Added to Queue at position 50.saved activations/sandbagging/shard_0042.pt: 7 prompts, max 1133 tokens, 270s
+⠙ [b306526b5e084db888253deb3e7810ff] QUEUED       (2m 32s) Added to Queue at position 54.saved activations/sandbagging/shard_0043.pt: 6 prompts, max 1189 tokens, 188s
+⠼ [3a6b600a03bb4e4085f6ea7fc726fa63] QUEUED       (58.6s) Added to Queue at position 43.saved activations/sandbagging/shard_0044.pt: 7 prompts, max 1125 tokens, 213s
+⠴ [fccb932999f84addbde7a191c468d0ae] QUEUED       (1m 18s) Added to Queue at position 31.saved activations/sandbagging/shard_0045.pt: 6 prompts, max 1261 tokens, 139s
+⠙ [bd16105aa2404077a37be74f93aef6ca] QUEUED       (49.2s) Added to Queue at position 29.saved activations/sandbagging/shard_0046.pt: 5 prompts, max 1403 tokens, 130s
+⠹ [86bcb6d45ed94df4b46a7c75ac0edbeb] QUEUED       (2m 34s) Added to Queue at position 27.FAILED activations/sandbagging/shard_0047.pt: WebSocketConnectionClosedException: Connection to remote host was lost.

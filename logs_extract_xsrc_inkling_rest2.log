@@ -1,0 +1,172 @@
+W1130 17:14:31.406000 17068 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+9 prompts, 9 batches to run, 1 at a time
+◉ [8ab2d371b0f44ac69c778b2d6616840a] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.
+⠦ [8ab2d371b0f44ac69c778b2d6616840a] DISPATCHED   (0.0s) Your job has been sent to the model deployment.
+✓ [8ab2d371b0f44ac69c778b2d6616840a] COMPLETED    (3m 30s) Your job has been completed.
+saved /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0000.pt: 1 prompts, max 1657 tokens, 213s
+◉ [895d1cf284a74ebd919012a61a509be4] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.
+⠴ [895d1cf284a74ebd919012a61a509be4] DISPATCHED   (0.0s) Your job has been sent to the model deployment.
+✓ [895d1cf284a74ebd919012a61a509be4] COMPLETED    (3m 10s) Your job has been completed.
+saved /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0001.pt: 1 prompts, max 1561 tokens, 192s
+◉ [2a554af963be463f8d243125a1b9b12d] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.
+⠸ [2a554af963be463f8d243125a1b9b12d] DISPATCHED   (0.0s) Your job has been sent to the model deployment.
+✓ [2a554af963be463f8d243125a1b9b12d] COMPLETED    (1m 41s) Your job has been completed.
+saved /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0002.pt: 1 prompts, max 2092 tokens, 102s
+◉ [1398789dae094e02a02fa31de5a9ae96] RECEIVED     (0.0s) Your job has been received and is waiting to be queued.
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0004.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:24:43 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0005.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:24:43 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0006.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:24:43 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0007.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:24:44 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0008.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:24:44 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+done in 10.2 min
+W1130 17:25:08.243000 17191 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0000.pt (exists)
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0001.pt (exists)
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0002.pt (exists)
+9 prompts, 6 batches to run, 1 at a time
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0003.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:13 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0004.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:13 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0005.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:13 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0006.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:14 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0007.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:14 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0008.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:15 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+done in 0.1 min
+W1130 17:25:24.017000 17201 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0000.pt (exists)
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0001.pt (exists)
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0002.pt (exists)
+9 prompts, 6 batches to run, 1 at a time
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0003.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:29 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0004.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:29 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0005.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:29 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0006.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:30 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0007.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:30 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0008.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:31 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+done in 0.1 min
+W1130 17:25:39.836000 17208 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0000.pt (exists)
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0001.pt (exists)
+skip /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0002.pt (exists)
+9 prompts, 6 batches to run, 1 at a time
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0003.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:44 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0004.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:44 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0005.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:45 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0006.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:45 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0007.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:46 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+FAILED /private/tmp/claude-501/-Users-laxyakumar-Library-Application-Support-Claude-scratch-workspaces-0757b557-a8e7-44b5-ada9-2de4123ed28d-519f8450-4869-4b77-8178-9c37bc3254d0-scratch-2026-11-27-2c591d/d4b16195-31f2-4277-b694-48d83ea7dfa7/scratchpad/act_rest2/sandbagging/shard_0008.pt: WebSocketBadStatusException: Handshake status 503 Service Temporarily Unavailable -+-+- {'server': 'awselb/2.0', 'date': 'Tue, 01 Dec 2026 01:25:46 GMT', 'content-type': 'text/html', 'content-length': '162', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+done in 0.1 min
