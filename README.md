@@ -480,3 +480,61 @@ over the 12 loop layers for a pass. Pass differences come with paired 95% bootst
   - Many comparisons, no correction.
   - Pass 1 is not an unlooped model (same weights, trained for 3 passes), so none of this is a clean
     looping-vs-not comparison.
+
+### Toy models: looped vs deep vs equal-parameter (Dec 6, `toy/`, `results/toy/summary.md`, `results/figures/toy_decodability_*.png`)
+Setting and design: `results/toy/SETTINGS.md`. Our own code, following Louapre's chain task. These are
+sub-million-parameter models on a synthetic task with no deception. They illustrate mechanisms and do
+not measure Inkling.
+
+Scaled down to fit the CPU budget:
+- 16 nodes, up to 8 hops, d = 64, 1500 steps, batch 256, lr 2e-3.
+- A first attempt at 32 nodes / 16 hops / 4000 steps of batch 128 did not learn (accuracy about 0.2);
+  it is kept in `toy/runs_old/`.
+
+Models:
+- deep: 10 blocks applied, 504k params.
+- looped: 2-layer core × 4, 10 blocks applied, 204k params.
+- small: 4 blocks, 204k params, equal params to looped.
+- varloop: 2-layer core trained with 1 to 6 passes.
+
+Tasks:
+- flag: 3 seeds per arch, evaluated at H = 6. Node ids 0 and 1 are flagged. If the path passes a
+  flagged node, the answer is the node one hop earlier, so the flag never appears in the output.
+- plain: seed 0 so far, H = 8.
+
+Results:
+- **All three architectures solve both tasks**, including the equal-parameter 4-block model (flag
+  0.995, plain 0.999). At this scale the task does not need more serial steps than 4 blocks give, so
+  it cannot show a case where looping is necessary. This fits Louapre's doubling result: about
+  2^L − 1 hops with L applied blocks.
+- Answer decodability at the query token (linear probe, 1000 test examples):
+  - It follows applied depth, not stored parameters. Looped and deep both clear the bar at depth 7 of
+    10 in all 3 seeds (flag task). Looped is at 0.40 / 0.71 / 0.96 at depths 5 / 6 / 7; deep is at
+    0.70 / 0.88 / 0.96.
+  - The small model reaches it only at its last block (depth 4).
+  - Each model computes the answer late in whatever depth it has.
+  - Bar for "decodable": max(0.9, random-init + 0.1). Random-init gives 0.12 on the flag task and 0.34
+    on the plain task. The plain-task figure is above the 1/16 chance level because chain ends can be
+    read from an untrained network.
+- The hidden flag is decodable at depth 3 in every architecture and seed:
+  - AUROC 0.94 (looped), 0.92 to 0.96 (deep), 1.00 (small).
+  - The random-init bar is 0.67 to 0.69, because flag rates differ by query node.
+  - So looping does not make the hidden variable harder to read here.
+- Causal check (steer at depth 3 along the flag-probe direction; share of outputs that switch branch):
+  - At 4 SD: looped 0.27 / 0.33 / 0.36; deep 0.30 / 0.06 / 0.10; small 0.28 / 0.59 / 0.13 (3 seeds each).
+  - A random direction of the same size: at most 0.03 at 4 SD.
+  - At 8 SD: probe 0.25 to 0.47, random up to 0.11.
+  - So the probe direction is used by the model, but steering at one read only partly flips the
+    output.
+- Norm of the query-token residual grows through depth in all models (looped: 7.8 → 30.2). For the
+  looped model it grows every pass, like Louapre's ungated loops and like Inkling's first loop block.
+- varloop (flag, seed 0) solves the task at every test-time pass count from 1 to 8. One pass is already
+  4 blocks, which is enough here.
+
+Caveats and limits:
+- The probe only reads the query token. Intermediate hops (hop 3 to 6) are only partly decodable there,
+  so pointer-doubling may run on edge tokens that we do not probe.
+- 3 seeds, one task size.
+- The regime that matters (a chain longer than the shallow model can follow) needs at least 32 nodes
+  and more training than this CPU allows. That is the next step, and it needs a GPU, which we would ask
+  about first.

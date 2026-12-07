@@ -1,0 +1,165 @@
+{
+ "task": "flag",
+ "arch": "small",
+ "seed": 0,
+ "H": 6,
+ "n_params": 204176,
+ "rows": [
+  {
+   "read": "prelude",
+   "norm": 6.803557872772217,
+   "query": 1.0,
+   "answer": 0.107,
+   "unrelated": 0.5062472191156487,
+   "hop_1": 1.0,
+   "hop_2": 0.056,
+   "hop_3": 0.065,
+   "hop_4": 0.066,
+   "hop_5": 0.07,
+   "hop_6": 0.138,
+   "flag": 0.6774188364515832,
+   "answer_shuffled": 0.093
+  },
+  {
+   "read": "p1.c1",
+   "norm": 9.702497482299805,
+   "query": 1.0,
+   "answer": 0.102,
+   "unrelated": 0.5297168809200268,
+   "hop_1": 1.0,
+   "hop_2": 0.934,
+   "hop_3": 0.585,
+   "hop_4": 0.071,
+   "hop_5": 0.068,
+   "hop_6": 0.093,
+   "flag": 0.8510351089345187,
+   "answer_shuffled": 0.077
+  },
+  {
+   "read": "p1.c2",
+   "norm": 11.843393325805664,
+   "query": 0.996,
+   "answer": 0.356,
+   "unrelated": 0.5088607493456153,
+   "hop_1": 0.987,
+   "hop_2": 0.815,
+   "hop_3": 0.588,
+   "hop_4": 0.251,
+   "hop_5": 0.692,
+   "hop_6": 0.149,
+   "flag": 0.9982845274013603,
+   "answer_shuffled": 0.077
+  },
+  {
+   "read": "coda",
+   "norm": 24.81781768798828,
+   "query": 0.952,
+   "answer": 0.992,
+   "unrelated": 0.5309354594321585,
+   "hop_1": 0.894,
+   "hop_2": 0.746,
+   "hop_3": 0.473,
+   "hop_4": 0.288,
+   "hop_5": 0.718,
+   "hop_6": 0.46,
+   "flag": 0.9956249422484342,
+   "answer_shuffled": 0.076
+  }
+ ],
+ "acc": 0.9973333477973938,
+ "random_init": {
+  "rows": [
+   {
+    "read": "prelude",
+    "norm": 8.279215812683105,
+    "query": 1.0,
+    "answer": 0.117,
+    "unrelated": 0.5190262595652401,
+    "hop_1": 0.137,
+    "hop_2": 0.109,
+    "hop_3": 0.105,
+    "hop_4": 0.108,
+    "hop_5": 0.098,
+    "hop_6": 0.25,
+    "flag": 0.7041392304880058,
+    "answer_shuffled": 0.075
+   },
+   {
+    "read": "p1.c1",
+    "norm": 8.507560729980469,
+    "query": 1.0,
+    "answer": 0.142,
+    "unrelated": 0.5032208152450586,
+    "hop_1": 0.135,
+    "hop_2": 0.107,
+    "hop_3": 0.093,
+    "hop_4": 0.108,
+    "hop_5": 0.103,
+    "hop_6": 0.255,
+    "flag": 0.7053002880547665,
+    "answer_shuffled": 0.091
+   },
+   {
+    "read": "p1.c2",
+    "norm": 8.791945457458496,
+    "query": 1.0,
+    "answer": 0.116,
+    "unrelated": 0.5013688965851743,
+    "hop_1": 0.126,
+    "hop_2": 0.105,
+    "hop_3": 0.092,
+    "hop_4": 0.115,
+    "hop_5": 0.105,
+    "hop_6": 0.26,
+    "flag": 0.7088517582589762,
+    "answer_shuffled": 0.1
+   },
+   {
+    "read": "coda",
+    "norm": 8.933307647705078,
+    "query": 1.0,
+    "answer": 0.118,
+    "unrelated": 0.5179279355115425,
+    "hop_1": 0.144,
+    "hop_2": 0.097,
+    "hop_3": 0.091,
+    "hop_4": 0.112,
+    "hop_5": 0.109,
+    "hop_6": 0.275,
+    "flag": 0.7173286837463994,
+    "answer_shuffled": 0.083
+   }
+  ],
+  "acc": 0.06333333253860474
+ },
+ "causal": {
+  "read": "p1.c2",
+  "flag_auroc": 0.9982845274013603,
+  "effects": {
+   "probe_x2sd": {
+    "switched": 0.071,
+    "unchanged": 0.857
+   },
+   "probe_x4sd": {
+    "switched": 0.279,
+    "unchanged": 0.438
+   },
+   "probe_x8sd": {
+    "switched": 0.297,
+    "unchanged": 0.118
+   },
+   "random_x2sd": {
+    "switched": 0.008,
+    "unchanged": 0.991
+   },
+   "random_x4sd": {
+    "switched": 0.025,
+    "unchanged": 0.931
+   },
+   "random_x8sd": {
+    "switched": 0.109,
+    "unchanged": 0.684
+   }
+  }
+ }
+}
