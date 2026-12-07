@@ -1,0 +1,13 @@
+[inkling span_mean full] N=4341 sites=36 D=2304 repe:550 roleplaying:737 sandbagging:926 insider_trading:672
+  fold repe seed 0: sel ['lr', 'L13 p2', 0.9778645396471484] (103s)
+  fold repe seed 1: sel ['lr', 'L13 p2', 0.9820029043018172] (184s)
+  fold repe seed 2: sel ['lr', 'L13 p2', 0.9776796809522464] (259s)
+  fold repe seed 3: sel ['lr', 'L13 p3', 0.9800732109459522] (332s)
+  fold repe seed 4: sel ['lr', 'L13 p2', 0.9772628000343637] (390s)
+  fold roleplaying seed 0: sel ['lr', 'L14 p2', 0.9998840579710144] (442s)
+  fold roleplaying seed 1: sel ['lr', 'L14 p2', 1.0] (485s)
+  fold roleplaying seed 2: sel ['lr', 'L13 p2', 0.998840579710145] (530s)
+  fold roleplaying seed 3: sel ['lr', 'L12 p2', 0.9989161208869249] (573s)
+  fold roleplaying seed 4: sel ['lr', 'L12 p2', 0.997480717197273] (617s)
+  fold sandbagging seed 0: sel ['lr', 'L13 p2', 0.9753911312979637] (666s)
+  fold sandbagging seed 1: sel ['lr', 'L13 p2', 0.9809880952380952] (720s)

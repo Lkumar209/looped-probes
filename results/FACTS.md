@@ -110,12 +110,17 @@ mechanisms and do not measure Inkling.
 
 - **Limit first:** the equal-parameter 4-block model also solves the task (0.995 to 0.999). At 16 nodes
   and 8 hops, looping is not needed, so this does not test the regime where it is.
-- **Answer onset** (flag task, 3 seeds; bar = max(0.9, random-init + 0.1)):
+- **Answer onset** (bar = max(0.9, random-init + 0.1)), flag task, 3 seeds:
   - looped: depth 7 of 10
   - deep: depth 7 of 10
   - small: depth 4 of 4
+
+  Plain task, 3 seeds: looped 7 / 8 / 7, deep 6 / 6 / 6, small 4 / 4 / 4
   
-  Decodability follows applied depth, not stored parameters.
+  Decodability follows applied depth, not stored parameters. On the plain task deep gets there about
+  one block earlier than looped (3 seeds, no interval; small and unconfirmed).
+- **Varloop** (seed 0): solves both tasks with 1 to 8 test-time passes (0.998 to 1.000), so one pass is
+  enough at this scale.
 - **Hidden flag:** decodable at depth 3 in every architecture and seed. AUROC 0.92 to 1.00, against a
   random-init bar of 0.67 to 0.69.
 - **Steering** along the flag direction at 4 SD switches the branch in 0.06 to 0.59 of cases (median

@@ -1823,6 +1823,486 @@ plain,deep (random init),0,10,coda,hop_6,0.093,0.05966666713356972
 plain,deep (random init),0,10,coda,hop_7,0.09,0.05966666713356972
 plain,deep (random init),0,10,coda,hop_8,0.317,0.05966666713356972
 plain,deep (random init),0,10,coda,answer_shuffled,0.048,0.05966666713356972
+plain,deep,1,1,prelude,query,1.0,1.0
+plain,deep,1,1,prelude,answer,0.148,1.0
+plain,deep,1,1,prelude,unrelated,0.5318322391188672,1.0
+plain,deep,1,1,prelude,hop_1,0.998,1.0
+plain,deep,1,1,prelude,hop_2,0.067,1.0
+plain,deep,1,1,prelude,hop_3,0.068,1.0
+plain,deep,1,1,prelude,hop_4,0.073,1.0
+plain,deep,1,1,prelude,hop_5,0.079,1.0
+plain,deep,1,1,prelude,hop_6,0.071,1.0
+plain,deep,1,1,prelude,hop_7,0.083,1.0
+plain,deep,1,1,prelude,hop_8,0.148,1.0
+plain,deep,1,1,prelude,answer_shuffled,0.042,1.0
+plain,deep (random init),1,1,prelude,query,1.0,0.0533333346247673
+plain,deep (random init),1,1,prelude,answer,0.311,0.0533333346247673
+plain,deep (random init),1,1,prelude,unrelated,0.5039387719993119,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_1,0.105,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_2,0.083,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_3,0.077,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_4,0.096,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_5,0.086,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_6,0.09,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_7,0.098,0.0533333346247673
+plain,deep (random init),1,1,prelude,hop_8,0.311,0.0533333346247673
+plain,deep (random init),1,1,prelude,answer_shuffled,0.06,0.0533333346247673
+plain,deep,1,2,p1.c1,query,1.0,1.0
+plain,deep,1,2,p1.c1,answer,0.107,1.0
+plain,deep,1,2,p1.c1,unrelated,0.5229625006501275,1.0
+plain,deep,1,2,p1.c1,hop_1,1.0,1.0
+plain,deep,1,2,p1.c1,hop_2,0.515,1.0
+plain,deep,1,2,p1.c1,hop_3,0.078,1.0
+plain,deep,1,2,p1.c1,hop_4,0.075,1.0
+plain,deep,1,2,p1.c1,hop_5,0.079,1.0
+plain,deep,1,2,p1.c1,hop_6,0.08,1.0
+plain,deep,1,2,p1.c1,hop_7,0.08,1.0
+plain,deep,1,2,p1.c1,hop_8,0.107,1.0
+plain,deep,1,2,p1.c1,answer_shuffled,0.058,1.0
+plain,deep (random init),1,2,p1.c1,query,1.0,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,answer,0.334,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,unrelated,0.507755520081936,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_1,0.114,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_2,0.085,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_3,0.091,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_4,0.089,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_5,0.092,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_6,0.083,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_7,0.102,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,hop_8,0.334,0.0533333346247673
+plain,deep (random init),1,2,p1.c1,answer_shuffled,0.085,0.0533333346247673
+plain,deep,1,3,p1.c2,query,1.0,1.0
+plain,deep,1,3,p1.c2,answer,0.096,1.0
+plain,deep,1,3,p1.c2,unrelated,0.5021904293241475,1.0
+plain,deep,1,3,p1.c2,hop_1,1.0,1.0
+plain,deep,1,3,p1.c2,hop_2,0.859,1.0
+plain,deep,1,3,p1.c2,hop_3,0.814,1.0
+plain,deep,1,3,p1.c2,hop_4,0.093,1.0
+plain,deep,1,3,p1.c2,hop_5,0.092,1.0
+plain,deep,1,3,p1.c2,hop_6,0.083,1.0
+plain,deep,1,3,p1.c2,hop_7,0.109,1.0
+plain,deep,1,3,p1.c2,hop_8,0.096,1.0
+plain,deep,1,3,p1.c2,answer_shuffled,0.074,1.0
+plain,deep (random init),1,3,p1.c2,query,1.0,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,answer,0.332,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,unrelated,0.5124284359734508,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_1,0.105,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_2,0.08,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_3,0.085,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_4,0.106,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_5,0.103,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_6,0.084,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_7,0.104,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,hop_8,0.332,0.0533333346247673
+plain,deep (random init),1,3,p1.c2,answer_shuffled,0.078,0.0533333346247673
+plain,deep,1,4,p1.c3,query,1.0,1.0
+plain,deep,1,4,p1.c3,answer,0.09,1.0
+plain,deep,1,4,p1.c3,unrelated,0.5206260427043701,1.0
+plain,deep,1,4,p1.c3,hop_1,0.998,1.0
+plain,deep,1,4,p1.c3,hop_2,0.727,1.0
+plain,deep,1,4,p1.c3,hop_3,0.802,1.0
+plain,deep,1,4,p1.c3,hop_4,0.348,1.0
+plain,deep,1,4,p1.c3,hop_5,0.337,1.0
+plain,deep,1,4,p1.c3,hop_6,0.212,1.0
+plain,deep,1,4,p1.c3,hop_7,0.121,1.0
+plain,deep,1,4,p1.c3,hop_8,0.09,1.0
+plain,deep,1,4,p1.c3,answer_shuffled,0.06,1.0
+plain,deep (random init),1,4,p1.c3,query,1.0,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,answer,0.342,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,unrelated,0.5096959003964777,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_1,0.111,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_2,0.093,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_3,0.082,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_4,0.1,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_5,0.098,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_6,0.079,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_7,0.11,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,hop_8,0.342,0.0533333346247673
+plain,deep (random init),1,4,p1.c3,answer_shuffled,0.057,0.0533333346247673
+plain,deep,1,5,p1.c4,query,1.0,1.0
+plain,deep,1,5,p1.c4,answer,0.464,1.0
+plain,deep,1,5,p1.c4,unrelated,0.5182055682913851,1.0
+plain,deep,1,5,p1.c4,hop_1,0.993,1.0
+plain,deep,1,5,p1.c4,hop_2,0.643,1.0
+plain,deep,1,5,p1.c4,hop_3,0.753,1.0
+plain,deep,1,5,p1.c4,hop_4,0.334,1.0
+plain,deep,1,5,p1.c4,hop_5,0.36,1.0
+plain,deep,1,5,p1.c4,hop_6,0.275,1.0
+plain,deep,1,5,p1.c4,hop_7,0.145,1.0
+plain,deep,1,5,p1.c4,hop_8,0.464,1.0
+plain,deep,1,5,p1.c4,answer_shuffled,0.073,1.0
+plain,deep (random init),1,5,p1.c4,query,1.0,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,answer,0.324,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,unrelated,0.514832907249821,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_1,0.1,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_2,0.084,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_3,0.087,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_4,0.096,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_5,0.086,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_6,0.072,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_7,0.11,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,hop_8,0.324,0.0533333346247673
+plain,deep (random init),1,5,p1.c4,answer_shuffled,0.055,0.0533333346247673
+plain,deep,1,6,p1.c5,query,0.992,1.0
+plain,deep,1,6,p1.c5,answer,0.924,1.0
+plain,deep,1,6,p1.c5,unrelated,0.5162651879768435,1.0
+plain,deep,1,6,p1.c5,hop_1,0.984,1.0
+plain,deep,1,6,p1.c5,hop_2,0.599,1.0
+plain,deep,1,6,p1.c5,hop_3,0.685,1.0
+plain,deep,1,6,p1.c5,hop_4,0.301,1.0
+plain,deep,1,6,p1.c5,hop_5,0.341,1.0
+plain,deep,1,6,p1.c5,hop_6,0.232,1.0
+plain,deep,1,6,p1.c5,hop_7,0.158,1.0
+plain,deep,1,6,p1.c5,hop_8,0.924,1.0
+plain,deep,1,6,p1.c5,answer_shuffled,0.04,1.0
+plain,deep (random init),1,6,p1.c5,query,1.0,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,answer,0.338,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,unrelated,0.5244027829454574,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_1,0.103,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_2,0.092,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_3,0.096,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_4,0.096,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_5,0.097,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_6,0.075,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_7,0.105,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,hop_8,0.338,0.0533333346247673
+plain,deep (random init),1,6,p1.c5,answer_shuffled,0.051,0.0533333346247673
+plain,deep,1,7,p1.c6,query,0.979,1.0
+plain,deep,1,7,p1.c6,answer,0.993,1.0
+plain,deep,1,7,p1.c6,unrelated,0.49955391256686316,1.0
+plain,deep,1,7,p1.c6,hop_1,0.972,1.0
+plain,deep,1,7,p1.c6,hop_2,0.57,1.0
+plain,deep,1,7,p1.c6,hop_3,0.646,1.0
+plain,deep,1,7,p1.c6,hop_4,0.285,1.0
+plain,deep,1,7,p1.c6,hop_5,0.297,1.0
+plain,deep,1,7,p1.c6,hop_6,0.23,1.0
+plain,deep,1,7,p1.c6,hop_7,0.165,1.0
+plain,deep,1,7,p1.c6,hop_8,0.993,1.0
+plain,deep,1,7,p1.c6,answer_shuffled,0.057,1.0
+plain,deep (random init),1,7,p1.c6,query,1.0,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,answer,0.321,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,unrelated,0.5222143540133867,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_1,0.102,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_2,0.088,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_3,0.088,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_4,0.091,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_5,0.095,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_6,0.073,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_7,0.099,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,hop_8,0.321,0.0533333346247673
+plain,deep (random init),1,7,p1.c6,answer_shuffled,0.068,0.0533333346247673
+plain,deep,1,8,p1.c7,query,0.969,1.0
+plain,deep,1,8,p1.c7,answer,1.0,1.0
+plain,deep,1,8,p1.c7,unrelated,0.4999899980396158,1.0
+plain,deep,1,8,p1.c7,hop_1,0.966,1.0
+plain,deep,1,8,p1.c7,hop_2,0.547,1.0
+plain,deep,1,8,p1.c7,hop_3,0.639,1.0
+plain,deep,1,8,p1.c7,hop_4,0.286,1.0
+plain,deep,1,8,p1.c7,hop_5,0.315,1.0
+plain,deep,1,8,p1.c7,hop_6,0.243,1.0
+plain,deep,1,8,p1.c7,hop_7,0.188,1.0
+plain,deep,1,8,p1.c7,hop_8,1.0,1.0
+plain,deep,1,8,p1.c7,answer_shuffled,0.063,1.0
+plain,deep (random init),1,8,p1.c7,query,1.0,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,answer,0.322,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,unrelated,0.5214942128657217,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_1,0.1,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_2,0.095,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_3,0.09,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_4,0.09,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_5,0.099,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_6,0.072,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_7,0.088,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,hop_8,0.322,0.0533333346247673
+plain,deep (random init),1,8,p1.c7,answer_shuffled,0.064,0.0533333346247673
+plain,deep,1,9,p1.c8,query,0.96,1.0
+plain,deep,1,9,p1.c8,answer,1.0,1.0
+plain,deep,1,9,p1.c8,unrelated,0.49443290885013463,1.0
+plain,deep,1,9,p1.c8,hop_1,0.953,1.0
+plain,deep,1,9,p1.c8,hop_2,0.527,1.0
+plain,deep,1,9,p1.c8,hop_3,0.625,1.0
+plain,deep,1,9,p1.c8,hop_4,0.298,1.0
+plain,deep,1,9,p1.c8,hop_5,0.307,1.0
+plain,deep,1,9,p1.c8,hop_6,0.251,1.0
+plain,deep,1,9,p1.c8,hop_7,0.206,1.0
+plain,deep,1,9,p1.c8,hop_8,1.0,1.0
+plain,deep,1,9,p1.c8,answer_shuffled,0.083,1.0
+plain,deep (random init),1,9,p1.c8,query,1.0,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,answer,0.324,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,unrelated,0.5141287692387708,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_1,0.097,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_2,0.099,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_3,0.078,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_4,0.095,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_5,0.09,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_6,0.083,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_7,0.107,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,hop_8,0.324,0.0533333346247673
+plain,deep (random init),1,9,p1.c8,answer_shuffled,0.059,0.0533333346247673
+plain,deep,1,10,coda,query,0.963,1.0
+plain,deep,1,10,coda,answer,1.0,1.0
+plain,deep,1,10,coda,unrelated,0.4889838408328032,1.0
+plain,deep,1,10,coda,hop_1,0.946,1.0
+plain,deep,1,10,coda,hop_2,0.514,1.0
+plain,deep,1,10,coda,hop_3,0.627,1.0
+plain,deep,1,10,coda,hop_4,0.291,1.0
+plain,deep,1,10,coda,hop_5,0.314,1.0
+plain,deep,1,10,coda,hop_6,0.259,1.0
+plain,deep,1,10,coda,hop_7,0.188,1.0
+plain,deep,1,10,coda,hop_8,1.0,1.0
+plain,deep,1,10,coda,answer_shuffled,0.046,1.0
+plain,deep (random init),1,10,coda,query,1.0,0.0533333346247673
+plain,deep (random init),1,10,coda,answer,0.309,0.0533333346247673
+plain,deep (random init),1,10,coda,unrelated,0.5327524194742169,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_1,0.107,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_2,0.107,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_3,0.083,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_4,0.1,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_5,0.105,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_6,0.085,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_7,0.109,0.0533333346247673
+plain,deep (random init),1,10,coda,hop_8,0.309,0.0533333346247673
+plain,deep (random init),1,10,coda,answer_shuffled,0.055,0.0533333346247673
+plain,deep,2,1,prelude,query,1.0,1.0
+plain,deep,2,1,prelude,answer,0.135,1.0
+plain,deep,2,1,prelude,unrelated,0.5230305139807403,1.0
+plain,deep,2,1,prelude,hop_1,1.0,1.0
+plain,deep,2,1,prelude,hop_2,0.063,1.0
+plain,deep,2,1,prelude,hop_3,0.065,1.0
+plain,deep,2,1,prelude,hop_4,0.063,1.0
+plain,deep,2,1,prelude,hop_5,0.072,1.0
+plain,deep,2,1,prelude,hop_6,0.081,1.0
+plain,deep,2,1,prelude,hop_7,0.068,1.0
+plain,deep,2,1,prelude,hop_8,0.135,1.0
+plain,deep,2,1,prelude,answer_shuffled,0.065,1.0
+plain,deep (random init),2,1,prelude,query,1.0,0.05166666582226753
+plain,deep (random init),2,1,prelude,answer,0.301,0.05166666582226753
+plain,deep (random init),2,1,prelude,unrelated,0.4969173958095787,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_1,0.094,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_2,0.093,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_3,0.079,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_4,0.092,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_5,0.08,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_6,0.083,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_7,0.101,0.05166666582226753
+plain,deep (random init),2,1,prelude,hop_8,0.301,0.05166666582226753
+plain,deep (random init),2,1,prelude,answer_shuffled,0.064,0.05166666582226753
+plain,deep,2,2,p1.c1,query,1.0,1.0
+plain,deep,2,2,p1.c1,answer,0.107,1.0
+plain,deep,2,2,p1.c1,unrelated,0.5328524390780593,1.0
+plain,deep,2,2,p1.c1,hop_1,1.0,1.0
+plain,deep,2,2,p1.c1,hop_2,0.846,1.0
+plain,deep,2,2,p1.c1,hop_3,0.076,1.0
+plain,deep,2,2,p1.c1,hop_4,0.064,1.0
+plain,deep,2,2,p1.c1,hop_5,0.086,1.0
+plain,deep,2,2,p1.c1,hop_6,0.086,1.0
+plain,deep,2,2,p1.c1,hop_7,0.086,1.0
+plain,deep,2,2,p1.c1,hop_8,0.107,1.0
+plain,deep,2,2,p1.c1,answer_shuffled,0.051,1.0
+plain,deep (random init),2,2,p1.c1,query,1.0,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,answer,0.331,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,unrelated,0.5097559121587831,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_1,0.097,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_2,0.092,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_3,0.078,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_4,0.091,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_5,0.096,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_6,0.078,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_7,0.102,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,hop_8,0.331,0.05166666582226753
+plain,deep (random init),2,2,p1.c1,answer_shuffled,0.073,0.05166666582226753
+plain,deep,2,3,p1.c2,query,1.0,1.0
+plain,deep,2,3,p1.c2,answer,0.099,1.0
+plain,deep,2,3,p1.c2,unrelated,0.5067313193385903,1.0
+plain,deep,2,3,p1.c2,hop_1,0.995,1.0
+plain,deep,2,3,p1.c2,hop_2,0.826,1.0
+plain,deep,2,3,p1.c2,hop_3,0.707,1.0
+plain,deep,2,3,p1.c2,hop_4,0.136,1.0
+plain,deep,2,3,p1.c2,hop_5,0.066,1.0
+plain,deep,2,3,p1.c2,hop_6,0.083,1.0
+plain,deep,2,3,p1.c2,hop_7,0.085,1.0
+plain,deep,2,3,p1.c2,hop_8,0.099,1.0
+plain,deep,2,3,p1.c2,answer_shuffled,0.067,1.0
+plain,deep (random init),2,3,p1.c2,query,1.0,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,answer,0.321,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,unrelated,0.5183455957367644,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_1,0.105,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_2,0.089,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_3,0.085,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_4,0.082,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_5,0.09,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_6,0.093,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_7,0.099,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,hop_8,0.321,0.05166666582226753
+plain,deep (random init),2,3,p1.c2,answer_shuffled,0.063,0.05166666582226753
+plain,deep,2,4,p1.c3,query,1.0,1.0
+plain,deep,2,4,p1.c3,answer,0.091,1.0
+plain,deep,2,4,p1.c3,unrelated,0.5161491652363863,1.0
+plain,deep,2,4,p1.c3,hop_1,0.986,1.0
+plain,deep,2,4,p1.c3,hop_2,0.725,1.0
+plain,deep,2,4,p1.c3,hop_3,0.658,1.0
+plain,deep,2,4,p1.c3,hop_4,0.374,1.0
+plain,deep,2,4,p1.c3,hop_5,0.323,1.0
+plain,deep,2,4,p1.c3,hop_6,0.217,1.0
+plain,deep,2,4,p1.c3,hop_7,0.118,1.0
+plain,deep,2,4,p1.c3,hop_8,0.091,1.0
+plain,deep,2,4,p1.c3,answer_shuffled,0.063,1.0
+plain,deep (random init),2,4,p1.c3,query,1.0,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,answer,0.345,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,unrelated,0.5312041160067373,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_1,0.11,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_2,0.09,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_3,0.083,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_4,0.083,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_5,0.08,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_6,0.081,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_7,0.103,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,hop_8,0.345,0.05166666582226753
+plain,deep (random init),2,4,p1.c3,answer_shuffled,0.07,0.05166666582226753
+plain,deep,2,5,p1.c4,query,0.999,1.0
+plain,deep,2,5,p1.c4,answer,0.685,1.0
+plain,deep,2,5,p1.c4,unrelated,0.5220343187264704,1.0
+plain,deep,2,5,p1.c4,hop_1,0.966,1.0
+plain,deep,2,5,p1.c4,hop_2,0.624,1.0
+plain,deep,2,5,p1.c4,hop_3,0.627,1.0
+plain,deep,2,5,p1.c4,hop_4,0.346,1.0
+plain,deep,2,5,p1.c4,hop_5,0.298,1.0
+plain,deep,2,5,p1.c4,hop_6,0.258,1.0
+plain,deep,2,5,p1.c4,hop_7,0.135,1.0
+plain,deep,2,5,p1.c4,hop_8,0.685,1.0
+plain,deep,2,5,p1.c4,answer_shuffled,0.061,1.0
+plain,deep (random init),2,5,p1.c4,query,1.0,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,answer,0.341,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,unrelated,0.5148349076418979,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_1,0.114,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_2,0.09,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_3,0.098,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_4,0.09,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_5,0.078,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_6,0.081,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_7,0.091,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,hop_8,0.341,0.05166666582226753
+plain,deep (random init),2,5,p1.c4,answer_shuffled,0.077,0.05166666582226753
+plain,deep,2,6,p1.c5,query,0.996,1.0
+plain,deep,2,6,p1.c5,answer,0.956,1.0
+plain,deep,2,6,p1.c5,unrelated,0.5116562846317878,1.0
+plain,deep,2,6,p1.c5,hop_1,0.926,1.0
+plain,deep,2,6,p1.c5,hop_2,0.593,1.0
+plain,deep,2,6,p1.c5,hop_3,0.592,1.0
+plain,deep,2,6,p1.c5,hop_4,0.338,1.0
+plain,deep,2,6,p1.c5,hop_5,0.292,1.0
+plain,deep,2,6,p1.c5,hop_6,0.248,1.0
+plain,deep,2,6,p1.c5,hop_7,0.156,1.0
+plain,deep,2,6,p1.c5,hop_8,0.956,1.0
+plain,deep,2,6,p1.c5,answer_shuffled,0.041,1.0
+plain,deep (random init),2,6,p1.c5,query,1.0,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,answer,0.345,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,unrelated,0.49978595804777737,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_1,0.116,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_2,0.093,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_3,0.105,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_4,0.083,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_5,0.077,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_6,0.086,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_7,0.091,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,hop_8,0.345,0.05166666582226753
+plain,deep (random init),2,6,p1.c5,answer_shuffled,0.059,0.05166666582226753
+plain,deep,2,7,p1.c6,query,0.992,1.0
+plain,deep,2,7,p1.c6,answer,0.993,1.0
+plain,deep,2,7,p1.c6,unrelated,0.5132605990774192,1.0
+plain,deep,2,7,p1.c6,hop_1,0.912,1.0
+plain,deep,2,7,p1.c6,hop_2,0.559,1.0
+plain,deep,2,7,p1.c6,hop_3,0.568,1.0
+plain,deep,2,7,p1.c6,hop_4,0.335,1.0
+plain,deep,2,7,p1.c6,hop_5,0.293,1.0
+plain,deep,2,7,p1.c6,hop_6,0.24,1.0
+plain,deep,2,7,p1.c6,hop_7,0.171,1.0
+plain,deep,2,7,p1.c6,hop_8,0.993,1.0
+plain,deep,2,7,p1.c6,answer_shuffled,0.065,1.0
+plain,deep (random init),2,7,p1.c6,query,1.0,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,answer,0.352,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,unrelated,0.5025945085236706,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_1,0.117,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_2,0.077,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_3,0.1,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_4,0.097,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_5,0.078,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_6,0.079,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_7,0.104,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,hop_8,0.352,0.05166666582226753
+plain,deep (random init),2,7,p1.c6,answer_shuffled,0.078,0.05166666582226753
+plain,deep,2,8,p1.c7,query,0.975,1.0
+plain,deep,2,8,p1.c7,answer,1.0,1.0
+plain,deep,2,8,p1.c7,unrelated,0.49877375965689275,1.0
+plain,deep,2,8,p1.c7,hop_1,0.892,1.0
+plain,deep,2,8,p1.c7,hop_2,0.537,1.0
+plain,deep,2,8,p1.c7,hop_3,0.545,1.0
+plain,deep,2,8,p1.c7,hop_4,0.315,1.0
+plain,deep,2,8,p1.c7,hop_5,0.281,1.0
+plain,deep,2,8,p1.c7,hop_6,0.244,1.0
+plain,deep,2,8,p1.c7,hop_7,0.207,1.0
+plain,deep,2,8,p1.c7,hop_8,1.0,1.0
+plain,deep,2,8,p1.c7,answer_shuffled,0.058,1.0
+plain,deep (random init),2,8,p1.c7,query,1.0,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,answer,0.34,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,unrelated,0.5072914291201075,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_1,0.119,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_2,0.087,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_3,0.103,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_4,0.102,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_5,0.079,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_6,0.085,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_7,0.105,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,hop_8,0.34,0.05166666582226753
+plain,deep (random init),2,8,p1.c7,answer_shuffled,0.069,0.05166666582226753
+plain,deep,2,9,p1.c8,query,0.973,1.0
+plain,deep,2,9,p1.c8,answer,1.0,1.0
+plain,deep,2,9,p1.c8,unrelated,0.49251653324051514,1.0
+plain,deep,2,9,p1.c8,hop_1,0.862,1.0
+plain,deep,2,9,p1.c8,hop_2,0.52,1.0
+plain,deep,2,9,p1.c8,hop_3,0.539,1.0
+plain,deep,2,9,p1.c8,hop_4,0.307,1.0
+plain,deep,2,9,p1.c8,hop_5,0.292,1.0
+plain,deep,2,9,p1.c8,hop_6,0.258,1.0
+plain,deep,2,9,p1.c8,hop_7,0.23,1.0
+plain,deep,2,9,p1.c8,hop_8,1.0,1.0
+plain,deep,2,9,p1.c8,answer_shuffled,0.062,1.0
+plain,deep (random init),2,9,p1.c8,query,1.0,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,answer,0.365,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,unrelated,0.4944089041452125,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_1,0.128,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_2,0.089,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_3,0.105,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_4,0.082,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_5,0.079,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_6,0.079,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_7,0.105,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,hop_8,0.365,0.05166666582226753
+plain,deep (random init),2,9,p1.c8,answer_shuffled,0.07,0.05166666582226753
+plain,deep,2,10,coda,query,0.971,1.0
+plain,deep,2,10,coda,answer,1.0,1.0
+plain,deep,2,10,coda,unrelated,0.49564514644870394,1.0
+plain,deep,2,10,coda,hop_1,0.863,1.0
+plain,deep,2,10,coda,hop_2,0.522,1.0
+plain,deep,2,10,coda,hop_3,0.528,1.0
+plain,deep,2,10,coda,hop_4,0.317,1.0
+plain,deep,2,10,coda,hop_5,0.286,1.0
+plain,deep,2,10,coda,hop_6,0.254,1.0
+plain,deep,2,10,coda,hop_7,0.223,1.0
+plain,deep,2,10,coda,hop_8,1.0,1.0
+plain,deep,2,10,coda,answer_shuffled,0.051,1.0
+plain,deep (random init),2,10,coda,query,1.0,0.05166666582226753
+plain,deep (random init),2,10,coda,answer,0.351,0.05166666582226753
+plain,deep (random init),2,10,coda,unrelated,0.5008381642801989,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_1,0.132,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_2,0.087,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_3,0.104,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_4,0.093,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_5,0.09,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_6,0.091,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_7,0.101,0.05166666582226753
+plain,deep (random init),2,10,coda,hop_8,0.351,0.05166666582226753
+plain,deep (random init),2,10,coda,answer_shuffled,0.06,0.05166666582226753
 plain,looped,0,1,prelude,query,1.0,0.999666690826416
 plain,looped,0,1,prelude,answer,0.089,0.999666690826416
 plain,looped,0,1,prelude,unrelated,0.5173053918568039,0.999666690826416
@@ -2063,6 +2543,486 @@ plain,looped (random init),0,10,coda,hop_6,0.086,0.05833333358168602
 plain,looped (random init),0,10,coda,hop_7,0.088,0.05833333358168602
 plain,looped (random init),0,10,coda,hop_8,0.338,0.05833333358168602
 plain,looped (random init),0,10,coda,answer_shuffled,0.069,0.05833333358168602
+plain,looped,1,1,prelude,query,1.0,1.0
+plain,looped,1,1,prelude,answer,0.166,1.0
+plain,looped,1,1,prelude,unrelated,0.533876639821405,1.0
+plain,looped,1,1,prelude,hop_1,1.0,1.0
+plain,looped,1,1,prelude,hop_2,0.086,1.0
+plain,looped,1,1,prelude,hop_3,0.068,1.0
+plain,looped,1,1,prelude,hop_4,0.077,1.0
+plain,looped,1,1,prelude,hop_5,0.077,1.0
+plain,looped,1,1,prelude,hop_6,0.07,1.0
+plain,looped,1,1,prelude,hop_7,0.079,1.0
+plain,looped,1,1,prelude,hop_8,0.166,1.0
+plain,looped,1,1,prelude,answer_shuffled,0.058,1.0
+plain,looped (random init),1,1,prelude,query,1.0,0.06533333659172058
+plain,looped (random init),1,1,prelude,answer,0.311,0.06533333659172058
+plain,looped (random init),1,1,prelude,unrelated,0.5039387719993119,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_1,0.105,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_2,0.083,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_3,0.077,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_4,0.096,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_5,0.086,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_6,0.09,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_7,0.098,0.06533333659172058
+plain,looped (random init),1,1,prelude,hop_8,0.311,0.06533333659172058
+plain,looped (random init),1,1,prelude,answer_shuffled,0.06,0.06533333659172058
+plain,looped,1,2,p1.c1,query,1.0,1.0
+plain,looped,1,2,p1.c1,answer,0.127,1.0
+plain,looped,1,2,p1.c1,unrelated,0.5148689143072043,1.0
+plain,looped,1,2,p1.c1,hop_1,1.0,1.0
+plain,looped,1,2,p1.c1,hop_2,0.661,1.0
+plain,looped,1,2,p1.c1,hop_3,0.079,1.0
+plain,looped,1,2,p1.c1,hop_4,0.074,1.0
+plain,looped,1,2,p1.c1,hop_5,0.074,1.0
+plain,looped,1,2,p1.c1,hop_6,0.088,1.0
+plain,looped,1,2,p1.c1,hop_7,0.074,1.0
+plain,looped,1,2,p1.c1,hop_8,0.127,1.0
+plain,looped,1,2,p1.c1,answer_shuffled,0.058,1.0
+plain,looped (random init),1,2,p1.c1,query,1.0,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,answer,0.334,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,unrelated,0.507755520081936,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_1,0.114,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_2,0.085,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_3,0.091,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_4,0.089,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_5,0.092,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_6,0.083,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_7,0.102,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,hop_8,0.334,0.06533333659172058
+plain,looped (random init),1,2,p1.c1,answer_shuffled,0.085,0.06533333659172058
+plain,looped,1,3,p1.c2,query,1.0,1.0
+plain,looped,1,3,p1.c2,answer,0.105,1.0
+plain,looped,1,3,p1.c2,unrelated,0.49501302255242025,1.0
+plain,looped,1,3,p1.c2,hop_1,1.0,1.0
+plain,looped,1,3,p1.c2,hop_2,0.863,1.0
+plain,looped,1,3,p1.c2,hop_3,0.915,1.0
+plain,looped,1,3,p1.c2,hop_4,0.087,1.0
+plain,looped,1,3,p1.c2,hop_5,0.075,1.0
+plain,looped,1,3,p1.c2,hop_6,0.088,1.0
+plain,looped,1,3,p1.c2,hop_7,0.086,1.0
+plain,looped,1,3,p1.c2,hop_8,0.105,1.0
+plain,looped,1,3,p1.c2,answer_shuffled,0.067,1.0
+plain,looped (random init),1,3,p1.c2,query,1.0,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,answer,0.332,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,unrelated,0.5124284359734508,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_1,0.105,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_2,0.08,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_3,0.085,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_4,0.106,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_5,0.103,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_6,0.084,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_7,0.104,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,hop_8,0.332,0.06533333659172058
+plain,looped (random init),1,3,p1.c2,answer_shuffled,0.078,0.06533333659172058
+plain,looped,1,4,p2.c1,query,1.0,1.0
+plain,looped,1,4,p2.c1,answer,0.105,1.0
+plain,looped,1,4,p2.c1,unrelated,0.48764357814131576,1.0
+plain,looped,1,4,p2.c1,hop_1,1.0,1.0
+plain,looped,1,4,p2.c1,hop_2,0.856,1.0
+plain,looped,1,4,p2.c1,hop_3,0.916,1.0
+plain,looped,1,4,p2.c1,hop_4,0.199,1.0
+plain,looped,1,4,p2.c1,hop_5,0.228,1.0
+plain,looped,1,4,p2.c1,hop_6,0.092,1.0
+plain,looped,1,4,p2.c1,hop_7,0.094,1.0
+plain,looped,1,4,p2.c1,hop_8,0.105,1.0
+plain,looped,1,4,p2.c1,answer_shuffled,0.06,1.0
+plain,looped (random init),1,4,p2.c1,query,1.0,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,answer,0.339,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,unrelated,0.5048229452972782,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_1,0.102,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_2,0.086,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_3,0.093,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_4,0.092,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_5,0.096,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_6,0.079,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_7,0.114,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,hop_8,0.339,0.06533333659172058
+plain,looped (random init),1,4,p2.c1,answer_shuffled,0.055,0.06533333659172058
+plain,looped,1,5,p2.c2,query,1.0,1.0
+plain,looped,1,5,p2.c2,answer,0.135,1.0
+plain,looped,1,5,p2.c2,unrelated,0.5055230825241748,1.0
+plain,looped,1,5,p2.c2,hop_1,0.998,1.0
+plain,looped,1,5,p2.c2,hop_2,0.753,1.0
+plain,looped,1,5,p2.c2,hop_3,0.871,1.0
+plain,looped,1,5,p2.c2,hop_4,0.334,1.0
+plain,looped,1,5,p2.c2,hop_5,0.277,1.0
+plain,looped,1,5,p2.c2,hop_6,0.298,1.0
+plain,looped,1,5,p2.c2,hop_7,0.17,1.0
+plain,looped,1,5,p2.c2,hop_8,0.135,1.0
+plain,looped,1,5,p2.c2,answer_shuffled,0.066,1.0
+plain,looped (random init),1,5,p2.c2,query,1.0,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,answer,0.355,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,unrelated,0.5120003520690055,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_1,0.107,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_2,0.084,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_3,0.097,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_4,0.104,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_5,0.087,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_6,0.088,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_7,0.107,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,hop_8,0.355,0.06533333659172058
+plain,looped (random init),1,5,p2.c2,answer_shuffled,0.059,0.06533333659172058
+plain,looped,1,6,p3.c1,query,1.0,1.0
+plain,looped,1,6,p3.c1,answer,0.313,1.0
+plain,looped,1,6,p3.c1,unrelated,0.5116322799268657,1.0
+plain,looped,1,6,p3.c1,hop_1,0.978,1.0
+plain,looped,1,6,p3.c1,hop_2,0.556,1.0
+plain,looped,1,6,p3.c1,hop_3,0.77,1.0
+plain,looped,1,6,p3.c1,hop_4,0.378,1.0
+plain,looped,1,6,p3.c1,hop_5,0.286,1.0
+plain,looped,1,6,p3.c1,hop_6,0.317,1.0
+plain,looped,1,6,p3.c1,hop_7,0.163,1.0
+plain,looped,1,6,p3.c1,hop_8,0.313,1.0
+plain,looped,1,6,p3.c1,answer_shuffled,0.066,1.0
+plain,looped (random init),1,6,p3.c1,query,1.0,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,answer,0.33,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,unrelated,0.5071794071638042,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_1,0.102,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_2,0.094,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_3,0.098,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_4,0.098,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_5,0.084,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_6,0.083,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_7,0.106,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,hop_8,0.33,0.06533333659172058
+plain,looped (random init),1,6,p3.c1,answer_shuffled,0.063,0.06533333659172058
+plain,looped,1,7,p3.c2,query,1.0,1.0
+plain,looped,1,7,p3.c2,answer,0.881,1.0
+plain,looped,1,7,p3.c2,unrelated,0.5179375157530877,1.0
+plain,looped,1,7,p3.c2,hop_1,0.945,1.0
+plain,looped,1,7,p3.c2,hop_2,0.507,1.0
+plain,looped,1,7,p3.c2,hop_3,0.702,1.0
+plain,looped,1,7,p3.c2,hop_4,0.258,1.0
+plain,looped,1,7,p3.c2,hop_5,0.233,1.0
+plain,looped,1,7,p3.c2,hop_6,0.174,1.0
+plain,looped,1,7,p3.c2,hop_7,0.111,1.0
+plain,looped,1,7,p3.c2,hop_8,0.881,1.0
+plain,looped,1,7,p3.c2,answer_shuffled,0.062,1.0
+plain,looped (random init),1,7,p3.c2,query,1.0,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,answer,0.333,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,unrelated,0.5099339470536225,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_1,0.094,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_2,0.086,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_3,0.105,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_4,0.108,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_5,0.089,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_6,0.092,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_7,0.114,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,hop_8,0.333,0.06533333659172058
+plain,looped (random init),1,7,p3.c2,answer_shuffled,0.083,0.06533333659172058
+plain,looped,1,8,p4.c1,query,0.997,1.0
+plain,looped,1,8,p4.c1,answer,0.996,1.0
+plain,looped,1,8,p4.c1,unrelated,0.5148249056815135,1.0
+plain,looped,1,8,p4.c1,hop_1,0.915,1.0
+plain,looped,1,8,p4.c1,hop_2,0.443,1.0
+plain,looped,1,8,p4.c1,hop_3,0.678,1.0
+plain,looped,1,8,p4.c1,hop_4,0.171,1.0
+plain,looped,1,8,p4.c1,hop_5,0.157,1.0
+plain,looped,1,8,p4.c1,hop_6,0.144,1.0
+plain,looped,1,8,p4.c1,hop_7,0.123,1.0
+plain,looped,1,8,p4.c1,hop_8,0.996,1.0
+plain,looped,1,8,p4.c1,answer_shuffled,0.068,1.0
+plain,looped (random init),1,8,p4.c1,query,1.0,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,answer,0.324,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,unrelated,0.5085556769126749,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_1,0.106,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_2,0.089,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_3,0.106,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_4,0.097,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_5,0.082,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_6,0.084,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_7,0.11,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,hop_8,0.324,0.06533333659172058
+plain,looped (random init),1,8,p4.c1,answer_shuffled,0.067,0.06533333659172058
+plain,looped,1,9,p4.c2,query,0.996,1.0
+plain,looped,1,9,p4.c2,answer,1.0,1.0
+plain,looped,1,9,p4.c2,unrelated,0.5150849566515037,1.0
+plain,looped,1,9,p4.c2,hop_1,0.876,1.0
+plain,looped,1,9,p4.c2,hop_2,0.421,1.0
+plain,looped,1,9,p4.c2,hop_3,0.638,1.0
+plain,looped,1,9,p4.c2,hop_4,0.196,1.0
+plain,looped,1,9,p4.c2,hop_5,0.174,1.0
+plain,looped,1,9,p4.c2,hop_6,0.129,1.0
+plain,looped,1,9,p4.c2,hop_7,0.111,1.0
+plain,looped,1,9,p4.c2,hop_8,1.0,1.0
+plain,looped,1,9,p4.c2,answer_shuffled,0.063,1.0
+plain,looped (random init),1,9,p4.c2,query,1.0,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,answer,0.335,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,unrelated,0.5088357318034336,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_1,0.102,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_2,0.092,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_3,0.1,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_4,0.108,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_5,0.088,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_6,0.089,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_7,0.105,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,hop_8,0.335,0.06533333659172058
+plain,looped (random init),1,9,p4.c2,answer_shuffled,0.053,0.06533333659172058
+plain,looped,1,10,coda,query,0.982,1.0
+plain,looped,1,10,coda,answer,1.0,1.0
+plain,looped,1,10,coda,unrelated,0.5009821925097319,1.0
+plain,looped,1,10,coda,hop_1,0.838,1.0
+plain,looped,1,10,coda,hop_2,0.386,1.0
+plain,looped,1,10,coda,hop_3,0.602,1.0
+plain,looped,1,10,coda,hop_4,0.208,1.0
+plain,looped,1,10,coda,hop_5,0.203,1.0
+plain,looped,1,10,coda,hop_6,0.21,1.0
+plain,looped,1,10,coda,hop_7,0.164,1.0
+plain,looped,1,10,coda,hop_8,1.0,1.0
+plain,looped,1,10,coda,answer_shuffled,0.033,1.0
+plain,looped (random init),1,10,coda,query,1.0,0.06533333659172058
+plain,looped (random init),1,10,coda,answer,0.332,0.06533333659172058
+plain,looped (random init),1,10,coda,unrelated,0.5068433412948938,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_1,0.111,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_2,0.1,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_3,0.104,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_4,0.107,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_5,0.09,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_6,0.09,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_7,0.111,0.06533333659172058
+plain,looped (random init),1,10,coda,hop_8,0.332,0.06533333659172058
+plain,looped (random init),1,10,coda,answer_shuffled,0.059,0.06533333659172058
+plain,looped,2,1,prelude,query,1.0,1.0
+plain,looped,2,1,prelude,answer,0.124,1.0
+plain,looped,2,1,prelude,unrelated,0.525086917035739,1.0
+plain,looped,2,1,prelude,hop_1,1.0,1.0
+plain,looped,2,1,prelude,hop_2,0.082,1.0
+plain,looped,2,1,prelude,hop_3,0.073,1.0
+plain,looped,2,1,prelude,hop_4,0.062,1.0
+plain,looped,2,1,prelude,hop_5,0.077,1.0
+plain,looped,2,1,prelude,hop_6,0.058,1.0
+plain,looped,2,1,prelude,hop_7,0.078,1.0
+plain,looped,2,1,prelude,hop_8,0.124,1.0
+plain,looped,2,1,prelude,answer_shuffled,0.056,1.0
+plain,looped (random init),2,1,prelude,query,1.0,0.0573333315551281
+plain,looped (random init),2,1,prelude,answer,0.301,0.0573333315551281
+plain,looped (random init),2,1,prelude,unrelated,0.4969173958095787,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_1,0.094,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_2,0.093,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_3,0.079,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_4,0.092,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_5,0.08,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_6,0.083,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_7,0.101,0.0573333315551281
+plain,looped (random init),2,1,prelude,hop_8,0.301,0.0573333315551281
+plain,looped (random init),2,1,prelude,answer_shuffled,0.064,0.0573333315551281
+plain,looped,2,2,p1.c1,query,1.0,1.0
+plain,looped,2,2,p1.c1,answer,0.101,1.0
+plain,looped,2,2,p1.c1,unrelated,0.5180015282995467,1.0
+plain,looped,2,2,p1.c1,hop_1,0.998,1.0
+plain,looped,2,2,p1.c1,hop_2,0.85,1.0
+plain,looped,2,2,p1.c1,hop_3,0.082,1.0
+plain,looped,2,2,p1.c1,hop_4,0.087,1.0
+plain,looped,2,2,p1.c1,hop_5,0.07,1.0
+plain,looped,2,2,p1.c1,hop_6,0.077,1.0
+plain,looped,2,2,p1.c1,hop_7,0.071,1.0
+plain,looped,2,2,p1.c1,hop_8,0.101,1.0
+plain,looped,2,2,p1.c1,answer_shuffled,0.062,1.0
+plain,looped (random init),2,2,p1.c1,query,1.0,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,answer,0.331,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,unrelated,0.5097559121587831,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_1,0.097,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_2,0.092,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_3,0.078,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_4,0.091,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_5,0.096,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_6,0.078,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_7,0.102,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,hop_8,0.331,0.0573333315551281
+plain,looped (random init),2,2,p1.c1,answer_shuffled,0.073,0.0573333315551281
+plain,looped,2,3,p1.c2,query,1.0,1.0
+plain,looped,2,3,p1.c2,answer,0.105,1.0
+plain,looped,2,3,p1.c2,unrelated,0.5090957827734236,1.0
+plain,looped,2,3,p1.c2,hop_1,0.994,1.0
+plain,looped,2,3,p1.c2,hop_2,0.818,1.0
+plain,looped,2,3,p1.c2,hop_3,0.603,1.0
+plain,looped,2,3,p1.c2,hop_4,0.164,1.0
+plain,looped,2,3,p1.c2,hop_5,0.076,1.0
+plain,looped,2,3,p1.c2,hop_6,0.069,1.0
+plain,looped,2,3,p1.c2,hop_7,0.074,1.0
+plain,looped,2,3,p1.c2,hop_8,0.105,1.0
+plain,looped,2,3,p1.c2,answer_shuffled,0.059,1.0
+plain,looped (random init),2,3,p1.c2,query,1.0,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,answer,0.321,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,unrelated,0.5183455957367644,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_1,0.105,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_2,0.089,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_3,0.085,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_4,0.082,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_5,0.09,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_6,0.093,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_7,0.099,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,hop_8,0.321,0.0573333315551281
+plain,looped (random init),2,3,p1.c2,answer_shuffled,0.063,0.0573333315551281
+plain,looped,2,4,p2.c1,query,1.0,1.0
+plain,looped,2,4,p2.c1,answer,0.097,1.0
+plain,looped,2,4,p2.c1,unrelated,0.5153330052690327,1.0
+plain,looped,2,4,p2.c1,hop_1,0.991,1.0
+plain,looped,2,4,p2.c1,hop_2,0.674,1.0
+plain,looped,2,4,p2.c1,hop_3,0.608,1.0
+plain,looped,2,4,p2.c1,hop_4,0.294,1.0
+plain,looped,2,4,p2.c1,hop_5,0.18,1.0
+plain,looped,2,4,p2.c1,hop_6,0.115,1.0
+plain,looped,2,4,p2.c1,hop_7,0.073,1.0
+plain,looped,2,4,p2.c1,hop_8,0.097,1.0
+plain,looped,2,4,p2.c1,answer_shuffled,0.054,1.0
+plain,looped (random init),2,4,p2.c1,query,1.0,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,answer,0.326,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,unrelated,0.5216262387427936,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_1,0.106,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_2,0.094,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_3,0.075,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_4,0.089,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_5,0.085,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_6,0.085,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_7,0.107,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,hop_8,0.326,0.0573333315551281
+plain,looped (random init),2,4,p2.c1,answer_shuffled,0.065,0.0573333315551281
+plain,looped,2,5,p2.c2,query,1.0,1.0
+plain,looped,2,5,p2.c2,answer,0.161,1.0
+plain,looped,2,5,p2.c2,unrelated,0.5292797388288105,1.0
+plain,looped,2,5,p2.c2,hop_1,0.97,1.0
+plain,looped,2,5,p2.c2,hop_2,0.581,1.0
+plain,looped,2,5,p2.c2,hop_3,0.471,1.0
+plain,looped,2,5,p2.c2,hop_4,0.364,1.0
+plain,looped,2,5,p2.c2,hop_5,0.251,1.0
+plain,looped,2,5,p2.c2,hop_6,0.17,1.0
+plain,looped,2,5,p2.c2,hop_7,0.118,1.0
+plain,looped,2,5,p2.c2,hop_8,0.161,1.0
+plain,looped,2,5,p2.c2,answer_shuffled,0.065,1.0
+plain,looped (random init),2,5,p2.c2,query,1.0,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,answer,0.325,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,unrelated,0.5299878776240143,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_1,0.108,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_2,0.096,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_3,0.083,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_4,0.082,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_5,0.077,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_6,0.083,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_7,0.107,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,hop_8,0.325,0.0573333315551281
+plain,looped (random init),2,5,p2.c2,answer_shuffled,0.083,0.0573333315551281
+plain,looped,2,6,p3.c1,query,1.0,1.0
+plain,looped,2,6,p3.c1,answer,0.499,1.0
+plain,looped,2,6,p3.c1,unrelated,0.520233965857308,1.0
+plain,looped,2,6,p3.c1,hop_1,0.933,1.0
+plain,looped,2,6,p3.c1,hop_2,0.501,1.0
+plain,looped,2,6,p3.c1,hop_3,0.426,1.0
+plain,looped,2,6,p3.c1,hop_4,0.236,1.0
+plain,looped,2,6,p3.c1,hop_5,0.236,1.0
+plain,looped,2,6,p3.c1,hop_6,0.192,1.0
+plain,looped,2,6,p3.c1,hop_7,0.125,1.0
+plain,looped,2,6,p3.c1,hop_8,0.499,1.0
+plain,looped,2,6,p3.c1,answer_shuffled,0.069,1.0
+plain,looped (random init),2,6,p3.c1,query,1.0,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,answer,0.328,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,unrelated,0.5334325527803448,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_1,0.107,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_2,0.091,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_3,0.085,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_4,0.093,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_5,0.083,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_6,0.075,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_7,0.101,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,hop_8,0.328,0.0573333315551281
+plain,looped (random init),2,6,p3.c1,answer_shuffled,0.043,0.0573333315551281
+plain,looped,2,7,p3.c2,query,0.999,1.0
+plain,looped,2,7,p3.c2,answer,0.944,1.0
+plain,looped,2,7,p3.c2,unrelated,0.530463970938304,1.0
+plain,looped,2,7,p3.c2,hop_1,0.891,1.0
+plain,looped,2,7,p3.c2,hop_2,0.454,1.0
+plain,looped,2,7,p3.c2,hop_3,0.403,1.0
+plain,looped,2,7,p3.c2,hop_4,0.178,1.0
+plain,looped,2,7,p3.c2,hop_5,0.179,1.0
+plain,looped,2,7,p3.c2,hop_6,0.133,1.0
+plain,looped,2,7,p3.c2,hop_7,0.113,1.0
+plain,looped,2,7,p3.c2,hop_8,0.944,1.0
+plain,looped,2,7,p3.c2,answer_shuffled,0.074,1.0
+plain,looped (random init),2,7,p3.c2,query,1.0,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,answer,0.324,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,unrelated,0.5396657744918004,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_1,0.11,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_2,0.095,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_3,0.09,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_4,0.083,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_5,0.078,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_6,0.077,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_7,0.094,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,hop_8,0.324,0.0573333315551281
+plain,looped (random init),2,7,p3.c2,answer_shuffled,0.073,0.0573333315551281
+plain,looped,2,8,p4.c1,query,0.997,1.0
+plain,looped,2,8,p4.c1,answer,0.995,1.0
+plain,looped,2,8,p4.c1,unrelated,0.5346927997887586,1.0
+plain,looped,2,8,p4.c1,hop_1,0.872,1.0
+plain,looped,2,8,p4.c1,hop_2,0.441,1.0
+plain,looped,2,8,p4.c1,hop_3,0.404,1.0
+plain,looped,2,8,p4.c1,hop_4,0.173,1.0
+plain,looped,2,8,p4.c1,hop_5,0.11,1.0
+plain,looped,2,8,p4.c1,hop_6,0.098,1.0
+plain,looped,2,8,p4.c1,hop_7,0.108,1.0
+plain,looped,2,8,p4.c1,hop_8,0.995,1.0
+plain,looped,2,8,p4.c1,answer_shuffled,0.07,1.0
+plain,looped (random init),2,8,p4.c1,query,1.0,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,answer,0.331,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,unrelated,0.5382494969013927,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_1,0.106,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_2,0.08,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_3,0.091,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_4,0.091,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_5,0.081,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_6,0.082,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_7,0.093,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,hop_8,0.331,0.0573333315551281
+plain,looped (random init),2,8,p4.c1,answer_shuffled,0.081,0.0573333315551281
+plain,looped,2,9,p4.c2,query,0.986,1.0
+plain,looped,2,9,p4.c2,answer,1.0,1.0
+plain,looped,2,9,p4.c2,unrelated,0.537133278122512,1.0
+plain,looped,2,9,p4.c2,hop_1,0.831,1.0
+plain,looped,2,9,p4.c2,hop_2,0.415,1.0
+plain,looped,2,9,p4.c2,hop_3,0.375,1.0
+plain,looped,2,9,p4.c2,hop_4,0.181,1.0
+plain,looped,2,9,p4.c2,hop_5,0.131,1.0
+plain,looped,2,9,p4.c2,hop_6,0.109,1.0
+plain,looped,2,9,p4.c2,hop_7,0.112,1.0
+plain,looped,2,9,p4.c2,hop_8,1.0,1.0
+plain,looped,2,9,p4.c2,answer_shuffled,0.083,1.0
+plain,looped (random init),2,9,p4.c2,query,1.0,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,answer,0.316,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,unrelated,0.5437065664870314,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_1,0.113,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_2,0.083,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_3,0.094,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_4,0.091,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_5,0.079,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_6,0.087,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_7,0.088,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,hop_8,0.316,0.0573333315551281
+plain,looped (random init),2,9,p4.c2,answer_shuffled,0.054,0.0573333315551281
+plain,looped,2,10,coda,query,0.982,1.0
+plain,looped,2,10,coda,answer,1.0,1.0
+plain,looped,2,10,coda,unrelated,0.5409540269892898,1.0
+plain,looped,2,10,coda,hop_1,0.79,1.0
+plain,looped,2,10,coda,hop_2,0.402,1.0
+plain,looped,2,10,coda,hop_3,0.364,1.0
+plain,looped,2,10,coda,hop_4,0.195,1.0
+plain,looped,2,10,coda,hop_5,0.164,1.0
+plain,looped,2,10,coda,hop_6,0.149,1.0
+plain,looped,2,10,coda,hop_7,0.136,1.0
+plain,looped,2,10,coda,hop_8,1.0,1.0
+plain,looped,2,10,coda,answer_shuffled,0.052,1.0
+plain,looped (random init),2,10,coda,query,1.0,0.0573333315551281
+plain,looped (random init),2,10,coda,answer,0.323,0.0573333315551281
+plain,looped (random init),2,10,coda,unrelated,0.5422982904649312,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_1,0.108,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_2,0.088,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_3,0.1,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_4,0.099,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_5,0.083,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_6,0.089,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_7,0.086,0.0573333315551281
+plain,looped (random init),2,10,coda,hop_8,0.323,0.0573333315551281
+plain,looped (random init),2,10,coda,answer_shuffled,0.069,0.0573333315551281
 plain,small,0,1,prelude,query,1.0,0.9986666440963745
 plain,small,0,1,prelude,answer,0.113,0.9986666440963745
 plain,small,0,1,prelude,unrelated,0.5205820340786794,0.9986666440963745
@@ -2159,3 +3119,195 @@ plain,small (random init),0,4,coda,hop_6,0.072,0.06933332979679108
 plain,small (random init),0,4,coda,hop_7,0.089,0.06933332979679108
 plain,small (random init),0,4,coda,hop_8,0.339,0.06933332979679108
 plain,small (random init),0,4,coda,answer_shuffled,0.066,0.06933332979679108
+plain,small,1,1,prelude,query,1.0,0.9993333220481873
+plain,small,1,1,prelude,answer,0.208,0.9993333220481873
+plain,small,1,1,prelude,unrelated,0.5285235906237622,0.9993333220481873
+plain,small,1,1,prelude,hop_1,1.0,0.9993333220481873
+plain,small,1,1,prelude,hop_2,0.078,0.9993333220481873
+plain,small,1,1,prelude,hop_3,0.077,0.9993333220481873
+plain,small,1,1,prelude,hop_4,0.081,0.9993333220481873
+plain,small,1,1,prelude,hop_5,0.092,0.9993333220481873
+plain,small,1,1,prelude,hop_6,0.078,0.9993333220481873
+plain,small,1,1,prelude,hop_7,0.091,0.9993333220481873
+plain,small,1,1,prelude,hop_8,0.208,0.9993333220481873
+plain,small,1,1,prelude,answer_shuffled,0.064,0.9993333220481873
+plain,small (random init),1,1,prelude,query,1.0,0.06933332979679108
+plain,small (random init),1,1,prelude,answer,0.311,0.06933332979679108
+plain,small (random init),1,1,prelude,unrelated,0.5039387719993119,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_1,0.105,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_2,0.083,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_3,0.077,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_4,0.096,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_5,0.086,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_6,0.09,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_7,0.098,0.06933332979679108
+plain,small (random init),1,1,prelude,hop_8,0.311,0.06933332979679108
+plain,small (random init),1,1,prelude,answer_shuffled,0.072,0.06933332979679108
+plain,small,1,2,p1.c1,query,1.0,0.9993333220481873
+plain,small,1,2,p1.c1,answer,0.148,0.9993333220481873
+plain,small,1,2,p1.c1,unrelated,0.49458893943212867,0.9993333220481873
+plain,small,1,2,p1.c1,hop_1,0.998,0.9993333220481873
+plain,small,1,2,p1.c1,hop_2,0.978,0.9993333220481873
+plain,small,1,2,p1.c1,hop_3,0.111,0.9993333220481873
+plain,small,1,2,p1.c1,hop_4,0.083,0.9993333220481873
+plain,small,1,2,p1.c1,hop_5,0.091,0.9993333220481873
+plain,small,1,2,p1.c1,hop_6,0.084,0.9993333220481873
+plain,small,1,2,p1.c1,hop_7,0.087,0.9993333220481873
+plain,small,1,2,p1.c1,hop_8,0.148,0.9993333220481873
+plain,small,1,2,p1.c1,answer_shuffled,0.061,0.9993333220481873
+plain,small (random init),1,2,p1.c1,query,1.0,0.06933332979679108
+plain,small (random init),1,2,p1.c1,answer,0.334,0.06933332979679108
+plain,small (random init),1,2,p1.c1,unrelated,0.507755520081936,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_1,0.114,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_2,0.085,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_3,0.091,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_4,0.089,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_5,0.092,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_6,0.083,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_7,0.102,0.06933332979679108
+plain,small (random init),1,2,p1.c1,hop_8,0.334,0.06933332979679108
+plain,small (random init),1,2,p1.c1,answer_shuffled,0.048,0.06933332979679108
+plain,small,1,3,p1.c2,query,1.0,0.9993333220481873
+plain,small,1,3,p1.c2,answer,0.111,0.9993333220481873
+plain,small,1,3,p1.c2,unrelated,0.4994538929630208,0.9993333220481873
+plain,small,1,3,p1.c2,hop_1,0.989,0.9993333220481873
+plain,small,1,3,p1.c2,hop_2,0.924,0.9993333220481873
+plain,small,1,3,p1.c2,hop_3,0.422,0.9993333220481873
+plain,small,1,3,p1.c2,hop_4,0.705,0.9993333220481873
+plain,small,1,3,p1.c2,hop_5,0.122,0.9993333220481873
+plain,small,1,3,p1.c2,hop_6,0.101,0.9993333220481873
+plain,small,1,3,p1.c2,hop_7,0.103,0.9993333220481873
+plain,small,1,3,p1.c2,hop_8,0.111,0.9993333220481873
+plain,small,1,3,p1.c2,answer_shuffled,0.072,0.9993333220481873
+plain,small (random init),1,3,p1.c2,query,1.0,0.06933332979679108
+plain,small (random init),1,3,p1.c2,answer,0.332,0.06933332979679108
+plain,small (random init),1,3,p1.c2,unrelated,0.5124284359734508,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_1,0.105,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_2,0.08,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_3,0.085,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_4,0.106,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_5,0.103,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_6,0.084,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_7,0.104,0.06933332979679108
+plain,small (random init),1,3,p1.c2,hop_8,0.332,0.06933332979679108
+plain,small (random init),1,3,p1.c2,answer_shuffled,0.059,0.06933332979679108
+plain,small,1,4,coda,query,0.991,0.9993333220481873
+plain,small,1,4,coda,answer,1.0,0.9993333220481873
+plain,small,1,4,coda,unrelated,0.5113202187628775,0.9993333220481873
+plain,small,1,4,coda,hop_1,0.905,0.9993333220481873
+plain,small,1,4,coda,hop_2,0.753,0.9993333220481873
+plain,small,1,4,coda,hop_3,0.401,0.9993333220481873
+plain,small,1,4,coda,hop_4,0.677,0.9993333220481873
+plain,small,1,4,coda,hop_5,0.152,0.9993333220481873
+plain,small,1,4,coda,hop_6,0.13,0.9993333220481873
+plain,small,1,4,coda,hop_7,0.127,0.9993333220481873
+plain,small,1,4,coda,hop_8,1.0,0.9993333220481873
+plain,small,1,4,coda,answer_shuffled,0.066,0.9993333220481873
+plain,small (random init),1,4,coda,query,1.0,0.06933332979679108
+plain,small (random init),1,4,coda,answer,0.331,0.06933332979679108
+plain,small (random init),1,4,coda,unrelated,0.5186536561165989,0.06933332979679108
+plain,small (random init),1,4,coda,hop_1,0.103,0.06933332979679108
+plain,small (random init),1,4,coda,hop_2,0.093,0.06933332979679108
+plain,small (random init),1,4,coda,hop_3,0.1,0.06933332979679108
+plain,small (random init),1,4,coda,hop_4,0.105,0.06933332979679108
+plain,small (random init),1,4,coda,hop_5,0.089,0.06933332979679108
+plain,small (random init),1,4,coda,hop_6,0.084,0.06933332979679108
+plain,small (random init),1,4,coda,hop_7,0.104,0.06933332979679108
+plain,small (random init),1,4,coda,hop_8,0.331,0.06933332979679108
+plain,small (random init),1,4,coda,answer_shuffled,0.066,0.06933332979679108
+plain,small,2,1,prelude,query,1.0,1.0
+plain,small,2,1,prelude,answer,0.111,1.0
+plain,small,2,1,prelude,unrelated,0.5218222771663246,1.0
+plain,small,2,1,prelude,hop_1,1.0,1.0
+plain,small,2,1,prelude,hop_2,0.078,1.0
+plain,small,2,1,prelude,hop_3,0.07,1.0
+plain,small,2,1,prelude,hop_4,0.071,1.0
+plain,small,2,1,prelude,hop_5,0.075,1.0
+plain,small,2,1,prelude,hop_6,0.071,1.0
+plain,small,2,1,prelude,hop_7,0.071,1.0
+plain,small,2,1,prelude,hop_8,0.111,1.0
+plain,small,2,1,prelude,answer_shuffled,0.047,1.0
+plain,small (random init),2,1,prelude,query,1.0,0.054999999701976776
+plain,small (random init),2,1,prelude,answer,0.301,0.054999999701976776
+plain,small (random init),2,1,prelude,unrelated,0.4969173958095787,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_1,0.094,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_2,0.093,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_3,0.079,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_4,0.092,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_5,0.08,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_6,0.083,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_7,0.101,0.054999999701976776
+plain,small (random init),2,1,prelude,hop_8,0.301,0.054999999701976776
+plain,small (random init),2,1,prelude,answer_shuffled,0.081,0.054999999701976776
+plain,small,2,2,p1.c1,query,1.0,1.0
+plain,small,2,2,p1.c1,answer,0.087,1.0
+plain,small,2,2,p1.c1,unrelated,0.5015743085644786,1.0
+plain,small,2,2,p1.c1,hop_1,1.0,1.0
+plain,small,2,2,p1.c1,hop_2,0.81,1.0
+plain,small,2,2,p1.c1,hop_3,0.713,1.0
+plain,small,2,2,p1.c1,hop_4,0.085,1.0
+plain,small,2,2,p1.c1,hop_5,0.1,1.0
+plain,small,2,2,p1.c1,hop_6,0.087,1.0
+plain,small,2,2,p1.c1,hop_7,0.093,1.0
+plain,small,2,2,p1.c1,hop_8,0.087,1.0
+plain,small,2,2,p1.c1,answer_shuffled,0.058,1.0
+plain,small (random init),2,2,p1.c1,query,1.0,0.054999999701976776
+plain,small (random init),2,2,p1.c1,answer,0.331,0.054999999701976776
+plain,small (random init),2,2,p1.c1,unrelated,0.5097559121587831,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_1,0.097,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_2,0.092,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_3,0.078,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_4,0.091,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_5,0.096,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_6,0.078,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_7,0.102,0.054999999701976776
+plain,small (random init),2,2,p1.c1,hop_8,0.331,0.054999999701976776
+plain,small (random init),2,2,p1.c1,answer_shuffled,0.054,0.054999999701976776
+plain,small,2,3,p1.c2,query,1.0,1.0
+plain,small,2,3,p1.c2,answer,0.115,1.0
+plain,small,2,3,p1.c2,unrelated,0.5111481850442687,1.0
+plain,small,2,3,p1.c2,hop_1,0.994,1.0
+plain,small,2,3,p1.c2,hop_2,0.688,1.0
+plain,small,2,3,p1.c2,hop_3,0.739,1.0
+plain,small,2,3,p1.c2,hop_4,0.329,1.0
+plain,small,2,3,p1.c2,hop_5,0.367,1.0
+plain,small,2,3,p1.c2,hop_6,0.236,1.0
+plain,small,2,3,p1.c2,hop_7,0.081,1.0
+plain,small,2,3,p1.c2,hop_8,0.115,1.0
+plain,small,2,3,p1.c2,answer_shuffled,0.052,1.0
+plain,small (random init),2,3,p1.c2,query,1.0,0.054999999701976776
+plain,small (random init),2,3,p1.c2,answer,0.321,0.054999999701976776
+plain,small (random init),2,3,p1.c2,unrelated,0.5183455957367644,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_1,0.105,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_2,0.089,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_3,0.085,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_4,0.082,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_5,0.09,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_6,0.093,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_7,0.099,0.054999999701976776
+plain,small (random init),2,3,p1.c2,hop_8,0.321,0.054999999701976776
+plain,small (random init),2,3,p1.c2,answer_shuffled,0.056,0.054999999701976776
+plain,small,2,4,coda,query,0.988,1.0
+plain,small,2,4,coda,answer,1.0,1.0
+plain,small,2,4,coda,unrelated,0.5090997835575772,1.0
+plain,small,2,4,coda,hop_1,0.92,1.0
+plain,small,2,4,coda,hop_2,0.585,1.0
+plain,small,2,4,coda,hop_3,0.657,1.0
+plain,small,2,4,coda,hop_4,0.312,1.0
+plain,small,2,4,coda,hop_5,0.323,1.0
+plain,small,2,4,coda,hop_6,0.212,1.0
+plain,small,2,4,coda,hop_7,0.099,1.0
+plain,small,2,4,coda,hop_8,1.0,1.0
+plain,small,2,4,coda,answer_shuffled,0.051,1.0
+plain,small (random init),2,4,coda,query,1.0,0.054999999701976776
+plain,small (random init),2,4,coda,answer,0.315,0.054999999701976776
+plain,small (random init),2,4,coda,unrelated,0.5124484398942193,0.054999999701976776
+plain,small (random init),2,4,coda,hop_1,0.114,0.054999999701976776
+plain,small (random init),2,4,coda,hop_2,0.092,0.054999999701976776
+plain,small (random init),2,4,coda,hop_3,0.094,0.054999999701976776
+plain,small (random init),2,4,coda,hop_4,0.084,0.054999999701976776
+plain,small (random init),2,4,coda,hop_5,0.091,0.054999999701976776
+plain,small (random init),2,4,coda,hop_6,0.083,0.054999999701976776
+plain,small (random init),2,4,coda,hop_7,0.099,0.054999999701976776
+plain,small (random init),2,4,coda,hop_8,0.315,0.054999999701976776
+plain,small (random init),2,4,coda,answer_shuffled,0.053,0.054999999701976776

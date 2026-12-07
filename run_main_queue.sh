@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Runs the workstream-2 configurations one at a time (memory), primary first.
 cd /Users/laxyakumar/looped-probes
-export OMP_NUM_THREADS=4 VECLIB_MAXIMUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4
+export OMP_NUM_THREADS=3 VECLIB_MAXIMUM_THREADS=3 OPENBLAS_NUM_THREADS=3 MKL_NUM_THREADS=3
 
 for cfg in "inkling span_mean matched" "qwen span_mean matched" "inkling last matched" "qwen last matched" "inkling first48 matched" "qwen first48 matched" "inkling span_mean full" "qwen span_mean full"; do
   set -- ${=cfg}

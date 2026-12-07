@@ -1,0 +1,7 @@
+probed probe_plain_deep_s1.json acc 1.0
+probed probe_plain_deep_s2.json acc 1.0
+probed probe_plain_looped_s1.json acc 1.0
+probed probe_plain_looped_s2.json acc 1.0
+probed probe_plain_small_s1.json acc 0.9993333220481873
+probed probe_plain_small_s2.json acc 1.0
+probed probe_plain_varloop_s0.json acc None

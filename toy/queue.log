@@ -1,0 +1,7 @@
+job () {
+	[ -f toy/runs/$1_$2_s$3.json ] && return
+	steps=1500 
+	[ $2 = varloop ] && steps=2500 
+	.venv/bin/python toy/loop_toy.py train --task $1 --arch $2 --seed $3 --steps $steps --batch 256 --lr 2e-3 --threads 1 > toy/train_$1_$2_s$3.log 2>&1
+}
+TOY_QUEUE_DONE

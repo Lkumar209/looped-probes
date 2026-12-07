@@ -500,7 +500,7 @@ Models:
 Tasks:
 - flag: 3 seeds per arch, evaluated at H = 6. Node ids 0 and 1 are flagged. If the path passes a
   flagged node, the answer is the node one hop earlier, so the flag never appears in the output.
-- plain: seed 0 so far, H = 8.
+- plain: 3 seeds per arch, plus varloop seed 0, evaluated at H = 8.
 
 Results:
 - **All three architectures solve both tasks**, including the equal-parameter 4-block model (flag
@@ -511,6 +511,10 @@ Results:
   - It follows applied depth, not stored parameters. Looped and deep both clear the bar at depth 7 of
     10 in all 3 seeds (flag task). Looped is at 0.40 / 0.71 / 0.96 at depths 5 / 6 / 7; deep is at
     0.70 / 0.88 / 0.96.
+  - Plain task (3 seeds, added Dec 6 night): deep clears the bar at depth 6 in all 3 seeds, looped
+    at 7 / 8 / 7. Looped is at 0.19 / 0.46 / 0.93 at depths 5 / 6 / 7; deep is at 0.58 / 0.93 / 0.99.
+    So on this task the deep model gets there about one block earlier. With 3 seeds and no interval,
+    treat this as a small, unconfirmed difference.
   - The small model reaches it only at its last block (depth 4).
   - Each model computes the answer late in whatever depth it has.
   - Bar for "decodable": max(0.9, random-init + 0.1). Random-init gives 0.12 on the flag task and 0.34
@@ -526,6 +530,9 @@ Results:
   - At 8 SD: probe 0.25 to 0.47, random up to 0.11.
   - So the probe direction is used by the model, but steering at one read only partly flips the
     output.
+- Varloop (seed 0, trained with 1 to 6 passes) solves both tasks at every test-time pass count from 1
+  to 8 (0.998 to 1.000), and the answer and flag are decodable at 1.00 at the coda. This confirms that
+  one pass is enough at this scale; it gives no same-weights test of where looping matters.
 - Norm of the query-token residual grows through depth in all models (looped: 7.8 → 30.2). For the
   looped model it grows every pass, like Louapre's ungated loops and like Inkling's first loop block.
 - varloop (flag, seed 0) solves the task at every test-time pass count from 1 to 8. One pass is already

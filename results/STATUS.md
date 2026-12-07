@@ -71,8 +71,9 @@ sources are in `results/FACTS.md` and README.md.
 
 ## Next
 
-- Pending runs: first-48 and full-set rows of the main table (running); plain-task toy seeds 1 and 2,
-  and the plain variable-pass model.
+- Pending runs: first-48 and full-set rows of the main table (running). The toy runs are all done:
+  on the plain task deep reaches the answer about one block before looped (3 seeds, unconfirmed), and
+  the variable-pass model solves both tasks with a single pass.
 - Then a same-weights check: the variable-loop model (TML-d24-varloop-research) at 1 vs 3 passes,
   which needs local GPU time. A Llama-3.1-8B control is waiting on an HF token.
 - If the ICLR 2027 Blogposts Track is chosen (deadline Dec 7, 23:59 AoE):
