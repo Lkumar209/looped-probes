@@ -58,3 +58,9 @@ stated license, so it was not copied.
 
 Every toy result is about sub-million-parameter models on a synthetic task with no deception. These
 results illustrate mechanisms. They do not measure Inkling.
+
+## Outcome note (Dec 6)
+At 16 nodes and up to 8 hops, the equal-parameter 4-block model also solves both tasks. So criterion
+2 (needs more serial steps than the shallow model's layers) is **not met** at this scale. The runs
+compare looped vs deep at equal applied depth, plus the hidden flag. They do not show a case where
+looping is necessary. Meeting criterion 2 needs at least 32 nodes and longer training (GPU).

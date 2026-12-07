@@ -145,11 +145,11 @@ def fig_toy():
             for tgt, v in x.items():
                 if tgt in ("read", "norm"):
                     continue
-                rows.append(dict(task=r["task"], arch=r["arch"], seed=r["seed"], depth=k, read=x["read"], target=tgt, value=v, model_acc=r["acc"]))
+                rows.append(dict(task=r["task"], arch=r["arch"], seed=r["seed"], depth=k + 1, read=x["read"], target=tgt, value=v, model_acc=r["acc"]))
             for tgt, v in r["random_init"]["rows"][k].items():
                 if tgt in ("read", "norm"):
                     continue
-                rows.append(dict(task=r["task"], arch=r["arch"] + " (random init)", seed=r["seed"], depth=k, read=x["read"], target=tgt, value=v, model_acc=r["random_init"]["acc"]))
+                rows.append(dict(task=r["task"], arch=r["arch"] + " (random init)", seed=r["seed"], depth=k + 1, read=x["read"], target=tgt, value=v, model_acc=r["random_init"]["acc"]))
     d = pd.DataFrame(rows)
     d.to_csv(os.path.join(OUT, "toy_decodability.csv"), index=False)
     for task in d.task.unique():
@@ -165,8 +165,8 @@ def fig_toy():
                 ax.plot(m.index, m.values, color=c, lw=2, marker="o", ms=3, label=arch, ls="--" if "random" in arch else "-")
                 ax.fill_between(m.index, lo.values, hi.values, color=c, alpha=0.15, lw=0)
             ax.set_title(t, fontsize=10, color=INK)
-            ax.set_xlabel("read depth (block applications)")
-        axes[0].set_ylabel("probe accuracy (AUROC for flag / unrelated)")
+            ax.set_xlabel("blocks applied")
+        axes[0].set_ylabel("probe accuracy (flag: AUROC)")
         axes[0].legend(fontsize=8)
         fig.suptitle(f"Toy chain task ({task}): linear decodability at the query token; band = min-max over seeds", fontsize=10, color=INK)
         fig.tight_layout()
