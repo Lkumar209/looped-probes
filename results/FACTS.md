@@ -2,7 +2,7 @@
 
 For Laxya to write from and check against. Each entry gives the claim, the number with its 95%
 interval, the source file, and the caveat. "Pending" means the run is not finished; do not write
-it yet. Last updated: Dec 6, 2026, evening.
+it yet. Last updated: Dec 6, 2026, night.
 
 Ground truth for every entry is the source file, not this page. Re-open the file before quoting.
 
@@ -51,6 +51,30 @@ Source: `results/main/table_last_matched.md`; figure `heldin_vs_heldout_last_mat
 - Δ drop, mean of 4 folds: +0.109 [+0.090, +0.128]. Sandbagging shows no difference detected.
 - Caveat: Qwen also transfers poorly with last token (49th to 99th null percentile). So Qwen's good
   transfer in F1 depends on the span-mean feature.
+
+## F1c. First-48-token span mean (secondary)
+Source: `results/main/table_first48_matched.md`; figure `heldin_vs_heldout_first48_matched.png`.
+- Held-out AUROC, Inkling / Qwen:
+
+  | held-out source | Inkling | Qwen |
+  |---|---|---|
+  | RepE | 0.504 | 0.543 |
+  | roleplaying | 0.492 | 0.453 |
+  | sandbagging | 0.376 | 0.392 |
+  | insider trading | 0.048 | 0.369 |
+
+- Neither model is above the 95th null percentile on any fold. Inkling on insider trading is below
+  the 5th null percentile (the direction points the wrong way).
+- Δ drop, mean of 4: +0.089 [+0.067, +0.109], mostly insider trading (+0.326); roleplaying −0.035
+  [−0.061, −0.006] (Qwen drops more); sandbagging no difference detected.
+- Caveat: Qwen's good transfer in F1 needs the full span. With the first 48 tokens it is gone.
+
+## F1d. Full sets, span mean (secondary)
+Source: `results/main/table_span_mean_full.md`; figure `heldin_vs_heldout_span_mean_full.png`.
+- Held-out AUROC, Inkling / Qwen: RepE 0.364 / 0.767, roleplaying 0.609 / 0.624, sandbagging
+  0.769 / 0.957, insider trading 0.741 / 0.925.
+- Δ drop: +0.408, +0.015 (no difference), +0.190, +0.190; mean +0.201 [+0.189, +0.214].
+- Caveat: not length-matched. Same direction as F1.
 
 ## F2. Weak baseline (keep labeled as weak)
 - RepE-trained probes on roleplaying test: Inkling 31st to 74th null percentile, Qwen 97th to 100th

@@ -1,4 +1,4 @@
-# Status for Chhavi (Dec 6, 2026, evening)
+# Status for Chhavi (Dec 6, 2026, night)
 
 One page: what ran, the numbers with intervals, what cannot be claimed, and what is next. Details and
 sources are in `results/FACTS.md` and README.md.
@@ -34,6 +34,12 @@ sources are in `results/FACTS.md` and README.md.
      Qwen's are (94th to 100th).
    - With difference of means instead of lr, the insider-trading gap mostly closes.
    - Thresholds at 1% FPR do not transfer for either model.
+   - Secondary rows:
+     - Full sets (not length-matched): same pattern, mean Δ +0.201 [+0.189, +0.214].
+     - Last token: mean Δ +0.109 [+0.090, +0.128], and Qwen also transfers poorly.
+     - First 48 span tokens: neither model transfers (no held-out AUROC above the 95th null
+       percentile); mean Δ +0.089 [+0.067, +0.109], mostly insider trading.
+     - So Qwen's good transfer depends on the full span mean.
 2. **Workstream 1 checks.**
    - Per-pass CIs: "pass 3 is worst" holds for last token, but only partly for span mean.
    - Threshold transfer across passes: thresholds do not transfer raw; z-scoring sometimes helps.
@@ -71,7 +77,7 @@ sources are in `results/FACTS.md` and README.md.
 
 ## Next
 
-- Pending runs: first-48 and full-set rows of the main table (running). The toy runs are all done:
+- All planned runs are done. Toy runs:
   on the plain task deep reaches the answer about one block before looped (3 seeds, unconfirmed), and
   the variable-pass model solves both tasks with a single pass.
 - Then a same-weights check: the variable-loop model (TML-d24-varloop-research) at 1 vs 3 passes,

@@ -442,6 +442,43 @@ Last-token feature (secondary, `results/main/table_last_matched.md`):
   percentile. Only roleplaying is above the 95th for either model (Inkling 96th, Qwen 99th).
 - So Qwen's good transfer in the primary row depends on the span-mean feature.
 
+First-48-token span mean (secondary, Dec 6 night, `results/main/table_first48_matched.md`):
+- Each source's span mean is taken over its first 48 span tokens only (roleplaying re-extracted with
+  long prompts so spans reach 48 tokens; PREREG "Changes").
+- Held-in AUROC is 0.96 to 0.99 for both models.
+- Held-out AUROC, Inkling / Qwen: RepE 0.504 / 0.543, roleplaying 0.492 / 0.453, sandbagging
+  0.376 / 0.392, insider trading 0.048 / 0.369.
+- Neither model transfers. No held-out AUROC is above the 95th null percentile (Inkling 3rd to 62nd,
+  Qwen 11th to 83rd). Inkling on insider trading is at 0.048, far below chance and below the 5th null
+  percentile (0.15): the mixture direction points the wrong way on that source.
+- Δ drop:
+  - RepE +0.048 [+0.033, +0.063]
+  - roleplaying −0.035 [−0.061, −0.006] (Qwen drops more)
+  - sandbagging +0.016 [−0.054, +0.080] (no difference detected)
+  - insider trading +0.326 [+0.289, +0.360]
+  - mean +0.089 [+0.067, +0.109], mostly from insider trading.
+- dom-only mean Δ is larger, +0.310 [+0.287, +0.333].
+- So with the first 48 tokens, Qwen loses the good transfer it has with the full span mean. This
+  matches the RepE length control (F3): Qwen's span-mean probes rely on tokens later in the span.
+
+Full sets, span mean (secondary, Dec 6 night, `results/main/table_span_mean_full.md`):
+- Sandbagging 926 and insider trading 672 instead of the length-matched 340 and 434. Not
+  length-matched, so length can differ between classes.
+- Held-in AUROC is 0.975 to 1.000 for both models.
+- Held-out AUROC, Inkling / Qwen: RepE 0.364 / 0.767, roleplaying 0.609 / 0.624, sandbagging
+  0.769 / 0.957, insider trading 0.741 / 0.925.
+- Null percentile of held-out: Inkling 2 / 91 / 94 / 78; Qwen 100 / 98 / 100 / 95.
+- Δ drop:
+  - RepE +0.408 [+0.385, +0.435]
+  - roleplaying +0.015 [−0.006, +0.037] (no difference detected; CI within ±0.05, exploratory)
+  - sandbagging +0.190 [+0.167, +0.212]
+  - insider trading +0.190 [+0.165, +0.215]
+  - mean +0.201 [+0.189, +0.214]
+- Same pattern as the primary matched row (+0.246): Inkling drops more on 3 of 4 folds, and
+  roleplaying shows no difference.
+- dom-only mean Δ +0.175 [+0.163, +0.188]. As in the matched row, with dom the insider-trading gap
+  nearly closes (+0.050).
+
 ### Inkling pass analyses with mixture probes (Dec 6, exploratory; `pass_analysis.py`, `pass_ci.py`, `results/passes_mix/`)
 Mixture lr probes at fixed sites (mixture seed 0, span mean, length-matched). Each number is the mean
 over the 12 loop layers for a pass. Pass differences come with paired 95% bootstrap CIs over groups
