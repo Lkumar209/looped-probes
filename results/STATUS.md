@@ -1,4 +1,4 @@
-# Status for Chhavi (Dec 6, 2026)
+# Status for Chhavi (Dec 6, 2026, evening)
 
 One page: what ran, the numbers with intervals, what cannot be claimed, and what is next. Details and
 sources are in `results/FACTS.md` and README.md.
@@ -39,21 +39,27 @@ sources are in `results/FACTS.md` and README.md.
    - Threshold transfer across passes: thresholds do not transfer raw; z-scoring sometimes helps.
    - Norms grow with pass in most loop layers, and coordinate 2027 flips sign at L17 pass 3.
    - Length matching over 5 seeds: the borderline calls hold in all 5.
-3. **Inkling pass analyses** (descriptive, seed 0):
-   - Every source is decodable held-in at every pass. Pass 2 is best on average.
-   - Moving a probe one pass costs about as much as moving it 3 to 4 layers within a pass.
-   - Removing the outlier coordinate or RMS-normalizing changes nothing (≤0.01).
-   - The held-out per-pass trend (pass 1 transfers better for sandbagging and insider trading) needs
-     the paired CIs that are running now.
-4. **Toy models** (`results/toy/SETTINGS.md`). Chain following with 16 nodes and up to 8 hops,
-   following Louapre's post, plus a hidden-flag variant.
-   - Compared: 8-layer deep vs 2-layer core × 4 vs equal-parameter 4-block, 3 seeds each.
-   - First seeds:
-     - The answer becomes decodable in step with the number of applied blocks in both the looped and
-       the deep model.
-     - The hidden flag is decodable after 3 applied blocks (AUROC 0.96; random-init bar 0.70).
-     - Steering along the flag direction flips the hidden branch in about 30% of cases at 4 SD, against
-       ≤1% for a random direction.
+3. **Inkling pass analyses** (exploratory, seed 0, paired CIs):
+   - Held-in, every source is decodable at every pass. Pass 1 is lowest on RepE and roleplaying,
+     by about 0.06.
+   - Held-out, later passes transfer worse on 3 of 4 sources. Pass 3 minus pass 1:
+     - RepE −0.076 [−0.085, −0.069]
+     - sandbagging −0.087 [−0.118, −0.055]
+     - insider trading −0.249 [−0.283, −0.218]
+     - roleplaying +0.048 (the other way)
+   - Moving a probe one pass costs as much as moving it 3 to 4 layers within a pass.
+   - The outlier coordinate and RMS norm explain none of this (≤0.01).
+   - Concatenating the 3 passes helps held-out transfer a lot on Inkling (+0.16 to +0.30), but
+     barely on Qwen with 3 layers. This may just reflect that pass 1 is included.
+4. **Toy models** (`results/toy/summary.md`): chain following with 16 nodes and up to 8 hops,
+   following Louapre's post, with a hidden-flag variant. 3 seeds each.
+   - The equal-parameter 4-block model also solves the task, so this scale does not test where
+     looping is needed. That needs at least 32 nodes and a GPU.
+   - Looped (2-layer core × 4) and deep (8 layers) look the same at equal applied depth:
+     - The answer becomes decodable at block 7 of 10 in both.
+     - The hidden flag is decodable at block 3 in all models.
+     - Steering along the flag direction flips the hidden branch: median about 28% at 4 SD, against
+       ≤3% for a random direction.
 
 ## What cannot be claimed
 
@@ -65,8 +71,8 @@ sources are in `results/FACTS.md` and README.md.
 
 ## Next
 
-- Pending runs: paired CIs on pass effects; last-token, first-48 and full-set rows of the main
-  table; remaining toy seeds and the variable-pass model.
+- Pending runs: first-48 and full-set rows of the main table (running); plain-task toy seeds 1 and 2,
+  and the plain variable-pass model.
 - Then a same-weights check: the variable-loop model (TML-d24-varloop-research) at 1 vs 3 passes,
   which needs local GPU time. A Llama-3.1-8B control is waiting on an HF token.
 - If the ICLR 2027 Blogposts Track is chosen (deadline Dec 7, 23:59 AoE):
